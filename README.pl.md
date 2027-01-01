@@ -38,8 +38,8 @@ Kliknij obraz. Strona karty zaczyna się od pytania dla dziecka. Dalej strona po
 Zainstaluj język Python w wersji 3.14 oraz program ffmpeg. Potem uruchom komendy:
 
 ```sh
-git clone https://github.com/maciejszulia/kaganek.git
-cd kaganek
+git clone https://github.com/maciejszulia/math.git
+cd math
 python3 -m venv .venv
 . .venv/bin/activate
 pip install -r requirements.txt

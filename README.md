@@ -38,8 +38,8 @@ Click a picture to open its page. A page goes from easy to hard: the question fo
 You need Python 3.14 and ffmpeg.
 
 ```sh
-git clone https://github.com/maciejszulia/kaganek.git
-cd kaganek
+git clone https://github.com/maciejszulia/math.git
+cd math
 python3 -m venv .venv
 . .venv/bin/activate
 pip install -r requirements.txt

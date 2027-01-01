@@ -16,7 +16,7 @@ from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from engine import PLATES, ROOT, WORDS, kid, plate_cards, slug  # noqa: E402
 
-REPO = "https://github.com/maciejszulia/kaganek"
+REPO = "https://github.com/maciejszulia/math"
 PLATE = "ai"
 PAGE = {
     "pl": {"path": "index.html", "base": "", "other": '<a href="en/" hreflang="en" lang="en">English</a>',

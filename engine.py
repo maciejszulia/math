@@ -513,7 +513,7 @@ def poster(cards, lang, scale=1, plate=None):
         sheet = Sheet(2560, 1440, scale)
         sheet.text(16, 43, PLATES[plate][lang], 34, bold=True)
         sheet.text(2544, 30, WORDS[lang]["key"], 15.5, ha="right")
-        sheet.text(2544, 50, "github.com/maciejszulia/kaganek", 15, GRAY, ha="right")
+        sheet.text(2544, 50, "github.com/maciejszulia/math", 15, GRAY, ha="right")
         slots = [panel(sheet, 12 + i % 4 * 636.6, 62 + i // 4 * 458, i + 1, card, lang) for i, card in enumerate(cards)]
     return sheet.pixels(), scaled(slots, scale)
 
@@ -568,7 +568,7 @@ def kids(cards, lang, scale=1, plate=None):
     else:
         sheet = Sheet(2560, 1440, scale)
         sheet.text(16, 43, PLATES[plate]["kids"][lang], 34, bold=True)
-        sheet.text(2544, 43, "github.com/maciejszulia/kaganek", 15, GRAY, ha="right")
+        sheet.text(2544, 43, "github.com/maciejszulia/math", 15, GRAY, ha="right")
         slots = [kid_panel(sheet, 12 + i % 4 * 636.6, 62 + i // 4 * 458, i + 1, card, lang) for i, card in enumerate(cards)]
     return sheet.pixels(), scaled(slots, scale)
 
