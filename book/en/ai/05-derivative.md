@@ -4,7 +4,7 @@
 
 ![Derivative: Two points slide together until the line only touches the curve. Then the line rides along and its steepness draws the lower graph. At the top it is zero.](../../../media/ai/05-derivative.en.webp)
 
-The green number says how steep it is right here. Uphill: more than zero. At the top: zero, because it is flat. Downhill: less than zero. In Half-Life you slide off when it is too steep.
+The green number says how steep it is right here. Uphill: more than zero. At the top: zero, because it is flat. Downhill: less than zero. In some games you slide off when it is too steep.
 
 **See it for real:** In a car, look at the speedometer. It says how fast the miles add up. That is a derivative.
 

@@ -8,7 +8,7 @@ import re
 import sys
 from pathlib import Path
 
-from engine import PLATES, ROOT, WORDS, kid, plate_cards, slug
+from engine import PLATES, plates, ROOT, WORDS, kid, plate_cards, slug
 
 HEADINGS = {
     "pl": {"formula": "Wzór", "explain": "Wyjaśnienie", "show": "Pokaż odpowiedź", "index": "Spis treści",
@@ -107,7 +107,7 @@ def table(plate, lang):
 def files():
     """{path: text} of everything this program owns."""
     out = {}
-    for plate in PLATES:
+    for plate in plates():
         for lang in ("pl", "en"):
             folder = ROOT / "book" / lang / plate
             out[folder / "README.md"] = contents(plate, lang)
@@ -115,7 +115,7 @@ def files():
                 out[folder / f"{slug(plate, i)}.md"] = page(plate, i, lang)
     for path, lang in ((ROOT / "README.md", "en"), (ROOT / "README.pl.md", "pl")):
         text = path.read_text("utf-8")
-        for plate in PLATES:
+        for plate in plates():
             begin, end = f"<!-- cards:{plate} -->", f"<!-- /cards:{plate} -->"
             if begin in text:
                 head, _, rest = text.partition(begin)

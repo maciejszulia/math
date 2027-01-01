@@ -4,7 +4,7 @@
 
 ![Pochodna: Dwa punkty zsuwają się, aż prosta ledwie dotyka krzywej. Potem ta prosta jedzie, a jej stromość rysuje dolny wykres. Na szczycie wynosi zero.](../../../media/ai/05-derivative.pl.webp)
 
-Zielona liczba mówi, jak stromo jest tutaj. Pod górę: więcej niż zero. Na szczycie: zero, bo jest płasko. W dół: mniej niż zero. W Half-Life ze zbyt stromej górki się zsuwasz.
+Zielona liczba mówi, jak stromo jest tutaj. Pod górę: więcej niż zero. Na szczycie: zero, bo jest płasko. W dół: mniej niż zero. Są gry, w których ze zbyt stromej górki się zsuwasz.
 
 **Zobacz to naprawdę:** W aucie popatrz na prędkościomierz. Mówi, jak szybko przybywa kilometrów. To pochodna.
 

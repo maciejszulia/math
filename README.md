@@ -10,7 +10,7 @@ A *kaganek* is a small oil lamp. In Polish, to carry the *kaganek* means to brin
 
 [![Poster with twelve questions: How does a computer think?](media/ai/kids.en.png)](media/ai/kids.en.png)
 
-The first reader in mind is seven years old and has played a little Half-Life. Each question has a picture, sentences of at most twelve words, and something to see for real at home. "How does the monster know it sees you?" is the dot product: the [code of the game](https://github.com/ValveSoftware/halflife/blob/master/dlls/combat.cpp) computes one before the monster sees you.
+The first reader in mind is seven years old and has played a few computer games. Each question has a picture, sentences of at most twelve words, and something to see for real at home. "How does the monster know it sees you?" is the dot product: the [code of the game](https://github.com/ValveSoftware/halflife/blob/master/dlls/combat.cpp) computes one before the monster sees you.
 
 Files to take: [poster, 3840 × 2160](media/ai/kids.en.png), [moving poster](media/ai/kids.en.mp4). In Polish: [poster](media/ai/kids.pl.png), [moving poster](media/ai/kids.pl.mp4).
 
@@ -63,7 +63,7 @@ To add a card, copy `cards/ai/dot_product.py`, add its name to `PLATES` in `engi
 ## Sources
 
 - The word vectors come from the speech model Whisper medium by OpenAI ([code and weights under MIT](https://github.com/openai/whisper)). [tools/extract_word_vectors.py](tools/extract_word_vectors.py) copies 36 words, 1024 numbers each, from the [faster-whisper conversion](https://huggingface.co/Systran/faster-whisper-medium) (MIT). The words are English. The Polish captions are translations.
-- The sentences about Half-Life follow the [code that Valve published](https://github.com/ValveSoftware/halflife). This repository has no file from the game and no connection with Valve.
+- The sentences about games follow the [code of Half-Life that Valve published](https://github.com/ValveSoftware/halflife). This repository has no file from the game and no connection with Valve.
 - The font is Noto Sans, under the [SIL Open Font License](fonts/OFL.txt).
 - The form follows pages the author likes: [Mathemetica](https://www.facebook.com/reel/1220344833897798), [Techy Anku](https://www.facebook.com/share/v/1KdaPrtMjx/), [matheorems](https://matheorems.com/) and [Odd Theorems](https://www.facebook.com/oddtheorems/reels/). Every picture and text here is made from scratch.
 

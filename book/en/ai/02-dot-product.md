@@ -2,9 +2,9 @@
 
 ## How does the monster know it sees you?
 
-![How does the monster know it sees you? Blue arrow: the monster looks there. Orange arrow: you are there. The game checks how well the arrows agree. More than a half and nothing hides you? The monster sees you. The headcrab in Half-Life does it too.](../../../media/ai/02-dot-product.kid.en.webp)
+![How does the monster know it sees you? Blue arrow: the monster looks there. Orange arrow: you are there. The game checks how well the arrows agree. More than a half and nothing hides you? The monster sees you. A monster in a game does it too.](../../../media/ai/02-dot-product.kid.en.webp)
 
-Blue arrow: the monster looks there. Orange arrow: you are there. The game checks how well the arrows agree. More than a half and nothing hides you? The monster sees you. The headcrab in Half-Life does it too.
+Blue arrow: the monster looks there. Orange arrow: you are there. The game checks how well the arrows agree. More than a half and nothing hides you? The monster sees you. A monster in a game does it too.
 
 **See it for real:** Look straight ahead and hold a finger by your ear. Move it forward until you see it. That is the edge of your view.
 

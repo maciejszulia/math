@@ -1,7 +1,7 @@
-"""The same cards for a seven-year-old who has played a little Half-Life: a question, a few short
+"""The same cards for a seven-year-old who has played a few computer games: a question, a few short
 sentences, and something to try at home.
 
-Every sentence is meant to be true as it stands. The claims about the game come from the code that Valve published,
+Every sentence is meant to be true as it stands. The claims about games come from the code of Half-Life that Valve published,
 https://github.com/ValveSoftware/halflife: FInViewCone in dlls/combat.cpp takes a dot product, dlls/headcrab.cpp asks
 for more than 0.5, and pm_shared/pm_shared.c lets go of a floor whose normal has an upward part below 0.7.
 """
@@ -20,14 +20,14 @@ KIDS = {
         "dot_product": {
             "pl": ("Skąd potwór wie, że cię widzi?",
                    "Niebieska strzałka: tam patrzy potwór. Pomarańczowa: tam jesteś ty. Gra sprawdza, jak bardzo "
-                   "strzałki się zgadzają. Więcej niż pół i nic cię nie zasłania? Potwór cię widzi. Headcrab w "
-                   "Half-Life też tak to liczy.",
+                   "strzałki się zgadzają. Więcej niż pół i nic cię nie zasłania? Potwór cię widzi. "
+                   "Tak liczy to potwór w grze.",
                    "Patrz przed siebie i trzymaj palec obok ucha. Przesuwaj go do przodu, aż go zobaczysz. To brzeg "
                    "twojego widzenia."),
             "en": ("How does the monster know it sees you?",
                    "Blue arrow: the monster looks there. Orange arrow: you are there. The game checks how well the "
-                   "arrows agree. More than a half and nothing hides you? The monster sees you. The headcrab in "
-                   "Half-Life does it too.",
+                   "arrows agree. More than a half and nothing hides you? The monster sees you. "
+                   "A monster in a game does it too.",
                    "Look straight ahead and hold a finger by your ear. Move it forward until you see it. That is the "
                    "edge of your view."),
         },
@@ -54,11 +54,11 @@ KIDS = {
         "derivative": {
             "pl": ("Jak stromo jest pod twoimi stopami?",
                    "Zielona liczba mówi, jak stromo jest tutaj. Pod górę: więcej niż zero. Na szczycie: zero, bo jest "
-                   "płasko. W dół: mniej niż zero. W Half-Life ze zbyt stromej górki się zsuwasz.",
+                   "płasko. W dół: mniej niż zero. Są gry, w których ze zbyt stromej górki się zsuwasz.",
                    "W aucie popatrz na prędkościomierz. Mówi, jak szybko przybywa kilometrów. To pochodna."),
             "en": ("How steep is it under your feet?",
                    "The green number says how steep it is right here. Uphill: more than zero. At the top: zero, because "
-                   "it is flat. Downhill: less than zero. In Half-Life you slide off when it is too steep.",
+                   "it is flat. Downhill: less than zero. In some games you slide off when it is too steep.",
                    "In a car, look at the speedometer. It says how fast the miles add up. That is a derivative."),
         },
         "chain_rule": {

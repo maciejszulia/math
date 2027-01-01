@@ -10,7 +10,7 @@ Kaganek oznacza lampkę oliwną. Zwrot „nieść kaganek oświaty” oznacza uc
 
 [![Plakat, na którym jest dwanaście pytań: Jak myśli komputer?](media/ai/kids.pl.png)](media/ai/kids.pl.png)
 
-Autor pisze dla siedmiolatka, który grał w Half-Life. Każde pytanie ma rysunek, zdania po co najwyżej 12 słów i doświadczenie, które dziecko zrobi w domu. Na pytanie „Skąd potwór wie, że cię widzi?” odpowiada iloczyn skalarny. Iloczyn skalarny liczy też [kod gry](https://github.com/ValveSoftware/halflife/blob/master/dlls/combat.cpp).
+Autor pisze dla siedmiolatka, który lubi gry komputerowe. Każde pytanie ma rysunek, zdania po co najwyżej 12 słów i doświadczenie, które dziecko zrobi w domu. Na pytanie „Skąd potwór wie, że cię widzi?” odpowiada iloczyn skalarny. Iloczyn skalarny liczy też [kod gry](https://github.com/ValveSoftware/halflife/blob/master/dlls/combat.cpp).
 
 Pliki do pobrania: [plakat 3840 × 2160](media/ai/kids.pl.png), [ruchomy plakat](media/ai/kids.pl.mp4).
 
@@ -68,7 +68,7 @@ Aby dodać kartę, wykonaj każdy krok w tej kolejności:
 ## Źródła
 
 - Wektory słów pochodzą z modelu mowy Whisper medium firmy OpenAI ([kod i wagi na licencji MIT](https://github.com/openai/whisper)). Skrypt [tools/extract_word_vectors.py](tools/extract_word_vectors.py) kopiuje 36 słów, 1024 liczby na słowo, z [konwersji faster-whisper](https://huggingface.co/Systran/faster-whisper-medium) (MIT). Słowa są angielskie, a polskie podpisy to tłumaczenia.
-- Zdania o grze Half-Life opierają się na [kodzie, który opublikowała firma Valve](https://github.com/ValveSoftware/halflife). Repozytorium nie zawiera żadnego pliku z gry. Firma Valve nie bierze udziału w projekcie.
+- Zdania o grach opierają się na [kodzie gry Half-Life, który opublikowała firma Valve](https://github.com/ValveSoftware/halflife). Repozytorium nie zawiera żadnego pliku z gry. Firma Valve nie bierze udziału w projekcie.
 - Czcionka Noto Sans ma licencję [SIL Open Font License](fonts/OFL.txt).
 - Forma wzoruje się na stronach, które autor lubi: [Mathemetica](https://www.facebook.com/reel/1220344833897798), [Techy Anku](https://www.facebook.com/share/v/1KdaPrtMjx/), [matheorems](https://matheorems.com/) oraz [Odd Theorems](https://www.facebook.com/oddtheorems/reels/). Każdy rysunek i każdy tekst w tym repozytorium powstał od zera.
 

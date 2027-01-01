@@ -2,9 +2,9 @@
 
 ## Skąd potwór wie, że cię widzi?
 
-![Skąd potwór wie, że cię widzi? Niebieska strzałka: tam patrzy potwór. Pomarańczowa: tam jesteś ty. Gra sprawdza, jak bardzo strzałki się zgadzają. Więcej niż pół i nic cię nie zasłania? Potwór cię widzi. Headcrab w Half-Life też tak to liczy.](../../../media/ai/02-dot-product.kid.pl.webp)
+![Skąd potwór wie, że cię widzi? Niebieska strzałka: tam patrzy potwór. Pomarańczowa: tam jesteś ty. Gra sprawdza, jak bardzo strzałki się zgadzają. Więcej niż pół i nic cię nie zasłania? Potwór cię widzi. Tak liczy to potwór w grze.](../../../media/ai/02-dot-product.kid.pl.webp)
 
-Niebieska strzałka: tam patrzy potwór. Pomarańczowa: tam jesteś ty. Gra sprawdza, jak bardzo strzałki się zgadzają. Więcej niż pół i nic cię nie zasłania? Potwór cię widzi. Headcrab w Half-Life też tak to liczy.
+Niebieska strzałka: tam patrzy potwór. Pomarańczowa: tam jesteś ty. Gra sprawdza, jak bardzo strzałki się zgadzają. Więcej niż pół i nic cię nie zasłania? Potwór cię widzi. Tak liczy to potwór w grze.
 
 **Zobacz to naprawdę:** Patrz przed siebie i trzymaj palec obok ucha. Przesuwaj go do przodu, aż go zobaczysz. To brzeg twojego widzenia.
 

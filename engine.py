@@ -81,6 +81,21 @@ PLATES = {
         "cards": "vector dot_product matrix svd derivative chain_rule gradient_descent neural_network "
         "attention softmax bayes entropy".split(),
     },
+    "toe": {
+        "pl": "Teoria wszystkiego: z czego się składa",
+        "en": "The theory of everything: what it is made of",
+        "kids": {"pl": "Z czego jest świat? Dwanaście pytań dla małych odkrywców",
+                 "en": "What is the world made of? Twelve questions for young explorers"},
+        "cards": "spacetime black_hole magnetic_field weak_force strong_force schrodinger antimatter higgs "
+        "standard_model grand_unification planck_scale theory_of_everything".split(),
+    },
+    "transformer": {
+        "pl": "Transformer: jak komputer czyta całe zdanie naraz",
+        "en": "The transformer: how a computer reads a whole sentence at once",
+        "kids": {"pl": "Jak komputer czyta zdanie? Trzy pytania dla małych odkrywców",
+                 "en": "How does a computer read a sentence? Three questions for young explorers"},
+        "cards": "multi_head positional_encoding transformer".split(),
+    },
 }
 WORDS = {
     "pl": {"symbols": "Symbole", "see": "Co widać", "uses": "Do czego", "task": "Zadanie", "answer": "Odpowiedź",
@@ -328,6 +343,11 @@ def load(plate, name):
     return card
 
 
+def plates():
+    """The posters whose cards are all written."""
+    return [p for p in PLATES if all((ROOT / "cards" / p / f"{name}.py").exists() for name in PLATES[p]["cards"])]
+
+
 def plate_cards(plate):
     return [load(plate, name) for name in PLATES[plate]["cards"]]
 
@@ -343,7 +363,7 @@ def kid(card):
 
     _, plate, name = card.__name__.split(".")
     text = {lang: {**card.TEXT[lang], "hook": question, "kid": story, "real": real}
-            for lang, (question, story, real) in KIDS[plate][name].items()}
+            for lang, (question, story, real) in (getattr(card, "KID", None) or KIDS[plate][name]).items()}
     return SimpleNamespace(__name__=f"{card.__name__} for a child", TEX=card.TEX, COLORS=card.COLORS, TEXT=text,
                            PERIODIC=card.PERIODIC, STILL=getattr(card, "STILL_KID", getattr(card, "STILL", 0.6)),
                            draw=getattr(card, "draw_kid", card.draw), live=getattr(card, "live_kid", card.live))
