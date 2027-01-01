@@ -162,20 +162,30 @@ def _glyphs(tex):
     return ids, paths, [Outline(v, c) for v, c in rules], (width, height - depth, depth)
 
 
-@functools.cache
-def _coloured(tex, colours):
-    """One compound outline per colour. Longer fragments win over shorter ones."""
-    ids, paths, rules, box = _glyphs(tex)
-    paint = [None] * len(ids)
+def occurs(fragment, tex):
+    """The places of a fragment in a formula, as indexes of glyphs."""
+    ids, part = _glyphs(tex)[0], _glyphs(fragment)[0]
+    return [i for i in range(len(ids) - len(part) + 1) if ids[i:i + len(part)] == part]
+
+
+def paint(tex, colours):
+    """The colour of every glyph of a formula, None for the default. Longer fragments win over shorter ones."""
+    out = [None] * len(_glyphs(tex)[0])
     for fragment, colour in sorted(colours, key=lambda kv: len(_glyphs(kv[0])[0])):
-        part = _glyphs(fragment)[0]
-        hits = [i for i in range(len(ids) - len(part) + 1) if ids[i:i + len(part)] == part]
+        size, hits = len(_glyphs(fragment)[0]), occurs(fragment, tex)
         if not hits:
             raise ValueError(f"{fragment!r} does not occur in {tex!r}")
         for i in hits:
-            paint[i:i + len(part)] = [colour] * len(part)
+            out[i:i + size] = [colour] * size
+    return out
+
+
+@functools.cache
+def _coloured(tex, colours):
+    """One compound outline per colour."""
+    _, paths, rules, box = _glyphs(tex)
     groups = {}
-    for colour, path in [*zip(paint, paths), *((None, r) for r in rules)]:
+    for colour, path in [*zip(paint(tex, colours), paths), *((None, r) for r in rules)]:
         if path is not None:
             groups.setdefault(colour, []).append(path)
     return {c: Outline.make_compound_path(*ps) for c, ps in groups.items()}, box
@@ -681,6 +691,10 @@ def media(plate, part=""):
                 for child in (False, True) if hasattr(load(plate, name), "draw_kid") else (False,):
                     prepare(f"{plate}/{name}", "plain", lang, 0.7, child)
                     film(folder / f"{slug(plate, i)}{'.kid' * child}.{lang}.webp", fps=12, quality=60)
+                # The web page plays H.264 and not WebP: a browser decodes an animated WebP on the processor.
+                prepare(f"{plate}/{name}", "plain", lang, 0.9)
+                film(folder / f"{slug(plate, i)}.{lang}.mp4", fps=24, quality=30)
+
 
 
 def contact_sheet(target, out, lang="pl", child=False):
