@@ -53,12 +53,12 @@ Add `--kid` to the last command to get the film for a child.
 
 ## How it works
 
-1. One card is one file, for example [cards/ai/dot_product.py](cards/ai/dot_product.py). It holds the formula, the symbols with their colours, the texts in Polish and English, and a function that draws the picture at moment *t*. The texts for children are in [cards/kids.py](cards/kids.py).
+1. One card is one file, for example [cards/ai/dot_product.py](cards/ai/dot_product.py). It holds the formula, the symbols with their colours, the texts in Polish and English, and a function that draws the picture at moment *t*. The texts for children are in [cards/kids.py](cards/kids.py). The texts of the web page are in [cards/theory.py](cards/theory.py).
 2. [engine.py](engine.py) turns the same card into a panel of each poster, a tile for a phone, a vertical film and a small loop.
 3. [pages.py](pages.py) turns the same card into a page of the [book](book/en/ai/README.md).
 4. `python engine.py check ai` computes the numbers of each card a second time with a different method. It also fails when a label leaves its picture, when two labels overlap, when a text does not fit its place, or when a sentence for a child is too long. It does this in both languages.
 
-To add a card, copy `cards/ai/dot_product.py`, add its name to `PLATES` in `engine.py` and its question to `cards/kids.py`, and look at the result with `python engine.py sheet ai/<name> out/sheet.png`.
+To add a card, copy `cards/ai/dot_product.py`, add its name to `PLATES` in `engine.py` and its question to `cards/kids.py` and its statement to `cards/theory.py`, and look at the result with `python engine.py sheet ai/<name> out/sheet.png`.
 
 ## Sources
 

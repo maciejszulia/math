@@ -53,7 +53,7 @@ Dopisz `--kid` do komendy `film`, a program utworzy film dla dziecka.
 
 ## Jak to działa
 
-1. Jedna karta zajmuje jeden plik, na przykład [cards/ai/dot_product.py](cards/ai/dot_product.py). Plik zawiera wzór, symbole z kolorami, teksty po polsku i po angielsku oraz funkcję, która rysuje obraz w chwili *t*. Teksty dla dzieci zawiera plik [cards/kids.py](cards/kids.py).
+1. Jedna karta zajmuje jeden plik, na przykład [cards/ai/dot_product.py](cards/ai/dot_product.py). Plik zawiera wzór, symbole z kolorami, teksty po polsku i po angielsku oraz funkcję, która rysuje obraz w chwili *t*. Teksty dla dzieci zawiera plik [cards/kids.py](cards/kids.py). Teksty strony WWW zawiera plik [cards/theory.py](cards/theory.py).
 2. Program [engine.py](engine.py) tworzy z karty panel każdego plakatu, kafel na telefon, film pionowy i pętlę, która trwa 16 s.
 3. Program [pages.py](pages.py) tworzy z karty stronę [książki](book/pl/ai/README.md).
 4. Komenda `python engine.py check ai` liczy wynik każdej karty drugą metodą. Komenda zgłasza też błąd, gdy podpis wychodzi poza rysunek, gdy dwa podpisy zachodzą na siebie albo gdy tekst nie mieści się w układzie. Zdanie dla dziecka, które ma więcej niż 12 słów, to także błąd.
@@ -62,7 +62,7 @@ Aby dodać kartę, wykonaj każdy krok w tej kolejności:
 
 1. Skopiuj plik `cards/ai/dot_product.py`.
 2. Wpisz nazwę karty do słownika `PLATES` w pliku `engine.py`.
-3. Wpisz pytanie dla dziecka do pliku `cards/kids.py`.
+3. Wpisz pytanie dla dziecka do pliku `cards/kids.py`, a tekst strony WWW do pliku `cards/theory.py`.
 4. Obejrzyj wynik komendy `python engine.py sheet ai/<nazwa> out/sheet.png`.
 
 ## Źródła
