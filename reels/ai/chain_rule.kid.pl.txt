@@ -1,0 +1,4 @@
+Ile razy obróci się czwarte koło?
+Kręcisz pierwszym kołem jeden raz. Drugie kręci się dwa razy szybciej. Trzecie jeszcze trzy razy szybciej. Czwarte kręci się o połowę wolniej.
+Policz ze mną. Dwa razy trzy to sześć. Połowa z sześciu to trzy. Czwarte koło obróci się trzy razy.
+Tak samo działa łańcuch w rowerze. Dorośli mówią na to: reguła łańcuchowa.

@@ -1,0 +1,5 @@
+Skąd potwór w grze wie, że cię widzi?
+Niebieska strzałka pokazuje, gdzie patrzy potwór. Pomarańczowa pokazuje, gdzie jesteś ty.
+Gra liczy, jak bardzo te strzałki się zgadzają. Ta sama strona to jeden. Przeciwna strona to minus jeden.
+Więcej niż pół i nic cię nie zasłania? Potwór cię widzi. Mniej? Stoisz poza jego wzrokiem.
+Dorośli mówią na to: iloczyn skalarny. Gry naprawdę tak to liczą.

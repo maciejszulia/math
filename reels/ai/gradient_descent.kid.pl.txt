@@ -1,0 +1,4 @@
+Jak zejść w dolinę, gdy zgasła latarka?
+Nic nie widzisz, ale stopy czują, gdzie jest w dół. Robisz krok, sprawdzasz i robisz następny.
+Pomarańczowa kulka robi małe kroki. Idzie bardzo długo. Różowa robi za duże. Skacze z boku na bok. Zielona robi dobre kroki i jest na dnie.
+Komputer uczy się tak samo. Szuka miejsca, w którym robi najmniej błędów. Dorośli mówią na to: spadek gradientu.

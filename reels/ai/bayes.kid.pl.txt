@@ -1,0 +1,6 @@
+Wykrywacz pika. Czy w skrzynce siedzi potwór?
+W magazynie stoi tysiąc skrzynek. Potwór siedzi tylko w dwudziestu.
+Wykrywacz znajduje osiemnaście z nich. Czasem jednak pika przy pustej skrzynce.
+Zbierzmy wszystkie, przy których pika. Jest ich sześćdziesiąt siedem. Potwór siedzi tylko w osiemnastu.
+Dlatego po piknięciu sprawdzamy drugi raz. Lekarz też sprawdza wynik badania dwa razy.
+Dorośli mówią na to: twierdzenie Bayesa.
