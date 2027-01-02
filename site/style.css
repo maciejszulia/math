@@ -277,6 +277,10 @@ a.chip { display: inline-flex; align-items: center; text-decoration: none; }
   .dial input { grid-area: bar; }
   .dial .nudge:nth-of-type(2) { grid-area: more; }
 }
+.fresh { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 12px; }
+.fresh li { border: 2px solid var(--line, #c5cbe0); padding: 12px 16px; }
+.fresh p { margin: 4px 0; overflow-wrap: anywhere; }
+.fresh time { white-space: nowrap; color: var(--gray); }
 .legend { list-style: none; padding: 0; margin: 6px 0; display: flex; flex-wrap: wrap; gap: 2px 18px; }
 .arrows { list-style: none; padding: 0; margin: 4px 0 12px; display: grid; gap: 8px; font-size: 18px; }
 .arrows li { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }

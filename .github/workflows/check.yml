@@ -15,6 +15,7 @@ jobs:
       - run: python engine.py check ai
       - run: python pages.py --check
       - run: python tests/test_readme.py
+      - run: python tools/fresh.py --check
       - run: python tools/build_site.py "$RUNNER_TEMP/site" --url https://allensteincomputing.eu/
   site:
     runs-on: ubuntu-latest

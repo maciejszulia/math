@@ -137,6 +137,18 @@ export function rooms({ h, t, u, lang, my, keep, once, button, listen, dial, sta
     body: c => [h("p", {}, c[lang].see), h("p", {}, c[lang].wow), h("p", { className: "ask" }, c[lang].think), h("p", {}, `${u.data}: `, h("a", { href: c.source.url, rel: "noopener" }, c.source.name), `, ${c.source.asOf}, ${c.source.licence}`)],
   });
 
+  // tools/fresh.py writes the newest titles beside the site. The page itself talks to nobody else (connect-src 'self').
+  // ponytail: GitHub Pages gets a new list every day, another address gets one with each upload; a daily task on that server would close the gap
+  const DAILY = "https://maciejszulia.github.io/math/", papers = h("div", { role: "status" });
+  const freshen = async () => {
+    papers.replaceChildren(h("p", {}, u.freshWait));
+    const data = await fetch(new URL("knobs/fresh.json", site)).then(r => r.ok ? r.json() : {}).catch(() => ({})), good = (data.papers ?? []).filter(x => /^\d{4}\.\d{4,5}$/.test(x.id) && names[x.card]);
+    papers.replaceChildren(h("p", {}, good.length ? u.preprint : u.freshNone), h("ul", { className: "fresh" }, good.map(x => h("li", {},
+      h("p", { className: "ask" }, h("span", { lang: "en" }, x.word), lang === "pl" ? ` to ${x.pl}. ` : ". ", h("a", { href: "#" + x.card }, names[x.card])),
+      h("p", {}, h("a", { href: "https://arxiv.org/abs/" + x.id, rel: "noopener", lang: "en" }, x.title), " ", h("time", {}, x.date))))), String(site).startsWith(DAILY) ? "" : h("p", {}, h("a", { href: `${DAILY}${lang === "en" ? "en/" : ""}gra/#news`, rel: "noopener" }, u.freshDaily)));
+  };
+  const newsTab = [...shows.news.box, h("section", {}, h("h2", {}, u.fresh), h("p", {}, u.freshSay, " ", listen(u.freshSay)), button(u.freshGo, freshen, { className: "tool film" }), papers)];
+
   // ---------------------------------------------------------------- what the child wants it for
   const goals = h("div", { className: "cards" }), plan = h("div", {}), own = h("input", { type: "text", maxLength: 80, value: my.own, oninput: () => { my.own = own.value; keep(); } });
   function aim(id, aloud) {
@@ -519,7 +531,7 @@ export function rooms({ h, t, u, lang, my, keep, once, button, listen, dial, sta
   showShelf();
 
   return {
-    panels: { life: life && [...shows.life.box, neurons], data: data && shows.data.box, four: shows.four.box, net: netTab, challenge: challengeTab, power: powerTab, team: teamTab, design: designTab, formulas: shows.formulas.box, cone: shows.cone.box, news: shows.news.box, motion: shows.motion.box, light: shows.light.box, predict: ahead.box, why: shows.why.box, systems: shows.systems.box }, start: startTab, paradise, names, paint, books: id => BOOKS[id] ? literature(BOOKS[id]) : [],
+    panels: { life: life && [...shows.life.box, neurons], data: data && shows.data.box, four: shows.four.box, net: netTab, challenge: challengeTab, power: powerTab, team: teamTab, design: designTab, formulas: shows.formulas.box, cone: shows.cone.box, news: newsTab, motion: shows.motion.box, light: shows.light.box, predict: ahead.box, why: shows.why.box, systems: shows.systems.box }, start: startTab, paradise, names, paint, books: id => BOOKS[id] ? literature(BOOKS[id]) : [],
     show: (tab, item) => shows[tab]?.show(item, true), give: values => given.set(values, false), open: values => setPlanet(draft(values)), quiet: () => { if (playing) { playing = false; player.textContent = u.walk; } },
   };
 }
