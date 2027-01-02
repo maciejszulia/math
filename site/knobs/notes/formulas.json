@@ -1,0 +1,334 @@
+{
+ "rectangle": {
+  "pl": {
+   "9": "Policz te same klocki rzędami i kolumnami.\nRzędy dają 5 + 5 + 5.\nKolumny dają 3 + 3 + 3 + 3 + 3.",
+   "12": "Rzędami: 5 + 5 + 5 = 15.\nKolumnami: 3 + 3 + 3 + 3 + 3 = 15.\nKlocki są te same, więc 3 × 5 = 5 × 3.",
+   "18": "Pole a × b opisuje prostokąt na płaszczyźnie, także przy bokach niecałkowitych.\nEuklides udowodnił przemienność mnożenia liczb w księdze VII, w twierdzeniu 16.\nNie każde mnożenie w matematyce jest przemienne, na przykład macierzy zwykle nie można zamienić miejscami."
+  },
+  "en": {
+   "9": "Count the same blocks by rows and by columns.\nThe rows give 5 + 5 + 5.\nThe columns give 3 + 3 + 3 + 3 + 3.",
+   "12": "By rows: 5 + 5 + 5 = 15.\nBy columns: 3 + 3 + 3 + 3 + 3 = 15.\nThe blocks are the same, so 3 × 5 = 5 × 3.",
+   "18": "The area a × b describes a rectangle in a flat plane, also with sides that are not whole.\nEuclid proved that multiplying numbers can be swapped, in Book VII, Proposition 16.\nNot every product in mathematics can be swapped, for example matrices usually cannot."
+  },
+  "books": [
+   [
+    "Szczepan Jeleński",
+    "Lilavati. Rozrywki matematyczne",
+    1992,
+    "https://data.bn.org.pl/api/institutions/bibs.json?id=1024173"
+   ],
+   [
+    "Richard Courant, Herbert Robbins",
+    "Co to jest matematyka?",
+    1998,
+    "https://data.bn.org.pl/api/institutions/bibs.json?id=1141375"
+   ],
+   [
+    "Euklides, opr. D. E. Joyce",
+    "Elements, Book VII, Proposition 16",
+    1998,
+    "https://mathcs.clarku.edu/~djoyce/java/elements/bookVII/propVII16.html"
+   ]
+  ]
+ },
+ "odd": {
+  "pl": {
+   "9": "Każdy nowy narożnik ma o dwa klocki więcej.\nDlatego dokładamy kolejne liczby nieparzyste.\nPo sześciu narożnikach jest 36 klocków.",
+   "12": "Narożnik numer n ma n klocków w górę i n − 1 w bok.\nTo razem 2n − 1, czyli kolejna liczba nieparzysta.\nPrzykład: 1 + 3 + 5 + 7 = 16 = 4 × 4.",
+   "18": "Wzór 1 + 3 + 5 + aż do (2n − 1) = n² działa dla każdej liczby naturalnej n.\nIndukcja: do n² dodajesz 2n + 1 i dostajesz (n + 1)².\nGalileusz w 1638 roku opisał, że bez oporu powietrza ciało spada w równych czasach o 1, 3, 5, 7 części."
+  },
+  "en": {
+   "9": "Each new corner has two blocks more.\nSo we add the next odd numbers.\nAfter six corners there are 36 blocks.",
+   "12": "Corner number n has n blocks going up and n − 1 sideways.\nThat is 2n − 1 together, the next odd number.\nExample: 1 + 3 + 5 + 7 = 16 = 4 × 4.",
+   "18": "The sum 1 + 3 + 5 up to (2n − 1) equals n² for every natural number n.\nInduction: you add 2n + 1 to n² and get (n + 1)².\nIn 1638 Galileo described that without air resistance a dropped body falls 1, 3, 5, 7 parts in equal times."
+  },
+  "books": [
+   [
+    "Richard Courant, Herbert Robbins",
+    "Co to jest matematyka?",
+    1998,
+    "https://data.bn.org.pl/api/institutions/bibs.json?id=1141375"
+   ],
+   [
+    "Galileo Galilei",
+    "Two New Sciences",
+    1638,
+    "https://en.wikipedia.org/wiki/Two_New_Sciences"
+   ],
+   [
+    "Wikipedia",
+    "Liczba kwadratowa",
+    2027,
+    "https://pl.wikipedia.org/wiki/Liczba_kwadratowa"
+   ]
+  ]
+ },
+ "stairs": {
+  "pl": {
+   "9": "Możesz też łączyć liczby w pary z dwóch końców.\nNa przykład 1 + 6, 2 + 5 i 3 + 4.\nKażda para daje 7, a par są trzy.",
+   "12": "Dwoje schodów po n stopni tworzy prostokąt n na n + 1.\nJedne schody to połowa: n × (n + 1) : 2.\nDla 100 stopni: 100 × 101 : 2 = 5050.",
+   "18": "Wzór n(n + 1) : 2 dotyczy sumy kolejnych liczb naturalnych od 1 do n.\nDla dowolnego ciągu arytmetycznego mnożysz liczbę wyrazów przez średnią pierwszego i ostatniego.\nPopularna opowieść mówi, że mały Gauss zsumował tak liczby od 1 do 100."
+  },
+  "en": {
+   "9": "You can also join the numbers in pairs from both ends.\nFor example 1 + 6, 2 + 5 and 3 + 4.\nEach pair makes 7, and there are three pairs.",
+   "12": "Two stairs of n steps make a rectangle n by n + 1.\nOne stair is half: n × (n + 1) : 2.\nFor 100 steps: 100 × 101 : 2 = 5050.",
+   "18": "The formula n(n + 1) : 2 is for the sum of natural numbers from 1 to n.\nFor any arithmetic series you multiply the number of terms by the mean of first and last.\nA popular story says that young Gauss added 1 to 100 this way."
+  },
+  "books": [
+   [
+    "Szczepan Jeleński",
+    "Lilavati. Rozrywki matematyczne",
+    1992,
+    "https://data.bn.org.pl/api/institutions/bibs.json?id=1024173"
+   ],
+   [
+    "Brian Hayes",
+    "Gauss's Day of Reckoning",
+    2006,
+    "https://doi.org/10.1511/2006.59.200"
+   ],
+   [
+    "Wikipedia",
+    "Liczba trójkątna",
+    2027,
+    "https://pl.wikipedia.org/wiki/Liczba_tr%C3%B3jk%C4%85tna"
+   ]
+  ]
+ },
+ "pythagoras": {
+  "pl": {
+   "9": "Duży kwadrat cały czas ma tę samą wielkość.\nCztery trójkąty też się nie zmieniają.\nDla boków 3 i 4 trzeci bok ma 5.",
+   "12": "Duży kwadrat ma bok a + b i cztery jednakowe trójkąty.\nWolne miejsce to raz c², a raz a² i b² razem.\nDlatego a² + b² = c², na przykład 9 + 16 = 25.",
+   "18": "Twierdzenie działa na płaszczyźnie, a na kuli nie, bo tam trójkąt może mieć trzy kąty proste.\nEuklides dowodzi też odwrotności: z a² + b² = c² wynika kąt prosty.\nBabilońska tabliczka Plimpton 322 z około 1800 roku p.n.e. zawiera takie trójki liczb."
+  },
+  "en": {
+   "9": "The big square keeps its size all the time.\nThe four triangles do not change either.\nFor sides 3 and 4 the third side is 5.",
+   "12": "The big square has side a + b and four equal triangles.\nThe empty space is once c², and once a² and b² together.\nSo a² + b² = c², for example 9 + 16 = 25.",
+   "18": "The theorem holds in a flat plane but not on a ball, where a triangle may have three right angles.\nEuclid also proves the converse: a² + b² = c² means a right angle.\nThe Babylonian tablet Plimpton 322 of about 1800 BC holds such triples of numbers."
+  },
+  "books": [
+   [
+    "Szczepan Jeleński",
+    "Śladami Pitagorasa",
+    1995,
+    "https://data.bn.org.pl/api/institutions/bibs.json?id=1009510"
+   ],
+   [
+    "Euklides, opr. D. E. Joyce",
+    "Elements, Book I, Proposition 47",
+    1998,
+    "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI47.html"
+   ],
+   [
+    "Euklides, opr. D. E. Joyce",
+    "Elements, Book I, Proposition 48",
+    1998,
+    "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/propI48.html"
+   ],
+   [
+    "Eleanor Robson",
+    "Neither Sherlock Holmes nor Babylon: a reassessment of Plimpton 322",
+    2001,
+    "https://doi.org/10.1006/hmat.2001.2317"
+   ]
+  ]
+ },
+ "pizza": {
+  "pl": {
+   "9": "Kawałki nic nie tracą przy przekładaniu.\nNowy kształt ma więc tyle samo pizzy co koło.\nJego góra i dół to pocięty brzeg pizzy.",
+   "12": "Cały brzeg ma 2 × π × r, więc dół prostokąta ma π × r.\nWysokość to r, więc pole to π × r².\nDla r = 10 cm wychodzi około 314 cm².",
+   "18": "Skończona liczba kawałków daje falisty brzeg, a prostokąt powstaje dopiero w granicy.\nWzór π × r² dotyczy koła na płaszczyźnie.\nArchimedes w III wieku p.n.e. pokazał, że pole koła równa się polu trójkąta prostokątnego o przyprostokątnych: promień i obwód."
+  },
+  "en": {
+   "9": "The slices lose nothing when you move them.\nSo the new shape holds as much pizza as the circle.\nIts top and bottom are the cut edge of the pizza.",
+   "12": "The whole edge is 2 × π × r, so the bottom is π × r.\nThe height is r, so the area is π × r².\nFor r = 10 cm this is about 314 cm².",
+   "18": "A finite number of slices gives a wavy edge, and the rectangle appears only in the limit.\nThe formula π × r² is for a circle in a flat plane.\nIn the third century BC Archimedes showed that a circle equals a triangle with legs radius and circumference."
+  },
+  "books": [
+   [
+    "Marek Kordos",
+    "Wykłady z historii matematyki",
+    1994,
+    "https://data.bn.org.pl/api/institutions/bibs.json?id=1005757"
+   ],
+   [
+    "Archimedes, red. T. L. Heath",
+    "The Works of Archimedes",
+    1897,
+    "https://openlibrary.org/works/OL1099243W"
+   ],
+   [
+    "Wikipedia",
+    "Koło",
+    2027,
+    "https://pl.wikipedia.org/wiki/Ko%C5%82o"
+   ]
+  ]
+ },
+ "wheel": {
+  "pl": {
+   "9": "Większe koło jedzie na jeden obrót dalej.\nJego średnica jest jednak też większa.\nDlatego średnice mieszczą się na drodze zawsze tyle samo razy.",
+   "12": "Koło o średnicy 10 cm przejeżdża na obrót około 31,4 cm.\nKoło o średnicy 20 cm przejeżdża około 62,8 cm.\nDroga podzielona przez średnicę daje w obu przypadkach π.",
+   "18": "Stały iloraz obwodu i średnicy to cecha płaszczyzny, na kuli jest on mniejszy.\nArchimedes, używając 96-kąta, pokazał, że π leży między 223/71 a 22/7.\nLambert dowiódł niewymierności π w XVIII wieku, a Lindemann przestępności w 1882 roku."
+  },
+  "en": {
+   "9": "A bigger wheel goes farther in one turn.\nBut its diameter is bigger too.\nSo the road always holds the diameter the same number of times.",
+   "12": "A wheel 10 cm wide rolls about 31.4 cm in one turn.\nA wheel 20 cm wide rolls about 62.8 cm.\nRoad divided by diameter gives π in both cases.",
+   "18": "A fixed ratio of circumference to diameter belongs to the flat plane, on a ball it is smaller.\nWith a 96-sided polygon Archimedes showed that π lies between 223/71 and 22/7.\nLambert proved π irrational in the 18th century, Lindemann proved it transcendental in 1882."
+  },
+  "books": [
+   [
+    "Marek Kordos",
+    "Wykłady z historii matematyki",
+    1994,
+    "https://data.bn.org.pl/api/institutions/bibs.json?id=1005757"
+   ],
+   [
+    "Ferdinand Lindemann",
+    "Ueber die Zahl π",
+    1882,
+    "https://doi.org/10.1007/BF01446522"
+   ],
+   [
+    "Archimedes, red. T. L. Heath",
+    "The Works of Archimedes",
+    1897,
+    "https://openlibrary.org/works/OL1099243W"
+   ]
+  ]
+ },
+ "halves": {
+  "pl": {
+   "9": "Po każdym kroku zostaje mniej wolnego miejsca.\nPo ośmiu krokach to jedna część z 256.\nNa rysunku ledwo ją widać.",
+   "12": "Po n krokach zostaje 1 : 2ⁿ kwadratu.\nPo 10 krokach to tylko 1 : 1024.\nSuma kawałków dochodzi do 1 tak blisko, jak chcesz.",
+   "18": "Nieskończona suma oznacza granicę sum częściowych, a nie dodawanie, które ktoś kiedyś skończy.\nSzereg geometryczny z ilorazem q zbiega, gdy |q| < 1.\nZenon z Elei pytał o to w paradoksie dychotomii, który znamy z Arystotelesa."
+  },
+  "en": {
+   "9": "After each step less empty space is left.\nAfter eight steps it is one part in 256.\nYou can hardly see it in the picture.",
+   "12": "After n steps 1 : 2ⁿ of the square is left.\nAfter 10 steps that is only 1 : 1024.\nThe sum of the pieces comes as close to 1 as you like.",
+   "18": "An endless sum means the limit of partial sums, not an addition that someone finishes.\nA geometric series with ratio q converges when |q| < 1.\nZeno of Elea asked about this in the dichotomy paradox, known to us from Aristotle."
+  },
+  "books": [
+   [
+    "Richard Courant, Herbert Robbins",
+    "Co to jest matematyka?",
+    1998,
+    "https://data.bn.org.pl/api/institutions/bibs.json?id=1141375"
+   ],
+   [
+    "Euklides, opr. D. E. Joyce",
+    "Elements, Book IX, Proposition 35",
+    1998,
+    "https://mathcs.clarku.edu/~djoyce/java/elements/bookIX/propIX35.html"
+   ],
+   [
+    "Wikipedia",
+    "Paradoksy Zenona z Elei",
+    2027,
+    "https://pl.wikipedia.org/wiki/Paradoksy_Zenona_z_Elei"
+   ]
+  ]
+ },
+ "light": {
+  "pl": {
+   "9": "To samo światło trafia na coraz większą ścianę.\nDlatego na jedno okienko przypada go mniej.\nŚwiatło po drodze nie ginie, tylko się rozkłada.",
+   "12": "Dwa razy dalej plama ma cztery razy większe pole.\nJedno okienko dostaje więc 1/4 światła.\nDziesięć razy dalej dostaje 1/100.",
+   "18": "Prawo działa dla małego źródła świecącego równo na wszystkie strony, bez pochłaniania i odbić.\nWiązka lasera i długa świetlówka oglądana z bliska słabną inaczej.\nKepler opisał to prawo dla światła w 1604 roku."
+  },
+  "en": {
+   "9": "The same light falls on a bigger and bigger wall.\nSo each window gets less of it.\nThe light is not used up on the way, it spreads.",
+   "12": "Twice as far the patch has four times the area.\nSo one window gets 1/4 of the light.\nTen times as far it gets 1/100.",
+   "18": "The law holds for a small source that shines equally in all directions, without absorption or reflections.\nA laser beam and a long tube lamp seen up close weaken differently.\nKepler described this law for light in 1604."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Astronomy 2e: The Behavior of Light",
+    2022,
+    "https://openstax.org/books/astronomy-2e/pages/5-1-the-behavior-of-light"
+   ],
+   [
+    "Johannes Kepler",
+    "Ad Vitellionem paralipomena",
+    1604,
+    "https://openlibrary.org/works/OL2954101W"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 2: Energia niesiona przez fale elektromagnetyczne",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-2/pages/16-3-energia-niesiona-przez-fale-elektromagnetyczne"
+   ]
+  ]
+ },
+ "push": {
+  "pl": {
+   "9": "Masz jedną skrzynkę i popychasz ją.\nPotem popychasz cztery tak samo mocno.\nPo tej samej chwili cztery jadą cztery razy wolniej.",
+   "12": "Wzór można przestawić: a = F : m.\nDla F = 6 i m = 2 wychodzi a = 3.\nF to siła wypadkowa, więc tarcie trzeba odjąć od pchnięcia.",
+   "18": "F = m × a działa w układzie inercjalnym, dla stałej masy i prędkości dużo mniejszych od światła.\nNewton w 1687 roku pisał o zmianie ruchu proporcjonalnej do siły.\nZapis w postaci F = ma pojawił się później, u Hermanna i Eulera w XVIII wieku."
+  },
+  "en": {
+   "9": "You have one box and you push it.\nThen you push four just as hard.\nAfter the same time the four move four times more slowly.",
+   "12": "The formula can be turned round: a = F : m.\nFor F = 6 and m = 2 you get a = 3.\nF is the net force, so friction must be taken off the push.",
+   "18": "F = m × a holds in an inertial frame, for fixed mass and speeds far below that of light.\nIn 1687 Newton wrote of a change of motion proportional to the force.\nThe form F = ma came later, with Hermann and Euler in the 18th century."
+  },
+  "books": [
+   [
+    "Isaac Newton",
+    "Matematyczne zasady filozofii przyrody",
+    2011,
+    "https://data.bn.org.pl/api/institutions/bibs.json?id=2711400"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Druga zasada dynamiki Newtona",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/5-3-druga-zasada-dynamiki-newtona"
+   ],
+   [
+    "Wikipedia",
+    "Newton's laws of motion",
+    2027,
+    "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion"
+   ]
+  ]
+ },
+ "energy": {
+  "pl": {
+   "9": "Wzór mówi, ile energii odpowiada danej masie.\nNikt nie umie wyjąć całej tej energii z rodzynka.\nSłońce zamienia w światło tylko maleńką część masy swojego paliwa.",
+   "12": "Weź m = 0,001 kg i c równe około 300 000 000 m/s.\nWtedy E to około 90 bilionów dżuli.\nLampa 10 W zużywa 10 dżuli w każdej sekundzie.\nCałą tę energię dałaby dopiero pełna zamiana masy.",
+   "18": "E = mc² to energia spoczynkowa, a dla ruchu obowiązuje E² = (pc)² + (mc²)².\nEinstein w 1905 roku pokazał, że ciało oddające energię traci masę.\nPrzy łączeniu wodoru w hel w energię zamienia się tylko około 0,7% masy."
+  },
+  "en": {
+   "9": "The formula says how much energy goes with a mass.\nNobody can get all of that energy out of a raisin.\nThe Sun turns only a tiny part of its fuel into light.",
+   "12": "Take m = 0.001 kg and c of about 300,000,000 m/s.\nThen E is about 90 trillion joules.\nA 10 W lamp uses 10 joules every second.\nOnly turning all the mass into energy would give all of it.",
+   "18": "E = mc² is the rest energy, and for motion E² = (pc)² + (mc²)² holds.\nIn 1905 Einstein showed that a body that gives off energy loses mass.\nWhen hydrogen fuses into helium, only about 0.7% of the mass turns into energy."
+  },
+  "books": [
+   [
+    "Albert Einstein, Leopold Infeld",
+    "Ewolucja fizyki",
+    1998,
+    "https://data.bn.org.pl/api/institutions/bibs.json?id=1335491"
+   ],
+   [
+    "Albert Einstein",
+    "Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig?",
+    1905,
+    "https://doi.org/10.1002/andp.19053231314"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 3: Energia relatywistyczna",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-3/pages/5-9-energia-relatywistyczna"
+   ],
+   [
+    "OpenStax",
+    "Astronomy 2e: Mass, Energy, and the Theory of Relativity",
+    2022,
+    "https://openstax.org/books/astronomy-2e/pages/16-2-mass-energy-and-the-theory-of-relativity"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "flash": {
+  "pl": {
+   "9": "Światło robi prawie 300 000 kilometrów w sekundę.\nPo sekundzie krąg światła byłby prawie przy Księżycu.\nDlatego rysujemy czas w latach, a drogę w latach świetlnych.",
+   "12": "Ściany stożka to zbiór zdarzeń, do których dociera błysk.\nWnętrze stożka to wszystko, na co możesz jeszcze wpłynąć.\nTo, co leży poza nim, na razie jest dla ciebie nieosiągalne.",
+   "18": "Stożek świetlny opisuje równanie x² + y² + z² = c²t².\nRysunek pomija jeden wymiar przestrzeni, więc rosnąca sfera wygląda jak rosnący okrąg.\nStożek jest taki sam dla każdego obserwatora, a to podstawa przyczynowości w teorii względności."
+  },
+  "en": {
+   "9": "Light runs almost 300,000 kilometres each second.\nAfter one second the circle would almost reach the Moon.\nSo we draw time in years and distance in light-years.",
+   "12": "The walls of the cone are all events that the flash reaches.\nInside the cone lies everything that you can still change.\nWhat lies outside is out of your reach for now.",
+   "18": "The light cone is described by x² + y² + z² = c²t².\nThe picture drops one dimension of space, so a growing sphere looks like a growing circle.\nThe cone is the same for every observer, and causality in relativity rests on that."
+  },
+  "books": [
+   [
+    "Albert Einstein",
+    "Zur Elektrodynamik bewegter Körper",
+    1905,
+    "https://doi.org/10.1002/andp.19053221004"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 3: Dylatacja czasu",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-3/pages/5-3-dylatacja-czasu"
+   ],
+   [
+    "Venkatesa Chandrasekaran",
+    "An algebraic quantization of gravity from the null cone",
+    2026,
+    "https://arxiv.org/abs/2611.34924"
+   ]
+  ]
+ },
+ "trip": {
+  "pl": {
+   "9": "Rok świetlny to droga, którą światło pokonuje w rok.\nTrzy lata tam i trzy z powrotem to sześć lat.\nPrawdziwa rakieta leci dużo wolniej niż światło.",
+   "12": "Wspólna część dwóch stożków nazywa się diamentem przyczynowym.\nTo wszystkie miejsca i chwile, które możesz odwiedzić między startem a powrotem.\nIm więcej masz czasu, tym większy jest twój diament.",
+   "18": "Diament przyczynowy to przecięcie przyszłości jednego zdarzenia z przeszłością drugiego.\nPrzy prędkości bliskiej c zegar podróżnika zmierzyłby mniej czasu niż zegar na Ziemi.\nCytowana praca liczy właśnie, ile stanów kwantowych mieści taki diament."
+  },
+  "en": {
+   "9": "A light-year is how far light goes in a year.\nThree years there and three back make six years.\nA real rocket flies much slower than light.",
+   "12": "The common part of two cones is called a causal diamond.\nIt holds all places and moments that you can visit between start and return.\nThe more time you have, the bigger your diamond.",
+   "18": "A causal diamond is the future of one event crossed with the past of another.\nClose to the speed c, the traveller's clock would measure less time than a clock on Earth.\nThe cited paper counts how many quantum states such a diamond can hold."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 3: Dylatacja czasu",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-3/pages/5-3-dylatacja-czasu"
+   ],
+   [
+    "Stephen Hawking",
+    "Krótka historia czasu",
+    1988,
+    "https://pl.wikipedia.org/wiki/Kr%C3%B3tka_historia_czasu"
+   ],
+   [
+    "Venkatesa Chandrasekaran",
+    "An algebraic quantization of gravity from the null cone",
+    2026,
+    "https://arxiv.org/abs/2611.34924"
+   ]
+  ]
+ },
+ "bend": {
+  "pl": {
+   "9": "Masa zakrzywia przestrzeń, a światło idzie po tej krzywej.\nTak działa soczewka grawitacyjna.\nAstronomowie oglądają przez nią bardzo dalekie galaktyki.",
+   "12": "Dwa razy większa masa skręca promień dwa razy mocniej.\nDwa razy większa odległość od środka skręca go dwa razy słabiej.\nPrzy brzegu Słońca kąt wynosi mniej niż dwie sekundy kątowe.",
+   "18": "Pełny wzór to α = 4GM : (c²b), a przy brzegu Słońca daje około 1,75 sekundy kątowej.\nWzór działa dla małych kątów, daleko od horyzontu czarnej dziury.\nPomiar z zaćmienia w 1919 roku zgadzał się z teorią Einsteina."
+  },
+  "en": {
+   "9": "Mass bends space, and light follows the bend.\nThis is how a gravitational lens works.\nAstronomers use it to see very distant galaxies.",
+   "12": "Twice the mass turns a ray twice as much.\nTwice the distance from the middle turns it half as much.\nAt the edge of the Sun the angle is under two arcseconds.",
+   "18": "The full formula is α = 4GM : (c²b), and at the edge of the Sun it gives about 1.75 arcseconds.\nIt holds for small angles, far from the horizon of a black hole.\nThe eclipse measurement of 1919 agreed with Einstein's theory."
+  },
+  "books": [
+   [
+    "F. Dyson, A. Eddington, C. Davidson",
+    "A determination of the deflection of light by the sun's gravitational field",
+    1920,
+    "https://doi.org/10.1098/rsta.1920.0009"
+   ],
+   [
+    "Wikipedia",
+    "Soczewkowanie grawitacyjne",
+    2027,
+    "https://pl.wikipedia.org/wiki/Soczewkowanie_grawitacyjne"
+   ],
+   [
+    "Stephen Hawking",
+    "Krótka historia czasu",
+    1988,
+    "https://pl.wikipedia.org/wiki/Kr%C3%B3tka_historia_czasu"
+   ]
+  ]
+ },
+ "tiles": {
+  "pl": {
+   "9": "Czarna dziura to miejsce, z którego nie wraca nawet światło.\nJej brzeg nazywamy horyzontem.\nKafelki na rysunku są ogromne, a prawdziwe są niewyobrażalnie małe.",
+   "12": "Litera S to entropia, czyli miara ukrytej informacji.\nZwykle rośnie ona z objętością, a tutaj rośnie z powierzchnią.\nTo jedna z największych zagadek fizyki.",
+   "18": "Pełny wzór Bekensteina i Hawkinga to S = k·c³·A : (4·G·ħ).\nJeden kafelek to pole długości Plancka do kwadratu, około 2,6 razy 10 do potęgi minus 70 metra kwadratowego.\nAutor cytowanej pracy zgłasza też małą poprawkę logarytmiczną, a praca czeka na sprawdzenie."
+  },
+  "en": {
+   "9": "A black hole is a place from which even light cannot return.\nIts edge is called the horizon.\nThe tiles here are huge, the real ones are unimaginably small.",
+   "12": "The letter S is entropy, a measure of hidden information.\nUsually it grows with volume, but here it grows with the surface.\nThis is one of the greatest puzzles in physics.",
+   "18": "The full formula of Bekenstein and Hawking is S = k·c³·A : (4·G·ħ).\nOne tile is the Planck length squared, about 2.6 times 10 to the power of minus 70 square metres.\nThe author of the cited paper also reports a small logarithmic correction, and the paper still waits for checking."
+  },
+  "books": [
+   [
+    "Jacob Bekenstein",
+    "Black Holes and Entropy",
+    1973,
+    "https://doi.org/10.1103/PhysRevD.7.2333"
+   ],
+   [
+    "Stephen Hawking",
+    "Particle creation by black holes",
+    1975,
+    "https://doi.org/10.1007/BF02345020"
+   ],
+   [
+    "NASA Space Place",
+    "What Is a Black Hole?",
+    2027,
+    "https://spaceplace.nasa.gov/black-holes/en/"
+   ],
+   [
+    "Venkatesa Chandrasekaran",
+    "An algebraic quantization of gravity from the null cone",
+    2026,
+    "https://arxiv.org/abs/2611.34924"
+   ]
+  ]
+ }
+}

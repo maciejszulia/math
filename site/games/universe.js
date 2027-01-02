@@ -4,10 +4,10 @@ import { HOME, SI, atom, world } from "../knobs/physics.js";
 import { Hero, drawWorld } from "../knobs/scene.js";
 
 export const words = {
-  pl: { goal: "Skocz na dach! Zmniejsz ciążenie.", star: "Ojej, Słońce zgasło! Zrób cięższy elektron.", neon: "Słońce świeci! Teraz zrób zielony neon.", win: "Brawo! Nagięty świat działa po twojemu.",
-    gravity: "ciążenie", electron: "elektron", quantum: "kwanty", atom: "atom", lamp: "neon" },
-  en: { goal: "Jump onto the roof! Make gravity weaker.", star: "Oh, the Sun went out! Make the electron heavier.", neon: "The Sun shines! Now make a green neon.", win: "Well done! The bent world works your way.",
-    gravity: "gravity", electron: "electron", quantum: "quantum", atom: "atom", lamp: "neon" },
+  pl: { goal: "Skocz na dach! Zmniejsz ciążenie.", star: "Ojej, Słońce zgasło! Zrób cięższy elektron.", neon: "Słońce świeci! Teraz zrób zieloną lampę.", win: "Brawo! Nagięty świat działa po twojemu.",
+    gravity: "ciążenie", electron: "elektron", quantum: "kwanty", atom: "atom", lamp: "lampa" },
+  en: { goal: "Jump onto the roof! Make gravity weaker.", star: "Oh, the Sun went out! Make the electron heavier.", neon: "The Sun shines! Now make a green lamp.", win: "Well done! The bent world works your way.",
+    gravity: "gravity", electron: "electron", quantum: "quantum", atom: "atom", lamp: "lamp" },
 };
 
 // The second way: everything must follow from simple products of the knobs, as on the back of an envelope.
@@ -16,7 +16,7 @@ export function check() {
   for (const [G, m, h] of [[0.1, 1, 1], [0.1, 12, 1], [0.2, 15, 2], [3, 0.5, 0.7]]) {
     const w = world({ ...HOME, G, m, h });
     near(w.jump, home.jump / G, "the jump");
-    near(w.line, home.line * h ** 3 / m, "the colour of the neon");
+    near(w.line, home.line * h ** 3 / m, "the colour of the lamp");
     near(w.lightest, home.lightest * m ** -0.75 * G ** -1.5, "the lightest star");
   }
   near(atom(HOME).size, SI.epsilon0 * SI.h ** 2 / (Math.PI * SI.m * SI.e ** 2), "the size of the atom");

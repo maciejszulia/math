@@ -2,6 +2,7 @@
 // The pictures show the known ideas that the paper starts from. Distances are in light-years and times in years, so light always moves along 45 degrees.
 import { INK, WHITE, BLUE, ORANGE, GREEN, PINK, YELLOW } from "../kit.js";
 import { band, camera, paint, ring } from "./space.js";
+const comma = () => globalThis.document?.documentElement.lang === "en" ? "." : ",";
 
 const NIGHT = "#131a33", STAR = 3;
 export const reach = T => T / 2; // out and back at the speed of light
@@ -58,7 +59,7 @@ export const CONES = [
       const at = (i, a) => { const q = Math.PI * i / rows; return [R * Math.sin(q) * Math.cos(a), R * Math.sin(q) * Math.sin(a), R * Math.cos(q)]; };
       for (let i = 0; i < rows; i++) { const n = Math.max(4, Math.round(2 * rows * Math.sin(Math.PI * (i + 0.5) / rows))); for (let j = 0; j < n; j++) { const a = 2 * Math.PI * j / n, b = 2 * Math.PI * (j + 1) / n, lit = (i * 7 + j * 13) % 4 === Math.floor(t * 0.8) % 4; faces.push({ at: [at(i + 0.02, a), at(i + 0.02, b), at(i + 1, b), at(i + 1, a)], fill: lit ? YELLOW : "#39447a", edge: NIGHT }); } }
       paint(p, see, faces.filter(f => { const m = f.at.reduce((s, v) => s.map((x, k) => x + v[k] / 4), [0, 0, 0]); return see(m.map(x => x * 1.05))[2] > see(m)[2]; })); // only the near half
-      p.text(`A × ${(R * R).toFixed(1).replace(".", ",")}`, 120, 486, 34, { color: YELLOW, bold: true }); p.text(`V × ${(R ** 3).toFixed(1).replace(".", ",")}`, 300, 486, 34, { color: "#8f9bd0", bold: true });
+      p.text(`A × ${(R * R).toFixed(1).replace(".", comma())}`, 120, 486, 34, { color: YELLOW, bold: true }); p.text(`V × ${(R ** 3).toFixed(1).replace(".", comma())}`, 300, 486, 34, { color: "#8f9bd0", bold: true });
       p.human(530, 508, 24, { t, mood: R > 2.5 ? "wow" : "happy" });
     } },
 ];

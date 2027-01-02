@@ -34,7 +34,7 @@ export function start(lab, { lang, memory, speak, sound }) {
   };
   const small = x => Number.isInteger(x) && x >= 0 && x < 100 ? x : 0, text = x => typeof x === "string" ? x.slice(0, 120) : "", level = old.skill ?? {};
   Object.assign(my, {
-    rooms: words(old.rooms), did: words(old.did), designs: (Array.isArray(old.designs) ? old.designs : []).filter(d => d && Array.isArray(d.values) && Array.isArray(d.things)).slice(0, 30).map(d => ({ ...d, name: text(d.name) })), made: words(old.made), joint: words(old.joint), rules: words(old.rules), goal: text(old.goal), own: text(old.own), power: old.power === true, right: Number.isInteger(old.right) ? old.right : 0,
+    misses: (Array.isArray(old.misses) ? old.misses : []).filter(x => Array.isArray(x) && typeof x[0] === "string" && Number.isFinite(x[1])).slice(-60), level: [7, 9, 12, 18].includes(old.level) ? old.level : 7, rooms: words(old.rooms), did: words(old.did), designs: (Array.isArray(old.designs) ? old.designs : []).filter(d => d && Array.isArray(d.values) && Array.isArray(d.things)).slice(0, 30).map(d => ({ ...d, name: text(d.name) })), made: words(old.made), joint: words(old.joint), rules: words(old.rules), goal: text(old.goal), own: text(old.own), power: old.power === true, right: Number.isInteger(old.right) ? old.right : 0,
     look: Object.fromEntries(["skin", "hair", "style", "shirt"].map(k => [k, small(old.look?.[k])])), skill: { level: clamp(small(level.level), 1, 10), tries: small(level.tries), recent: words(level.recent) },
   });
   const keep = () => memory.set("knobs", my), once = (list, value) => { if (list.includes(value)) return false; list.push(value); keep(); return true; };
@@ -474,7 +474,7 @@ export function start(lab, { lang, memory, speak, sound }) {
 
   // ---------------------------------------------------------------- the tabs
   const all = { ...extra.panels, world: worldTab, law: lawTab, secret: secretTab, two: twoTab, quanta: quantaTab, mind: mindTab, garden: gardenTab };
-  const GROUPS = { start: ["start"], know: ["life", "formulas", "data", "cone", "four", "net", "quanta"], bend: ["design", "world", "law", "power"], play: ["challenge", "secret", "two", "team"], mine: ["mind", "garden"] };
+  const GROUPS = { start: ["start"], physics: ["motion", "light", "formulas", "cone", "four", "quanta"], know: ["life", "data", "net", "news"], bend: ["design", "world", "law", "power"], play: ["challenge", "predict", "secret", "two", "team"], mine: ["mind", "garden"] };
   for (const g in GROUPS) GROUPS[g] = GROUPS[g].filter(id => id === "start" || all[id]);
   const names = Object.values(GROUPS).flat(), panels = { ...all, start: extra.start(names.slice(1)) }, last2 = {};
   const tabs = names.map(id => h("button", { type: "button", role: "tab", id: "tab-" + id, "aria-controls": "panel-" + id, onclick: () => { tab(id); history.replaceState(null, "", "#" + id); speak(t.hello[id]); } }, t.tabs[id], h("small", {}, t.ages[id])));
@@ -488,6 +488,7 @@ export function start(lab, { lang, memory, speak, sound }) {
     tabs.forEach((b, i) => { b.hidden = !GROUPS[group].includes(names[i]); });
     bar.hidden = GROUPS[group].length < 2;
     names.forEach((n, i) => { tabs[i].setAttribute("aria-selected", n === id); tabs[i].tabIndex = n === id ? 0 : -1; sheets[i].hidden = n !== id; });
+    bar.scrollTo({ left: tabs[names.indexOf(id)].offsetLeft - bar.offsetLeft - 24 }); // on a phone the tabs are one strip
     if (id === "garden") grow();
     if (id === "secret") film = { path: flight(my.steps, 8).path, text: "" };
   }

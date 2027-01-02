@@ -1,0 +1,362 @@
+{
+ "fall": {
+  "pl": {
+   "9": "W 1971 roku astronauta David Scott zrobił to na Księżycu.\nPuścił młotek i piórko w tej samej chwili.\nOba dotknęły gruntu razem.",
+   "12": "Księżyc przyciąga około sześć razy słabiej niż Ziemia.\nDlatego wszystko spada tam spokojniej i łatwiej to zobaczyć.\nNa Ziemi piórko hamuje powietrze, a młotek prawie tego nie czuje.",
+   "18": "Prędkość rośnie równo z czasem, a droga z kwadratem czasu: h = g × t² : 2.\nMasa znika z rachunku, bo cięższe ciało jest mocniej ciągnięte i równie trudniej je rozpędzić.\nNa Ziemi g wynosi około 9,81 metra na sekundę w każdej sekundzie, a na Księżycu 1,62."
+  },
+  "en": {
+   "9": "In 1971 the astronaut David Scott tried this on the Moon.\nHe let go of a hammer and a feather together.\nBoth touched the ground at the same time.",
+   "12": "The Moon pulls about six times more weakly than the Earth.\nSo things fall more slowly there and you can watch them.\nOn Earth air slows a feather, but a hammer hardly feels it.",
+   "18": "Speed grows evenly with time, and distance with time squared: h = g × t² : 2.\nMass drops out, because a heavier body is pulled harder and is equally harder to speed up.\nOn Earth g is about 9.81 metres per second every second, on the Moon 1.62."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Spadek swobodny i rzut pionowy",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/3-5-spadek-swobodny-i-rzut-pionowy"
+   ],
+   [
+    "Wikipedia",
+    "Spadek swobodny",
+    2027,
+    "https://pl.wikipedia.org/wiki/Spadek_swobodny"
+   ],
+   [
+    "NASA, David R. Williams",
+    "The Apollo 15 Hammer-Feather Drop",
+    2023,
+    "https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html"
+   ]
+  ]
+ },
+ "throw": {
+  "pl": {
+   "9": "Piłka leci po łuku, który nazywa się parabolą.\nDo przodu leci równo, a w dół coraz szybciej.\nDwa proste ruchy razem robią jeden łuk.",
+   "12": "Niski rzut leci krótko, bo piłka szybko spada.\nBardzo wysoki rzut idzie głównie w górę, więc też ląduje blisko.\nKąty 30 i 60 stopni dają tę samą odległość.",
+   "18": "Ruch poziomy i pionowy można liczyć osobno, bo bez powietrza nie wpływają na siebie.\nZasięg d = v² × sin 2α : g ma maksimum, gdy sin 2α równa się 1.\nOpór powietrza skraca lot i sprawia, że najlepszy kąt jest zwykle mniejszy niż 45 stopni."
+  },
+  "en": {
+   "9": "The ball flies along a curve called a parabola.\nForward it moves evenly, and downward faster and faster.\nTwo simple motions together make one curve.",
+   "12": "A low throw flies briefly, because the ball soon comes down.\nA very high throw goes mostly up, so it lands near too.\nAngles of 30 and 60 degrees give the same distance.",
+   "18": "Level and upright motion can be counted separately, since without air they do not affect each other.\nThe range d = v² × sin 2α : g is largest when sin 2α equals 1.\nAir drag shortens the flight and usually makes the best angle smaller than 45 degrees."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Rzuty",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/4-3-rzuty"
+   ],
+   [
+    "Wikipedia",
+    "Rzut ukośny",
+    2027,
+    "https://pl.wikipedia.org/wiki/Rzut_uko%C5%9Bny"
+   ]
+  ]
+ },
+ "push": {
+  "pl": {
+   "9": "Podłoga i skrzynia mają maleńkie nierówności.\nTe nierówności zaczepiają o siebie i hamują ruch.\nTo właśnie jest tarcie.",
+   "12": "Dla stali na lodzie liczba μ wynosi tylko około 0,02.\nDlatego łyżwy i sanki jadą tak daleko.\nBez tarcia nie dałoby się jednak chodzić ani zahamować roweru.",
+   "18": "Siła tarcia ślizgowego to μ razy nacisk, więc opóźnienie wynosi μ × g.\nMasa się skraca: ciężka i lekka skrzynia z tą samą prędkością przejadą tyle samo.\nTarcie spoczynkowe jest zwykle większe niż ślizgowe, dlatego ruszyć skrzynię jest trudniej niż pchać."
+  },
+  "en": {
+   "9": "The floor and the crate have tiny bumps.\nThe bumps catch each other and slow the motion.\nThat is friction.",
+   "12": "For steel on ice the number μ is only about 0.02.\nThat is why skates and sledges go so far.\nWithout friction you could not walk or stop a bike.",
+   "18": "Sliding friction is μ times the load, so the slowing down equals μ × g.\nMass cancels: a heavy and a light crate with the same speed slide equally far.\nStatic friction is usually larger than sliding friction, so starting a crate is harder than pushing it."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Tarcie",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/6-2-tarcie"
+   ],
+   [
+    "Wikipedia",
+    "Tarcie",
+    2027,
+    "https://pl.wikipedia.org/wiki/Tarcie"
+   ]
+  ]
+ },
+ "rocket": {
+  "pl": {
+   "9": "Rzuć piłkę, stojąc na rolkach, a pojedziesz do tyłu.\nRakieta robi to samo z gorącym gazem.\nGaz leci w jedną stronę, a rakieta w drugą.",
+   "12": "Rakieta nie odpycha się od powietrza ani od ziemi.\nOdpycha się od tego, co sama wyrzuca.\nIm szybciej i więcej wyrzuca, tym bardziej przyspiesza.",
+   "18": "Łączny pęd rakiety i gazu się nie zmienia, choć każda część przyspiesza.\nKażda następna porcja daje trochę więcej, bo rakieta jest już lżejsza.\nSuma takich porcji prowadzi do wzoru Ciołkowskiego: przyrost prędkości = u × ln(M₀ : M₁)."
+  },
+  "en": {
+   "9": "Throw a ball while on skates, and you roll backwards.\nA rocket does the same with hot gas.\nThe gas goes one way and the rocket the other.",
+   "12": "A rocket does not push against the air or the ground.\nIt pushes against what it throws out itself.\nThe faster and the more it throws, the more it speeds up.",
+   "18": "The total momentum of rocket and gas stays the same, although each part speeds up.\nEach next portion gives a bit more, because the rocket is already lighter.\nAdding up such portions leads to the Tsiolkovsky formula: gain of speed = u × ln(M₀ : M₁)."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Napęd rakietowy",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/9-7-naped-rakietowy"
+   ],
+   [
+    "Wikipedia",
+    "Zasada zachowania pędu",
+    2027,
+    "https://pl.wikipedia.org/wiki/Zasada_zachowania_p%C4%99du"
+   ],
+   [
+    "Wikipedia",
+    "Silnik rakietowy",
+    2027,
+    "https://pl.wikipedia.org/wiki/Silnik_rakietowy"
+   ]
+  ]
+ },
+ "lever": {
+  "pl": {
+   "9": "Huśtawka to dźwignia z podparciem w środku.\nKto siedzi dalej, ten ma większą moc obracania.\nDlatego mały może zrównoważyć dużego.",
+   "12": "Pomnóż masę przez odległość od środka po każdej stronie.\nStrona z większym wynikiem opada.\nGdy wyniki są równe, deska zostaje w równowadze.",
+   "18": "Siła razy ramię to moment siły, czyli miara tego, jak mocno coś obraca.\nW równowadze momenty w obie strony się znoszą.\nDźwignia daje większą siłę za cenę dłuższej drogi, więc pracy nie ubywa."
+  },
+  "en": {
+   "9": "A seesaw is a lever with a support in the middle.\nWhoever sits farther has more turning power.\nSo a small one can balance a big one.",
+   "12": "Multiply mass by the distance from the middle on each side.\nThe side with the bigger result goes down.\nWhen the results are equal, the plank stays balanced.",
+   "18": "Force times arm is called torque, a measure of how strongly something turns.\nIn balance the torques in the two directions cancel.\nA lever gives more force for a longer way, so no work is saved."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Moment siły",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/10-6-moment-sily"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Warunki równowagi statycznej",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/12-1-warunki-rownowagi-statycznej"
+   ],
+   [
+    "Wikipedia",
+    "Dźwignia",
+    2027,
+    "https://pl.wikipedia.org/wiki/D%C5%BAwignia"
+   ]
+  ]
+ },
+ "pendulum": {
+  "pl": {
+   "9": "Wahadło o długości metra idzie w jedną stronę około sekundę.\nDlatego wiele dobrych zegarów miało takie wahadła.\nTik i tak, po sekundzie każde.",
+   "12": "Cztery razy dłuższy sznurek daje dwa razy dłuższe wahnięcie.\nCięższa kulka waha się w tym samym rytmie.\nW 1656 roku Christiaan Huygens zbudował zegar z wahadłem.",
+   "18": "Wzór T = 2π × √(l : g) działa dla małych wychyleń.\nPrzy dużych wychyleniach okres robi się trochę dłuższy.\nMierząc okres i długość, można policzyć g, czyli siłę przyciągania w danym miejscu."
+  },
+  "en": {
+   "9": "A one metre pendulum takes about one second to go one way.\nThat is why many good clocks had such pendulums.\nTick and tock, one second each.",
+   "12": "A string four times longer gives a swing twice as long.\nA heavier ball swings in the same rhythm.\nIn 1656 Christiaan Huygens built a clock with a pendulum.",
+   "18": "The formula T = 2π × √(l : g) holds for small swings.\nFor large swings the period becomes a little longer.\nBy measuring the period and length you can find g, the pull of gravity there."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Wahadła",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/15-4-wahadla"
+   ],
+   [
+    "Wikipedia",
+    "Wahadło",
+    2027,
+    "https://pl.wikipedia.org/wiki/Wahad%C5%82o"
+   ]
+  ]
+ },
+ "coaster": {
+  "pl": {
+   "9": "Na górze wagonik ma zapas z wysokości.\nNa dole ten zapas jest już ruchem.\nDlatego na dole jedzie najszybciej.",
+   "12": "W prawdziwej kolejce tarcie i powietrze zabierają trochę energii.\nDlatego kolejne górki muszą być niższe niż pierwsza.\nEnergia nie znika, tylko trochę grzeje tory i powietrze.",
+   "18": "Z równości m × g × h = m × v² : 2 wynika v = √(2 × g × h).\nMasa się skraca, więc pełny i pusty wagonik jadą tu tak samo.\nRachunek nie zależy od kształtu toru, tylko od różnicy wysokości."
+  },
+  "en": {
+   "9": "At the top the cart has a store from its height.\nAt the bottom this store has become motion.\nSo it goes fastest at the bottom.",
+   "12": "In a real roller coaster friction and air take some energy.\nSo later hills must be lower than the first one.\nEnergy does not vanish, it warms the rails and air a little.",
+   "18": "From m × g × h = m × v² : 2 it follows that v = √(2 × g × h).\nMass cancels, so a full cart and an empty one move alike here.\nThe result does not depend on the shape of the track, only on the height difference."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Zasada zachowania energii",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/8-3-zasada-zachowania-energii"
+   ],
+   [
+    "Ann-Marie Pendrill",
+    "Roller coaster loop shapes revisited",
+    2016,
+    "https://doi.org/10.1088/0031-9120/51/3/030106"
+   ],
+   [
+    "Wikipedia",
+    "Zasada zachowania energii",
+    2027,
+    "https://pl.wikipedia.org/wiki/Zasada_zachowania_energii"
+   ]
+  ]
+ },
+ "float": {
+  "pl": {
+   "9": "Woda pcha w górę wszystko, co w niej zanurzysz.\nStatek ze stali pływa, bo w środku ma dużo powietrza.\nSama stalowa kulka od razu tonie.",
+   "12": "Siła wyporu jest równa ciężarowi wypchniętej wody.\nLitr słonej wody waży trochę więcej niż litr słodkiej.\nDlatego w morzu łatwiej się unosić niż w jeziorze.",
+   "18": "Ciało pływa, gdy jego średnia gęstość jest mniejsza niż gęstość cieczy.\nZanurzona część objętości równa się wtedy stosunkowi obu gęstości.\nWypór bierze się stąd, że ciśnienie na spód ciała jest większe niż na wierzch."
+  },
+  "en": {
+   "9": "Water pushes up everything that you put into it.\nA steel ship floats, because it holds a lot of air.\nA solid steel ball sinks at once.",
+   "12": "The lifting force equals the weight of the water pushed aside.\nA litre of salt water weighs a bit more than fresh water.\nSo it is easier to float in the sea than in a lake.",
+   "18": "A body floats when its mean density is lower than that of the liquid.\nThe share of its volume under water then equals the ratio of the two densities.\nBuoyancy arises because pressure under the body is greater than pressure above it."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Prawo Archimedesa i siła wyporu",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/14-4-prawo-archimedesa-i-sila-wyporu"
+   ],
+   [
+    "Wikipedia",
+    "Prawo Archimedesa",
+    2027,
+    "https://pl.wikipedia.org/wiki/Prawo_Archimedesa"
+   ]
+  ]
+ },
+ "press": {
+  "pl": {
+   "9": "Mały tłok musi przejść długą drogę.\nDuży tłok podnosi się tylko trochę.\nZa to podnosi dużo więcej.",
+   "12": "Blaise Pascal opisał to prawo w XVII wieku.\nW 1795 roku Joseph Bramah opatentował prasę hydrauliczną.\nSiła razy droga jest taka sama po obu stronach.",
+   "18": "Ciśnienie p = F : S przenosi się w zamkniętej cieczy we wszystkie strony.\nDziesięć razy większe pole daje dziesięć razy większą siłę i dziesięć razy krótszy ruch.\nPrawdziwe prasy tracą trochę pracy na tarcie uszczelek i na lepkość oleju."
+  },
+  "en": {
+   "9": "The small piston has to travel a long way.\nThe big piston rises only a little.\nBut it lifts much more.",
+   "12": "Blaise Pascal described this law in the 17th century.\nIn 1795 Joseph Bramah patented the hydraulic press.\nForce times distance is the same on both sides.",
+   "18": "The pressure p = F : S spreads in all directions through a closed liquid.\nTen times the area gives ten times the force and a ten times shorter move.\nReal presses lose some work to friction of seals and to thick oil."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Prawo Pascala i układy hydrauliczne",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/14-3-prawo-pascala-i-uklady-hydrauliczne"
+   ],
+   [
+    "Wikipedia",
+    "Prawo Pascala",
+    2027,
+    "https://pl.wikipedia.org/wiki/Prawo_Pascala"
+   ],
+   [
+    "Wikipedia",
+    "Prasa hydrauliczna",
+    2027,
+    "https://pl.wikipedia.org/wiki/Prasa_hydrauliczna"
+   ]
+  ]
+ },
+ "boiler": {
+  "pl": {
+   "9": "Woda w rurach krąży w kółko jak na karuzeli.\nW piecu bierze ciepło, a w grzejniku je oddaje.\nPompa pilnuje, żeby cały czas płynęła.",
+   "12": "Woda dobrze nosi ciepło, bo każdy kilogram mieści go dużo.\nKilogram wody potrzebuje około 4186 dżuli, żeby ogrzać się o stopień.\nTa sama woda wraca do pieca, więc układ jest zamknięty.",
+   "18": "W stanie ustalonym grzejnik oddaje tyle ciepła, ile piec daje wodzie.\nZ Q = m × c × ΔT wynika, że przy stałym Q większy przepływ oznacza mniejsze ΔT.\nDalej ciepło przechodzi do pokoju przez przewodzenie, unoszenie powietrza i promieniowanie."
+  },
+  "en": {
+   "9": "Water in the pipes goes round and round.\nIn the boiler it takes heat, in the radiator it gives it.\nA pump keeps it flowing all the time.",
+   "12": "Water carries heat well, because each kilogram holds a lot of it.\nA kilogram of water needs about 4186 joules to warm by one degree.\nThe same water returns to the boiler, so the loop is closed.",
+   "18": "In a steady state the radiator gives out as much heat as the boiler gives the water.\nFrom Q = m × c × ΔT, with Q fixed, a larger flow means a smaller ΔT.\nThe heat then reaches the room by conduction, rising air and radiation."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 2: Przekazywanie ciepła, ciepło właściwe i kalorymetria",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-2/pages/1-4-przekazywanie-ciepla-cieplo-wlasciwe-i-kalorymetria"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 2: Mechanizmy przekazywania ciepła",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-2/pages/1-6-mechanizmy-przekazywania-ciepla"
+   ],
+   [
+    "Wikipedia",
+    "Ciepło właściwe",
+    2027,
+    "https://pl.wikipedia.org/wiki/Ciep%C5%82o_w%C5%82a%C5%9Bciwe"
+   ]
+  ]
+ },
+ "gas": {
+  "pl": {
+   "9": "Powietrze składa się z maleńkich cząsteczek.\nNie widać ich, ale ciągle pędzą i się zderzają.\nCiepłe powietrze to szybsze cząsteczki.",
+   "12": "Cząsteczki azotu w pokoju mają prędkości rzędu 500 metrów na sekundę.\nW zerze bezwzględnym, czyli przy minus 273 stopniach, ruch byłby najmniejszy.\nNa rysunku cząsteczki nie zderzają się ze sobą, a prawdziwe się zderzają.",
+   "18": "Średnia energia ruchu postępowego cząsteczki gazu doskonałego to 3 : 2 × k × T.\nDlatego w tej samej temperaturze lekkie cząsteczki poruszają się szybciej niż ciężkie.\nW 1905 roku Einstein wyjaśnił drgania drobinek w cieczy uderzeniami cząsteczek."
+  },
+  "en": {
+   "9": "Air is made of tiny molecules.\nYou cannot see them, but they rush and bump all the time.\nWarm air means faster molecules.",
+   "12": "Nitrogen molecules in a room have speeds of about 500 metres per second.\nAt absolute zero, minus 273 degrees, the motion would be the smallest.\nIn the picture the particles do not collide, but real ones do.",
+   "18": "The mean energy of straight motion of an ideal gas molecule is 3 : 2 × k × T.\nSo at the same temperature light molecules move faster than heavy ones.\nIn 1905 Einstein explained the jiggling of specks in a liquid by molecular hits."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 2: Model cząsteczkowy gazu doskonałego",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-2/pages/2-1-model-czasteczkowy-gazu-doskonalego"
+   ],
+   [
+    "Albert Einstein",
+    "Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen",
+    1905,
+    "https://doi.org/10.1002/andp.19053220806"
+   ],
+   [
+    "Wikipedia",
+    "Ruchy Browna",
+    2027,
+    "https://pl.wikipedia.org/wiki/Ruchy_Browna"
+   ]
+  ]
+ },
+ "resonance": {
+  "pl": {
+   "9": "Huśtawka ma swój własny rytm.\nPchaj delikatnie zawsze w tej samej chwili, a poleci wyżej.\nMałe pchnięcia zbierają się w duże wahnięcie.",
+   "12": "Taka zgodność rytmów nazywa się rezonansem.\nTarcie i powietrze zabierają energię, więc huśtawka nie rośnie bez końca.\nDziecko może też samo się rozhuśtać, ruszając nogami i tułowiem.",
+   "18": "Amplituda ustala się tam, gdzie energia z pchnięć równa się energii traconej.\nIm słabsze tłumienie, tym wyższy i węższy jest szczyt na wykresie.\nSamodzielne rozhuśtywanie to inny mechanizm, bo dziecko zmienia rozkład swojej masy w trakcie ruchu."
+  },
+  "en": {
+   "9": "A swing has its own rhythm.\nPush gently at the same moment each time, and it goes higher.\nSmall pushes add up to a big swing.",
+   "12": "This match of rhythms is called resonance.\nFriction and air take energy, so the swing does not grow forever.\nA child can also pump the swing by moving legs and body.",
+   "18": "The size of the swing settles where energy from pushes equals energy lost.\nThe weaker the damping, the taller and narrower the peak on the graph.\nPumping is a different process, because the child shifts their own mass during the motion."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Drgania wymuszone",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/15-6-drgania-wymuszone"
+   ],
+   [
+    "Stephen Wirkus, Richard Rand, Andy Ruina",
+    "How to Pump a Swing",
+    1998,
+    "https://doi.org/10.1080/07468342.1998.11973953"
+   ],
+   [
+    "Wikipedia",
+    "Rezonans",
+    2027,
+    "https://pl.wikipedia.org/wiki/Rezonans"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,252 @@
+{
+ "rover": {
+  "pl": {
+   "9": "Na Księżycu nie działa nawigacja z telefonu.\nŁazik mierzy więc, jak bardzo się przechyla.\nZ tego wie, czy jedzie w górę, czy w dół.",
+   "12": "Krótka droga pasuje do wielu miejsc na mapie naraz.\nKażdy następny kilometr odrzuca część tych miejsc.\nPomaga też zdjęcie Ziemi, bo jej wysokość na niebie zależy od miejsca.",
+   "18": "W symulacji na wyżynach po 2 km znajdowano 49% położeń, gdy łazik znał tylko kierunek jazdy.\nPo dodaniu wysokości Ziemi nad horyzontem było to 81%, a po 5 km co najmniej 95%.\nNa płaskich morzach wynik był gorszy, bo o sukcesie decyduje stosunek rzeźby terenu do błędu mapy.\nMapa na tym rysunku jest przykładowa."
+  },
+  "en": {
+   "9": "Phone navigation does not work on the Moon.\nSo the rover measures how much it tilts.\nThis tells it whether it goes up or down.",
+   "12": "A short drive fits many places on the map at once.\nEach next kilometre rules out some of these places.\nA photo of the Earth helps too: its height in the sky depends on the place.",
+   "18": "In the simulation on highlands 49% of positions were found after 2 km when the rover knew only its heading.\nWith the altitude of the Earth it was 81%, and after 5 km at least 95%.\nOn the flat maria it went worse, because success follows the ratio of relief to map error.\nThe map in this picture is an example."
+  },
+  "books": [
+   [
+    "Ahmet Ertuğrul Arık",
+    "Locating a lunar rover by the elevation profile of its own drive",
+    2026,
+    "https://arxiv.org/abs/2612.48016"
+   ],
+   [
+    "M. K. Barker i in.",
+    "A new lunar digital elevation model from the Lunar Orbiter Laser Altimeter and SELENE Terrain Camera",
+    2016,
+    "https://doi.org/10.1016/j.icarus.2015.07.039"
+   ],
+   [
+    "OpenStax",
+    "Astronomy 2e: General Properties of the Moon",
+    2022,
+    "https://openstax.org/books/astronomy-2e/pages/9-1-general-properties-of-the-moon"
+   ]
+  ]
+ },
+ "three": {
+  "pl": {
+   "9": "Każda gwiazda ciągnie dwie pozostałe.\nDlatego żadna nie leci po zwykłym kole.\nTen taniec powtarza się co do kroku.",
+   "12": "Dla dwóch ciał istnieje prosty wzór na całą przyszłość.\nDla trzech ciał takiego prostego wzoru nie ma, więc komputer liczy krok po kroku.\nÓsemkę znaleziono na komputerze w 1993 roku, a dowód przyszedł w 2000.",
+   "18": "Katalog łączy 231 667 znanych orbit z 1 346 472 nowymi rozwiązaniami numerycznymi dla trzech równych mas na płaszczyźnie.\nRozwiązanie numeryczne to bardzo dokładne obliczenie, a nie dowód matematyczny.\nIstnienie ósemki udowodnili Chenciner i Montgomery metodą najmniejszego działania.\nW tym rysunku G i masy są równe 1, a całkowanie wykonuje metoda leapfrog."
+  },
+  "en": {
+   "9": "Each star pulls the other two.\nSo none of them flies along a simple circle.\nThis dance repeats step by step.",
+   "12": "For two bodies there is a simple formula for the whole future.\nFor three bodies there is none, so a computer counts step by step.\nThe eight was found on a computer in 1993, and the proof came in 2000.",
+   "18": "The catalogue joins 231,667 known orbits with 1,346,472 new numerical solutions for three equal masses in a plane.\nA numerical solution is a very precise calculation, not a mathematical proof.\nChenciner and Montgomery proved that the eight exists with the method of least action.\nIn this picture G and the masses equal 1, and the leapfrog method does the integration."
+  },
+  "books": [
+   [
+    "Milovan Šuvakov",
+    "A catalogue of over a million periodic orbits of the planar three-body problem",
+    2026,
+    "https://arxiv.org/abs/2612.44942"
+   ],
+   [
+    "Alain Chenciner, Richard Montgomery",
+    "A remarkable periodic solution of the three-body problem in the case of equal masses",
+    2000,
+    "https://arxiv.org/abs/math/0011268"
+   ],
+   [
+    "Milovan Šuvakov, Veljko Dmitrašinović",
+    "Three Classes of Newtonian Three-Body Planar Periodic Orbits",
+    2013,
+    "https://doi.org/10.1103/PhysRevLett.110.114301"
+   ]
+  ]
+ },
+ "comet": {
+  "pl": {
+   "9": "Kometa to brudna kula lodu i pyłu.\nSłońce ją ogrzewa, więc lód zmienia się w gaz.\nOgon zawsze ucieka od Słońca.",
+   "12": "Liczba e mówi, jaki kształt ma droga.\nZero to koło, a liczby mniejsze niż jeden to elipsy.\nDla 3I/ATLAS e wynosi około 6, więc ta droga jest prawie prosta.",
+   "18": "Droga ma wzór r = q(1 + e) / (1 + e cos θ), gdzie q to najmniejsza odległość od Słońca.\nDla e > 1 energia całkowita jest dodatnia, więc Słońce nie zatrzyma komety.\nZ jasności w podczerwieni autorzy oceniają średnicę jądra na około 2,2 km, a w innych założeniach na 1,8 do 3,2 km."
+  },
+  "en": {
+   "9": "A comet is a dirty ball of ice and dust.\nThe Sun warms it, so the ice turns into gas.\nThe tail always points away from the Sun.",
+   "12": "The number e tells the shape of the path.\nZero is a circle, and numbers below one are ellipses.\nFor 3I/ATLAS e is about 6, so this path is almost straight.",
+   "18": "The path is r = q(1 + e) / (1 + e cos θ), where q is the smallest distance from the Sun.\nFor e > 1 the total energy is positive, so the Sun cannot hold the comet.\nFrom the infrared brightness the authors estimate a core of about 2.2 km, or 1.8 to 3.2 km with other assumptions."
+  },
+  "books": [
+   [
+    "Bryce T. Bolin, Marco Delbo",
+    "JWST/MIRI constraints on the nucleus of interstellar comet 3I/ATLAS",
+    2026,
+    "https://arxiv.org/abs/2612.48202"
+   ],
+   [
+    "Darryl Z. Seligman i in.",
+    "Discovery and Preliminary Characterization of a Third Interstellar Object: 3I/ATLAS",
+    2025,
+    "https://arxiv.org/abs/2507.02757"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Prawa Keplera",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/13-5-prawa-keplera"
+   ]
+  ]
+ },
+ "ants": {
+  "pl": {
+   "9": "Jedna mrówka sama nie ma żadnego rytmu.\nRytm pojawia się dopiero w całym mrowisku.\nNikt nim nie dyryguje.",
+   "12": "Pobudka rozchodzi się jak plotka: im więcej aktywnych mrówek, tym szybciej.\nPotem prawie wszystkie odpoczywają i nie ma kogo budzić.\nGdy odpoczną, wszystko zaczyna się od nowa.",
+   "18": "Model ma trzy stany: aktywna, odpoczywająca przez stały czas i gotowa do pobudki.\nBez samoistnych pobudek to ten sam model, którym opisuje się epidemię z czasową odpornością (SIRS).\nPrzy pewnej sile pobudzania spokojny stan traci stabilność i rodzi się cykl, a taki punkt nazywa się bifurkacją Hopfa.\nAutor pokazuje, że czasem o rytmie decyduje także przeszłość kolonii."
+  },
+  "en": {
+   "9": "One ant alone has no rhythm.\nThe rhythm appears only in the whole nest.\nNobody conducts it.",
+   "12": "Waking spreads like gossip: the more active ants, the faster it goes.\nThen almost all of them rest and there is nobody to wake.\nWhen they have rested, it all starts again.",
+   "18": "The model has three states: active, resting for a fixed time, and ready to be woken.\nWithout spontaneous waking it is the same model that describes an epidemic with temporary immunity (SIRS).\nAt some strength of waking the calm state loses its stability and a cycle is born, which is called a Hopf bifurcation.\nThe author shows that sometimes the history of the colony decides about the rhythm too."
+  },
+  "books": [
+   [
+    "José F. Fontanari",
+    "Continuous and discontinuous transitions to collective oscillations in the autocatalytic ant colony model",
+    2026,
+    "https://arxiv.org/abs/2612.47356"
+   ],
+   [
+    "Blaine J. Cole",
+    "Short-Term Activity Cycles in Ants: Generation of Periodicity by Worker Interaction",
+    1991,
+    "https://doi.org/10.1086/285156"
+   ],
+   [
+    "W. O. Kermack, A. G. McKendrick",
+    "A contribution to the mathematical theory of epidemics",
+    1927,
+    "https://doi.org/10.1098/rspa.1927.0118"
+   ]
+  ]
+ },
+ "guest": {
+  "pl": {
+   "9": "W Chinach astronomowie codziennie patrzyli w niebo.\nZapisali nową gwiazdę i dzień, w którym zgasła.\nDzięki temu wiemy o niej po prawie dwóch tysiącach lat.",
+   "12": "Ciężka gwiazda potrafi wybuchnąć pod koniec życia i świecić jak miliardy słońc.\nTaki wybuch nazywa się supernowa.\nW tym miejscu nieba teleskopy widzą chmurę gazu o nazwie RCW 86.",
+   "18": "Autorzy czytają zapis od nowa: zwrot „chu Nanmen zhong” znaczy według nich „pojawiła się w obszarze Nanmen”, a nie „wędrowała”.\nDługi czas świecenia, od 7 grudnia 185 do lipca 186 roku, wskazuje raczej na supernową niż na nową.\nKształt krzywej na rysunku jest przykładem, bo dokładnych pomiarów jasności z tamtych lat nie ma."
+  },
+  "en": {
+   "9": "In China astronomers watched the sky every day.\nThey wrote down a new star and the day it vanished.\nSo we know about it after almost two thousand years.",
+   "12": "A heavy star can explode at the end and shine like billions of suns.\nSuch an explosion is called a supernova.\nIn this place of the sky telescopes see a cloud of gas named RCW 86.",
+   "18": "The authors read the record again: “chu Nanmen zhong” means “appeared within the area of Nanmen”, they say, and not “wandered”.\nThe long time of shining, from 7 December 185 to July 186, suggests a supernova rather than a nova.\nThe shape of the curve in the picture is an example, because there are no exact measurements of brightness from that time."
+  },
+  "books": [
+   [
+    "Boshun Yang, Susanne M. Hoffmann",
+    "New Analysis of the Guest Star 185 CE: (Super)nova or Comet?",
+    2026,
+    "https://arxiv.org/abs/2612.48505"
+   ],
+   [
+    "Jacco Vink i in.",
+    "The X-ray synchrotron emission of RCW 86 and the implications for its age",
+    2006,
+    "https://arxiv.org/abs/astro-ph/0607307"
+   ],
+   [
+    "Brian J. Williams i in.",
+    "RCW 86: A Type Ia Supernova in a Wind-Blown Bubble",
+    2011,
+    "https://arxiv.org/abs/1108.1207"
+   ],
+   [
+    "OpenStax",
+    "Astronomy 2e: Supernova Observations",
+    2022,
+    "https://openstax.org/books/astronomy-2e/pages/23-3-supernova-observations"
+   ]
+  ]
+ },
+ "bird": {
+  "pl": {
+   "9": "Ziemia jest wielkim, słabym magnesem.\nKompas to czuje i dlatego pokazuje północ.\nNiektóre ptaki też to czują, nawet nocą.",
+   "12": "Światło uderza w białko w oku i powstaje para elektronów.\nPole magnetyczne trochę zmienia to, co ta para zrobi dalej.\nObrót ptaka zmienia sygnał najwyżej o ćwierć procenta, więc rysunek wzmacnia go dwieście razy.",
+   "18": "Białko nazywa się kryptochrom 4a, a mechanizm to para rodnikowa z elektronami o splątanych spinach.\nW bezksiężycową noc mniej więcej jeden na 60 000 fotonów o krótkiej fali tworzy taką parę.\nWedług autorów trzeba by kilka razy więcej białka, niż dotąd zmierzono, aby ptak poczuł pole w kilka minut.\nAlbo para w żywym oku jest czulsza niż w probówce, albo kompas działa inaczej."
+  },
+  "en": {
+   "9": "The Earth is a great, weak magnet.\nA compass feels it and so it shows north.\nSome birds feel it too, even at night.",
+   "12": "Light hits a protein in the eye and a pair of electrons appears.\nThe magnetic field changes a little what this pair does next.\nA turn changes the signal by at most 0.25%, so the picture boosts it 200 times.",
+   "18": "The protein is called cryptochrome 4a, and the mechanism is a radical pair with entangled electron spins.\nOn a moonless night about one in 60,000 short-wave photons makes such a pair.\nThe authors say that a bird would need several times more protein than measured to feel the field within minutes.\nEither the pair in a living eye is more sensitive than in a test tube, or the compass works another way."
+  },
+  "books": [
+   [
+    "Owaiss Talbi i in.",
+    "Is Retinal Cryptochrome 4a Absorption Sufficient for Moonless-Night Magnetoreception in Migratory Songbirds?",
+    2026,
+    "https://arxiv.org/abs/2612.41083"
+   ],
+   [
+    "Jingjing Xu i in.",
+    "Magnetic sensitivity of cryptochrome 4 from a migratory songbird",
+    2021,
+    "https://doi.org/10.1038/s41586-021-03618-9"
+   ],
+   [
+    "P. J. Hore, Henrik Mouritsen",
+    "The Radical-Pair Mechanism of Magnetoreception",
+    2016,
+    "https://doi.org/10.1146/annurev-biophys-032116-094545"
+   ]
+  ]
+ },
+ "throw": {
+  "pl": {
+   "9": "Placek jest płaski, więc powietrze może go nieść.\nKręcenie trzyma go prosto, jak kręcącego się bąka.\nBagietka leci bardziej jak kamień.",
+   "12": "Na lecący placek działa siła nośna, tak jak na skrzydło samolotu.\nBez kręcenia placek się przewraca i spada.\nPrzy wysokim rzucie bagietka prawie dogania placek, bo skrzydło pomaga mniej.",
+   "18": "Autor liczył tysiące rzutów z losową prędkością wokół 25 m/s i porównał środkowe wyniki.\nPrzy 14 stopniach wyszło 34,0 m dla placka i 23,1 m dla bagietki, a placek wygrywał w 95% par.\nPrzy 38 stopniach różnica jest mała, 29,2 m i 26,6 m, i może się odwrócić, gdy zmienią się współczynniki.\nTor na rysunku to zwykła parabola dobrana do tych wyników."
+  },
+  "en": {
+   "9": "A naan is flat, so the air can carry it.\nThe spin keeps it level, like a spinning top.\nA baguette flies more like a stone.",
+   "12": "A flying naan feels lift, just like the wing of a plane.\nWithout spin the naan turns over and falls.\nIn a high throw the baguette almost catches up, because the wing helps less.",
+   "18": "The author computed many throws with random speeds around 25 m/s and compared the middle results.\nAt 14 degrees it was 34.0 m for the naan and 23.1 m for the baguette, and the naan won in 95% of pairs.\nAt 38 degrees the difference is small, 29.2 m and 26.6 m, and it can reverse when the coefficients change.\nThe path in the picture is a plain parabola fitted to these results."
+  },
+  "books": [
+   [
+    "E. C. P. Breard",
+    "Stochastic flight dynamics of slender and disc-shaped projectiles: A baguette versus naan throw-off",
+    2026,
+    "https://arxiv.org/abs/2612.42734"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Rzuty",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/4-3-rzuty"
+   ]
+  ]
+ },
+ "cube": {
+  "pl": {
+   "9": "Kostka ma sześć kolorów i 54 naklejki.\nŚrodki ścian nigdy nie zmieniają miejsca.\nUkładaj małe części, a nie wszystko naraz.",
+   "12": "Ten układ kostki to jeden z ponad 43 trylionów możliwych.\nKomputer sprawdził, że każdy da się ułożyć w co najwyżej 20 ruchach.\nCzłowiek używa przepisu, który jest dłuższy, ale da się go zapamiętać.",
+   "18": "Liczba układów to 8! × 3⁷ × 12! × 2¹¹ / 2, czyli 43 252 003 274 489 856 000.\nAutor policzył dokładnie najgorszy przypadek i średnią: przepis dla początkujących 246 i 150,52 ruchu.\nMetoda CFOP potrzebuje najwyżej 87 ruchów (średnio 61,03), Petrus 73 (50,80), a Roux 78 (51,22).\nRuchy kostki tworzą grupę: każdy ma ruch odwrotny, a kolejność ma znaczenie."
+  },
+  "en": {
+   "9": "The cube has six colours and 54 stickers.\nThe centres of the faces never change places.\nSolve small parts, not everything at once.",
+   "12": "This position is one of over 43 quintillion possible ones.\nA computer checked that each can be solved in at most 20 moves.\nPeople use a recipe that is longer, but one can remember it.",
+   "18": "The number of positions is 8! × 3⁷ × 12! × 2¹¹ / 2, which is 43,252,003,274,489,856,000.\nThe author computed the exact worst case and average: the beginner's recipe has 246 and 150.52 moves.\nCFOP needs at most 87 moves (61.03 on average), Petrus 73 (50.80) and Roux 78 (51.22).\nThe moves of the cube form a group: each has an inverse, and the order matters."
+  },
+  "books": [
+   [
+    "Luís M. S. Russo",
+    "Human Methods for the Rubik's Cube: A Survey with Exact Move Counts",
+    2026,
+    "https://arxiv.org/abs/2612.36706"
+   ],
+   [
+    "Tomas Rokicki, Herbert Kociemba, Morley Davidson, John Dethridge",
+    "The Diameter of the Rubik's Cube Group Is Twenty",
+    2013,
+    "https://doi.org/10.1137/120867366"
+   ]
+  ]
+ }
+}

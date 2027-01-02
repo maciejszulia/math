@@ -1,0 +1,344 @@
+{
+ "water": {
+  "pl": {
+   "9": "Kaczka tylko kołysze się w górę i w dół.\nFala niesie ruch, a woda zostaje na miejscu.",
+   "12": "Odstęp od grzbietu do grzbietu to długość fali.\nPrędkość fali to długość razy liczba fal na sekundę.\nW płytkiej wodzie o tej prędkości decyduje głębokość.",
+   "18": "Wzór v = √(g × h) działa, gdy fala jest dużo dłuższa niż głębokość.\nDla 10 cm wody daje prawie metr na sekundę.\nW głębokiej wodzie prędkość fali zależy od jej długości, więc ten rachunek nie wystarcza."
+  },
+  "en": {
+   "9": "The duck only rocks up and down.\nThe wave carries motion, and the water stays in place.",
+   "12": "The gap from one crest to the next is the wavelength.\nThe speed of a wave is its length times the waves per second.\nIn shallow water the depth decides this speed.",
+   "18": "The formula v = √(g × h) works when the wave is much longer than the depth.\nFor 10 cm of water it gives almost a metre per second.\nIn deep water the speed depends on the wavelength, so this formula is not enough."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Fale biegnące",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/16-1-fale-biegnace"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Matematyczny opis fal",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/16-2-matematyczny-opis-fal"
+   ]
+  ]
+ },
+ "siren": {
+  "pl": {
+   "9": "Syrena przez cały czas gra ten sam ton.\nZmienia się tylko to, co dociera do twoich uszu.",
+   "12": "Karetka goni własne fale, więc z przodu leżą one gęściej.\nGęstsze fale docierają częściej, a częściej znaczy wyżej.\nAstronomowie szukają tak planet przy innych gwiazdach.",
+   "18": "Dla słuchacza obok drogi liczy się tylko ta część prędkości, która wskazuje na niego.\nDlatego ton obniża się płynnie, gdy karetka przejeżdża obok.\nRysunek liczy, skąd wyszedł dźwięk, który słyszysz właśnie teraz.\nDla światła wzór jest inny, bo trzeba uwzględnić teorię względności."
+  },
+  "en": {
+   "9": "The siren plays the same tone all the time.\nOnly what reaches your ears changes.",
+   "12": "The ambulance chases its own waves, so in front they lie closer.\nCloser waves arrive more often, and more often means higher.\nAstronomers look for planets around other stars in this way.",
+   "18": "For a listener beside the road only the part of the speed towards them counts.\nSo the tone falls smoothly while the ambulance drives past.\nThe picture computes where the sound you hear right now started.\nFor light the formula differs, because relativity matters."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Efekt Dopplera",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/17-7-efekt-dopplera"
+   ],
+   [
+    "Wikipedia",
+    "Efekt Dopplera",
+    2027,
+    "https://pl.wikipedia.org/wiki/Efekt_Dopplera"
+   ]
+  ]
+ },
+ "two": {
+  "pl": {
+   "9": "Dwie fale potrafią sobie pomóc albo przeszkodzić.\nW spokojnych paskach woda prawie się nie rusza.",
+   "12": "Liczy się różnica dwóch dróg od patyków do tego samego miejsca.\nCała liczba fal różnicy daje dużą falę, połówka daje spokój.\nSłuchawki z redukcją hałasu korzystają z podobnego pomysłu.",
+   "18": "Spokój powstaje, gdy różnica dróg to nieparzysta liczba połówek fali.\nTakie miejsca układają się w krzywe zwane hiperbolami.\nEnergia nie znika, jest jej więcej tam, gdzie fale się wzmacniają.\nYoung pokazał w ten sposób, że światło zachowuje się jak fala."
+  },
+  "en": {
+   "9": "Two waves can help each other or get in the way.\nIn the calm stripes the water hardly moves.",
+   "12": "What counts is the difference of the two ways from the sticks to one place.\nA whole number of waves gives a big wave, a half gives calm.\nNoise cancelling headphones use a similar idea.",
+   "18": "Calm appears when the ways differ by an odd number of half waves.\nSuch places lie on curves called hyperbolas.\nEnergy does not vanish, there is more of it where the waves add up.\nYoung showed in this way that light behaves like a wave."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Interferencja fal",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/16-5-interferencja-fal"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 3: Doświadczenie Younga z dwiema szczelinami",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-3/pages/3-1-doswiadczenie-younga-z-dwiema-szczelinami"
+   ],
+   [
+    "Thomas Young",
+    "Experiments and calculations relative to physical optics",
+    1804,
+    "https://doi.org/10.1098/rstl.1804.0001"
+   ]
+  ]
+ },
+ "refract": {
+  "pl": {
+   "9": "Słomka w szklance wygląda jak złamana.\nNaprawdę jest cała, to światło skręca.",
+   "12": "W wodzie światło biegnie około 1,33 raza wolniej niż w powietrzu.\nDlatego kropki na rysunku leżą w wodzie gęściej.\nDno wanny wydaje się bliżej, niż jest naprawdę.",
+   "18": "Współczynnik załamania wody wynosi około 1,33.\nPrzy prostopadłym wejściu odbija się około 2 procent światła.\nIm bardziej ukośnie pada promień, tym więcej światła się odbija."
+  },
+  "en": {
+   "9": "A straw in a glass looks broken.\nIn fact it is whole, and the light bends.",
+   "12": "In water light runs about 1.33 times slower than in air.\nSo the dots in the picture lie closer in the water.\nThe bottom of the bath looks nearer than it really is.",
+   "18": "The refractive index of water is about 1.33.\nWhen light enters straight down, about 2 percent bounces back.\nThe more slanted the ray, the more light bounces off."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 3: Załamanie",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-3/pages/1-3-zalamanie"
+   ],
+   [
+    "Wikipedia",
+    "Optical properties of water and ice",
+    2027,
+    "https://en.wikipedia.org/wiki/Optical_properties_of_water_and_ice"
+   ]
+  ]
+ },
+ "rainbow": {
+  "pl": {
+   "9": "Tęcza to światło, które wraca z mnóstwa kropel.\nWidzisz ją, gdy słońce masz za plecami.",
+   "12": "Czerwony łuk jest na zewnątrz, a fioletowy w środku.\nKażdy kolor skręca w wodzie odrobinę inaczej.\nZ samolotu można czasem zobaczyć tęczę jako całe koło.",
+   "18": "Kąt θ ma największą wartość około 42 stopni dla czerwieni i około 40 dla fioletu.\nBlisko tej wartości wiele promieni wychodzi prawie w tym samym kierunku, stąd jasny łuk.\nDruga, słabsza tęcza powstaje po dwóch odbiciach w kropli i ma odwrócone kolory."
+  },
+  "en": {
+   "9": "A rainbow is light that comes back from a great many drops.\nYou see it when the sun is behind you.",
+   "12": "The red arc is outside and the violet arc is inside.\nEach colour bends a little differently in water.\nFrom a plane you can sometimes see a rainbow as a full circle.",
+   "18": "The angle θ is at most about 42 degrees for red and about 40 for violet.\nNear that value many rays leave in almost the same direction, hence the bright arc.\nA second, fainter rainbow comes from two reflections in the drop and has reversed colours."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 3: Rozszczepienie",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-3/pages/1-5-rozszczepienie"
+   ],
+   [
+    "Wikipedia",
+    "Tęcza",
+    2027,
+    "https://pl.wikipedia.org/wiki/T%C4%99cza"
+   ],
+   [
+    "Isaac Newton",
+    "Opticks",
+    1704,
+    "https://www.gutenberg.org/ebooks/33504"
+   ]
+  ]
+ },
+ "balloons": {
+  "pl": {
+   "9": "Takie same ładunki się odpychają, a różne się przyciągają.\nPotarty balon potrafi też przykleić się do ściany.",
+   "12": "Włosy oddają balonowi elektrony, więc balon ma ładunek ujemny.\nWłosy zostają dodatnie i unoszą się za balonem.\nLinie na rysunku pokazują kierunek pola elektrycznego.",
+   "18": "Stała k wynosi około 9 miliardów N × m² : C².\nWzór jest dokładny dla ładunków punktowych i równomiernie naładowanych kul.\nNa prawdziwym balonie ładunek leży nierówno, więc rysunek jest modelem."
+  },
+  "en": {
+   "9": "Equal charges push apart and different charges pull together.\nA rubbed balloon can also stick to a wall.",
+   "12": "Your hair gives electrons to the balloon, so the balloon is negative.\nThe hair stays positive and rises towards the balloon.\nThe lines in the picture show the direction of the electric field.",
+   "18": "The constant k is about 9 billion N × m² : C².\nThe formula is exact for point charges and evenly charged balls.\nOn a real balloon the charge lies unevenly, so the picture is a model."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 2: Prawo Coulomba",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-2/pages/5-3-prawo-coulomba"
+   ],
+   [
+    "Wikipedia",
+    "Coulomb's law",
+    2027,
+    "https://en.wikipedia.org/wiki/Coulomb%27s_law"
+   ]
+  ]
+ },
+ "circuit": {
+  "pl": {
+   "9": "Prąd płynie tylko wtedy, gdy obwód jest zamknięty.\nWyłącznik robi w obwodzie przerwę.",
+   "12": "Bateria nie tworzy ładunków, tylko je popycha.\nŁadunki są w drucie przez cały czas.\nŻarówka zamienia energię w światło i ciepło.",
+   "18": "Prawo Ohma dobrze opisuje opornik w stałej temperaturze.\nWłókno żarówki grzeje się i zwiększa opór, więc prawdziwa żarówka odbiega od wzoru.\nElektrony przesuwają się w drucie bardzo wolno, a sygnał biegnie bardzo szybko."
+  },
+  "en": {
+   "9": "Current flows only when the circuit is closed.\nA switch makes a gap in the circuit.",
+   "12": "The battery does not make charges, it only pushes them.\nThe charges are in the wire all the time.\nThe bulb turns energy into light and heat.",
+   "18": "The law of Ohm describes a resistor at a steady temperature well.\nThe filament of a bulb heats up and resists more, so a real bulb departs from the formula.\nElectrons drift very slowly in a wire, while the signal travels very fast."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 2: Prawo Ohma",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-2/pages/9-4-prawo-ohma"
+   ],
+   [
+    "Wikipedia",
+    "Ohm's law",
+    2027,
+    "https://en.wikipedia.org/wiki/Ohm%27s_law"
+   ]
+  ]
+ },
+ "magnet": {
+  "pl": {
+   "9": "Żeby powstał prąd, coś musi się ruszać.\nW wielu elektrowniach obracają się magnesy.",
+   "12": "Wiatr albo para wodna kręci wirnikiem.\nObok stoją zwoje drutu, w których powstaje napięcie.\nNa rysunku napięcie zmienia znak, gdy magnes zawraca.",
+   "18": "Pełne prawo Faradaya to U = −N × dΦ : dt.\nMinus oznacza regułę Lenza: prąd przeciwdziała zmianie, która go wywołała.\nRysunek liczy mały magnes na osi cewki o promieniu 3 cm, więc wychodzą miliwolty."
+  },
+  "en": {
+   "9": "To make current, something has to move.\nIn many power stations magnets spin.",
+   "12": "Wind or steam turns a rotor.\nCoils of wire stand beside it, and voltage appears in them.\nIn the picture the voltage changes sign when the magnet turns back.",
+   "18": "The full law of Faraday is U = −N × dΦ : dt.\nThe minus is the rule of Lenz: the current opposes the change that caused it.\nThe picture computes a small magnet on the axis of a 3 cm coil, hence millivolts."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 2: Prawo Faradaya",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-2/pages/13-1-prawo-faradaya"
+   ],
+   [
+    "Michael Faraday",
+    "Experimental researches in electricity",
+    1832,
+    "https://doi.org/10.1098/rstl.1832.0006"
+   ]
+  ]
+ },
+ "neon": {
+  "pl": {
+   "9": "Każdy pierwiastek świeci własnymi kolorami.\nPo kolorach można go rozpoznać.",
+   "12": "Astronomowie czytają te kolory w świetle gwiazd i poznają ich skład.\nNeon świeci czerwonopomarańczowo.\nInne kolory w reklamach dają inne gazy albo świecące farby.",
+   "18": "Porcja światła ma energię E = h × f, a długość fali λ = c : f.\nSkok elektronu w wodorze z poziomu 3 na 2 daje światło około 656 nm.\nChmurka na rysunku to nie orbita, tylko miejsca, gdzie można znaleźć elektron.\nKolor zależy od energii jednej porcji, a jasność od liczby porcji."
+  },
+  "en": {
+   "9": "Each element glows in its own colours.\nYou can recognise it by them.",
+   "12": "Astronomers read these colours in starlight and learn what stars contain.\nNeon glows reddish orange.\nOther colours in signs come from other gases or glowing paints.",
+   "18": "A portion of light has energy E = h × f and wavelength λ = c : f.\nAn electron jump in hydrogen from level 3 to 2 gives light of about 656 nm.\nThe cloud in the picture is not an orbit, only places where the electron may be found.\nThe colour depends on the energy of one portion, the brightness on their number."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 3: Model atomu wodoru Bohra",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-3/pages/6-4-model-atomu-wodoru-bohra"
+   ],
+   [
+    "Niels Bohr",
+    "On the constitution of atoms and molecules",
+    1913,
+    "https://doi.org/10.1080/14786441308634955"
+   ],
+   [
+    "J. E. Sansonetti, W. C. Martin",
+    "Handbook of Basic Atomic Spectroscopic Data",
+    2005,
+    "https://doi.org/10.1063/1.1800011"
+   ]
+  ]
+ },
+ "packet": {
+  "pl": {
+   "9": "Bardzo małe rzeczy zachowują się trochę jak fale.\nFala nie ma jednego dokładnego miejsca.",
+   "12": "Im węższa paczka, tym więcej różnych pędów się w niej miesza.\nDlatego miejsca i pędu nie da się ustalić naraz dowolnie dokładnie.\nPomiar nie wymaga świadomości, wystarczy przyrząd.",
+   "18": "Nierówność Δx × Δp ≥ ħ : 2 wynika z matematyki fal, a Δ to odchylenie standardowe.\nPaczka Gaussa ma na początku najmniejszy możliwy iloczyn, potem rośnie tylko Δx.\nPomiar to oddziaływanie z przyrządem i nie potrzebuje niczyjej świadomości.\nSplątanie wiąże wyniki dwóch cząstek, ale nie przesyła żadnej wiadomości."
+  },
+  "en": {
+   "9": "Very small things behave a little like waves.\nA wave has no single exact place.",
+   "12": "The narrower the packet, the more different momenta are mixed in it.\nSo place and momentum cannot both be set as sharply as you like.\nMeasuring does not need a mind, an instrument is enough.",
+   "18": "The inequality Δx × Δp ≥ ħ : 2 follows from the mathematics of waves, and Δ is a standard deviation.\nA Gaussian packet starts with the smallest possible product, then only Δx grows.\nA measurement is an interaction with an instrument and needs nobody's consciousness.\nEntanglement links the results of two particles but sends no message."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 3: Zasada nieoznaczoności Heisenberga",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-3/pages/7-2-zasada-nieoznaczonosci-heisenberga"
+   ],
+   [
+    "Werner Heisenberg",
+    "Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik",
+    1927,
+    "https://doi.org/10.1007/BF01397280"
+   ]
+  ]
+ },
+ "tunnel": {
+  "pl": {
+   "9": "Elektron czasem przechodzi przez bardzo cienką przeszkodę.\nPiłka ani człowiek tego nie robią.",
+   "12": "Im grubsza ściana, tym mniej elektronów przechodzi.\nDzięki tunelowaniu Słońce może świecić.\nW jego środku jądra atomów pokonują barierę, której inaczej by nie przeszły.",
+   "18": "Rysunek to dokładne rozwiązanie równania Schrödingera dla elektronu 1 eV i ściany 2 eV.\nDla tych liczb T = 1 : cosh²(κ × L), a κ to około 5,1 na nanometr.\nReszta fali się odbija, więc oba prawdopodobieństwa razem dają 1.\nDla człowieka szansa jest tak mała, że nikt tego nigdy nie zobaczy."
+  },
+  "en": {
+   "9": "An electron sometimes gets through a very thin barrier.\nA ball or a person does not.",
+   "12": "The thicker the wall, the fewer electrons get through.\nThanks to tunnelling the Sun can shine.\nIn its core atomic nuclei pass a barrier that would otherwise stop them.",
+   "18": "The picture is an exact solution of the Schrödinger equation for a 1 eV electron and a 2 eV wall.\nFor these numbers T = 1 : cosh²(κ × L), and κ is about 5.1 per nanometre.\nThe rest of the wave bounces back, so both probabilities add up to 1.\nFor a person the chance is so small that nobody will ever see it."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 3: Tunelowanie cząstek przez bariery potencjału",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-3/pages/7-6-tunelowanie-czastek-przez-bariery-potencjalu"
+   ],
+   [
+    "G. Gamow",
+    "Zur Quantentheorie des Atomkernes",
+    1928,
+    "https://doi.org/10.1007/BF01343196"
+   ],
+   [
+    "R. H. Fowler, L. Nordheim",
+    "Electron emission in intense electric fields",
+    1928,
+    "https://doi.org/10.1098/rspa.1928.0091"
+   ]
+  ]
+ },
+ "rocket": {
+  "pl": {
+   "9": "Zegar w szybkiej rakiecie tyka dla nas wolniej.\nAstronauta w środku nie czuje żadnej różnicy.",
+   "12": "Przy 80 procentach prędkości światła nasze 10 sekund to w rakiecie 6 sekund.\nPrzy codziennych prędkościach różnica jest o wiele za mała, by ją poczuć.\nPomiar pokazałby też, że rakieta jest krótsza w kierunku lotu.",
+   "18": "Czynnik Lorentza to γ = 1 : √(1 − v² : c²), tutaj dla ruchu ze stałą prędkością.\nPrzez prędkość zegary satelitów GPS tracą około 7 mikrosekund na dobę.\nPrzez słabszą grawitację zyskują około 46 mikrosekund, więc razem się spieszą."
+  },
+  "en": {
+   "9": "A clock in a fast rocket ticks more slowly for us.\nThe astronaut inside feels no difference.",
+   "12": "At 80 percent of light speed our 10 seconds are 6 seconds in the rocket.\nAt everyday speeds the difference is far too small to feel.\nA measurement would also find the rocket shorter along its way.",
+   "18": "The Lorentz factor is γ = 1 : √(1 − v² : c²), here for motion at a steady speed.\nBecause of speed the clocks of GPS satellites lose about 7 microseconds a day.\nBecause of weaker gravity they gain about 46 microseconds, so in total they run fast."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 3: Dylatacja czasu",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-3/pages/5-3-dylatacja-czasu"
+   ],
+   [
+    "Albert Einstein",
+    "Zur Elektrodynamik bewegter Körper",
+    1905,
+    "https://doi.org/10.1002/andp.19053221004"
+   ],
+   [
+    "Neil Ashby",
+    "Relativity in the Global Positioning System",
+    2003,
+    "https://doi.org/10.12942/lrr-2003-1"
+   ]
+  ]
+ }
+}

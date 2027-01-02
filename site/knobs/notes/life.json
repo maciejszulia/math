@@ -1,0 +1,1081 @@
+{
+ "human": {
+  "formula": {
+   "text": "m = u × M",
+   "pl": {
+    "m": "masa sześciu głównych pierwiastków w ciele",
+    "u": "jaka to część ciała, około 0,99",
+    "M": "masa całego ciała"
+   },
+   "en": {
+    "m": "the mass of the six main elements in the body",
+    "u": "what share of the body it is, about 0.99",
+    "M": "the mass of the whole body"
+   }
+  },
+  "pl": {
+   "9": "W twoim ciele jest bardzo dużo wody.\nTlen z tej wody powstał kiedyś w gwiazdach.\nWodór z niej jest jeszcze starszy.",
+   "12": "Sześć pierwiastków tworzy około 99 procent masy twojego ciała.\nTo tlen, węgiel, wodór, azot, wapń i fosfor.\nPrzy masie 30 kilogramów dają razem prawie 30 kilogramów.",
+   "18": "Według masy najwięcej jest w nas tlenu, a według liczby atomów wodoru.\nW 1957 roku Burbidge, Burbidge, Fowler i Hoyle opisali, jak gwiazdy wytwarzają pierwiastki.\nWodór pochodzi głównie z początków Wszechświata, więc nie wszystkie nasze atomy powstały w gwiazdach."
+  },
+  "en": {
+   "9": "There is a lot of water in your body.\nThe oxygen in that water was once made in stars.\nThe hydrogen in it is even older.",
+   "12": "Six elements make about 99 percent of your body's mass.\nThey are oxygen, carbon, hydrogen, nitrogen, calcium and phosphorus.\nIn a body of 30 kilograms they make almost 30 kilograms.",
+   "18": "By mass we hold most oxygen, but by number of atoms most hydrogen.\nIn 1957 Burbidge, Burbidge, Fowler and Hoyle described how stars make elements.\nHydrogen comes mainly from the early Universe, so not all our atoms were made in stars."
+  },
+  "books": [
+   [
+    "E. M. Burbidge, G. R. Burbidge, W. A. Fowler, F. Hoyle",
+    "Synthesis of the Elements in Stars",
+    1957,
+    "https://doi.org/10.1103/RevModPhys.29.547"
+   ],
+   [
+    "Theodore Gray",
+    "Pierwiastki, z których zbudowany jest wszechświat",
+    2020,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,9788364929021"
+   ],
+   [
+    "Bill Bryson",
+    "Krótka historia prawie wszystkiego",
+    2006,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,8372988889"
+   ]
+  ]
+ },
+ "heart": {
+  "formula": {
+   "text": "Q = f × V",
+   "pl": {
+    "Q": "ile krwi serce pompuje w minutę",
+    "f": "ile razy serce uderza w minutę",
+    "V": "ile krwi wypycha jedno uderzenie"
+   },
+   "en": {
+    "Q": "how much blood the heart pumps in a minute",
+    "f": "how many times the heart beats in a minute",
+    "V": "how much blood one beat pushes out"
+   }
+  },
+  "pl": {
+   "9": "Każde uderzenie wypycha małą porcję krwi.\nLiczysz porcje i wiesz, ile krwi popłynęło.\nCzęstsze uderzenia to więcej krwi na minutę.",
+   "12": "U dorosłego w spoczynku serce pompuje około 5 litrów na minutę.\nTo 70 uderzeń po około 70 mililitrów.\nWilliam Harvey opisał w 1628 roku, że krew krąży w kółko.",
+   "18": "Pojemność minutowa serca to częstość skurczów razy objętość wyrzutowa.\nDla 70 uderzeń i 70 mililitrów wychodzi 4,9 litra na minutę.\nHarvey przedstawił dowody na krążenie krwi w dziele De Motu Cordis."
+  },
+  "en": {
+   "9": "Each beat pushes out a small portion of blood.\nCount the portions and you know how much blood moved.\nFaster beats mean more blood each minute.",
+   "12": "At rest an adult heart pumps about 5 litres a minute.\nThat is 70 beats of about 70 millilitres each.\nWilliam Harvey described in 1628 that blood goes round and round.",
+   "18": "Cardiac output is the heart rate times the stroke volume.\nWith 70 beats and 70 millilitres you get 4.9 litres a minute.\nHarvey gave evidence for circulation in his book De Motu Cordis."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Anatomy and Physiology 2e: Cardiac Physiology",
+    2022,
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology"
+   ],
+   [
+    "William Harvey",
+    "De Motu Cordis",
+    1628,
+    "https://en.wikipedia.org/wiki/Exercitatio_Anatomica_de_Motu_Cordis_et_Sanguinis_in_Animalibus"
+   ],
+   [
+    "Władysław Traczyk",
+    "Fizjologia człowieka w zarysie",
+    1992,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,8320016630"
+   ]
+  ]
+ },
+ "lungs": {
+  "formula": {
+   "text": "V = f × v",
+   "pl": {
+    "V": "ile powietrza przepływa w minutę",
+    "f": "ile oddechów w minutę",
+    "v": "ile powietrza w jednym oddechu"
+   },
+   "en": {
+    "V": "how much air moves in a minute",
+    "f": "how many breaths in a minute",
+    "v": "how much air in one breath"
+   }
+  },
+  "pl": {
+   "9": "W płucach są maleńkie pęcherzyki, trochę jak kiście winogron.\nSą ich setki milionów.\nPrzez ich cienkie ścianki tlen wchodzi do krwi.",
+   "12": "Naukowcy policzyli pęcherzyki w płucach dorosłych ludzi.\nŚrednio było ich 480 milionów.\nJeden ma objętość około 0,004 milimetra sześciennego.",
+   "18": "Ochs i współpracownicy w 2004 roku zbadali sześć płuc pod mikroskopem.\nWyniki sięgały od 274 do 790 milionów pęcherzyków.\nWiele pęcherzyków daje dużą powierzchnię, przez którą gazy przenikają dzięki dyfuzji."
+  },
+  "en": {
+   "9": "Inside the lungs are tiny sacs, a bit like bunches of grapes.\nThere are hundreds of millions of them.\nOxygen passes through their thin walls into the blood.",
+   "12": "Scientists counted the air sacs in the lungs of grown people.\nOn average there were 480 million.\nOne of them holds about 0.004 cubic millimetres.",
+   "18": "Ochs and colleagues studied six lungs under the microscope in 2004.\nThe results ranged from 274 to 790 million sacs.\nMany sacs give a large surface through which gases pass by diffusion."
+  },
+  "books": [
+   [
+    "Matthias Ochs i współautorzy",
+    "The Number of Alveoli in the Human Lung",
+    2004,
+    "https://doi.org/10.1164/rccm.200308-1107OC"
+   ],
+   [
+    "OpenStax",
+    "Anatomy and Physiology 2e: The Process of Breathing",
+    2022,
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing"
+   ],
+   [
+    "Władysław Traczyk",
+    "Fizjologia człowieka w zarysie",
+    1992,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,8320016630"
+   ]
+  ]
+ },
+ "brain": {
+  "formula": {
+   "text": "t = d : v",
+   "pl": {
+    "t": "ile czasu leci sygnał",
+    "d": "jak długa jest droga",
+    "v": "jak szybko pędzi sygnał"
+   },
+   "en": {
+    "t": "how long the signal travels",
+    "d": "how long the way is",
+    "v": "how fast the signal goes"
+   }
+  },
+  "pl": {
+   "9": "Sygnał potrzebuje chwili, żeby dotrzeć do ręki.\nW najszybszych nerwach pędzi ponad 100 metrów na sekundę.\nDlatego ręka rusza się prawie od razu.",
+   "12": "Nerwy przewodzą sygnał z prędkością od pół do ponad 120 metrów na sekundę.\nMetr drogi przy 50 metrach na sekundę zajmuje 0,02 sekundy.\nHermann von Helmholtz zmierzył taką prędkość w 1849 roku na nerwie żaby.",
+   "18": "Mózg zużywa około 20 procent energii ciała, o czym pisali Raichle i Gusnard.\nDorosły mózg ma około 86 miliardów neuronów.\nPrzed pomiarem Helmholtza wielu uważało, że sygnał w nerwie jest niemierzalnie szybki."
+  },
+  "en": {
+   "9": "A signal needs a moment to reach your hand.\nIn the fastest nerves it runs over 100 metres a second.\nSo your hand moves almost at once.",
+   "12": "Nerves carry signals at half to over 120 metres a second.\nOne metre at 50 metres a second takes 0.02 seconds.\nHermann von Helmholtz measured such a speed in a frog nerve in 1849.",
+   "18": "The brain uses about 20 percent of the body's energy, as Raichle and Gusnard wrote.\nAn adult brain has about 86 billion neurons.\nBefore Helmholtz measured it, many thought a nerve signal was too fast to measure."
+  },
+  "books": [
+   [
+    "Marcus Raichle, Debra Gusnard",
+    "Appraising the brain's energy budget",
+    2002,
+    "https://doi.org/10.1073/pnas.172399499"
+   ],
+   [
+    "Jerzy Vetulani",
+    "Mózg: fascynacje, problemy, tajemnice",
+    2010,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,9788361568216"
+   ],
+   [
+    "OpenStax",
+    "Psychologia: Mózg i rdzeń kręgowy",
+    2020,
+    "https://openstax.org/books/psychologia-polska/pages/3-4-mozg-i-rdzen-kregowy"
+   ]
+  ]
+ },
+ "muscles": {
+  "formula": {
+   "text": "F₁ × r₁ = F₂ × r₂",
+   "pl": {
+    "F₁": "siła, z jaką ciągnie mięsień",
+    "r₁": "jak daleko od łokcia ciągnie mięsień",
+    "F₂": "ciężar rzeczy w dłoni",
+    "r₂": "jak daleko od łokcia jest dłoń"
+   },
+   "en": {
+    "F₁": "the force of the pulling muscle",
+    "r₁": "how far from the elbow the muscle pulls",
+    "F₂": "the weight of the thing in the hand",
+    "r₂": "how far from the elbow the hand is"
+   }
+  },
+  "pl": {
+   "9": "Mięsień umie tylko ciągnąć, nigdy nie pcha.\nDlatego do ruchu w drugą stronę potrzebny jest drugi mięsień.\nŁokieć działa jak oś huśtawki.",
+   "12": "Mięsień zginający przyczepia się blisko łokcia.\nDłoń jest od łokcia kilka razy dalej niż ten przyczep.\nMięsień ciągnie więc mocniej, niż waży rzecz w dłoni.\nW zamian dłoń porusza się daleko i szybko.",
+   "18": "Giovanni Borelli opisał ruchy zwierząt jak pracę dźwigni w dziele De motu animalium.\nPrzedramię to dźwignia, w której mięsień działa między osią a obciążeniem.\nGdy r₂ jest siedem razy większe niż r₁, siła F₁ jest siedem razy większa niż F₂."
+  },
+  "en": {
+   "9": "A muscle can only pull, it never pushes.\nSo moving the other way needs a second muscle.\nThe elbow works like the middle of a seesaw.",
+   "12": "The bending muscle is attached close to the elbow.\nThe hand is several times farther from the elbow than that spot.\nSo the muscle pulls harder than the thing in your hand weighs.\nIn return the hand moves far and fast.",
+   "18": "Giovanni Borelli described animal movement as the work of levers in De motu animalium.\nThe forearm is a lever with the muscle acting between the pivot and the load.\nIf r₂ is seven times r₁, the force F₁ is seven times F₂."
+  },
+  "books": [
+   [
+    "Giovanni Borelli",
+    "De motu animalium",
+    1680,
+    "https://en.wikipedia.org/wiki/Giovanni_Alfonso_Borelli"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Moment siły",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/10-6-moment-sily"
+   ],
+   [
+    "OpenStax",
+    "Anatomy and Physiology 2e: Muscles and lever systems",
+    2022,
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems"
+   ]
+  ]
+ },
+ "belly": {
+  "formula": {
+   "text": "A = π × d × L × k",
+   "pl": {
+    "A": "powierzchnia jelita od środka",
+    "π": "liczba pi, około 3,14",
+    "d": "szerokość rurki jelita",
+    "L": "długość jelita",
+    "k": "ile razy fałdy i kosmki ją powiększają"
+   },
+   "en": {
+    "A": "the inside surface of the gut",
+    "π": "the number pi, about 3.14",
+    "d": "the width of the gut tube",
+    "L": "the length of the gut",
+    "k": "how many times folds and villi enlarge it"
+   }
+  },
+  "pl": {
+   "9": "Jelito cienkie ma w środku fałdy i maleńkie paluszki.\nTe paluszki nazywamy kosmkami.\nDzięki nim jelito ma dużo miejsca do zbierania pokarmu.",
+   "12": "Wyściółka przewodu pokarmowego dorosłego ma około 32 metrów kwadratowych.\nTo mniej więcej połowa boiska do badmintona.\nFałdy powiększają jelito cienkie 1,6 raza, a kosmki z mikrokosmkami 60 do 120 razy.",
+   "18": "Helander i Fändriks w 2014 roku przeliczyli tę powierzchnię na nowo.\nPodręczniki podawały wcześniej od 260 do 300 metrów kwadratowych, czyli kort tenisowy.\nGładka rurka o szerokości 2,5 centymetra i długości 3 metrów ma tylko 0,24 metra kwadratowego."
+  },
+  "en": {
+   "9": "The small gut has folds and tiny fingers inside.\nWe call these fingers villi.\nThey give the gut lots of room to take in food.",
+   "12": "The lining of an adult digestive tract is about 32 square metres.\nThat is roughly half of a badminton court.\nFolds enlarge the small gut 1.6 times, villi and microvilli 60 to 120 times.",
+   "18": "Helander and Fändriks worked out this surface anew in 2014.\nTextbooks had given 260 to 300 square metres, the size of a tennis court.\nA smooth tube 2.5 centimetres wide and 3 metres long has just 0.24 square metres."
+  },
+  "books": [
+   [
+    "Herbert Helander, Lars Fändriks",
+    "Surface area of the digestive tract, revisited",
+    2014,
+    "https://doi.org/10.3109/00365521.2014.898326"
+   ],
+   [
+    "Giulia Enders",
+    "Historia wewnętrzna: jelita, najbardziej fascynujący organ naszego ciała",
+    2015,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,9788372294579"
+   ],
+   [
+    "OpenStax",
+    "Anatomy and Physiology 2e: The Small and Large Intestines",
+    2022,
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+   ]
+  ]
+ },
+ "skin_bones": {
+  "formula": {
+   "text": "σ = F : A",
+   "pl": {
+    "σ": "naprężenie, czyli nacisk na kawałek kości",
+    "F": "ciężar, który niesie kość",
+    "A": "pole przekroju kości"
+   },
+   "en": {
+    "σ": "stress, the load on each bit of bone",
+    "F": "the weight the bone carries",
+    "A": "the area of the cut across the bone"
+   }
+  },
+  "pl": {
+   "9": "Gruba kość rozkłada ciężar na więcej miejsca.\nDlatego słoń ma grube nogi, a mysz cieniutkie.\nKość jest żywa i umie się naprawiać.",
+   "12": "Galileusz pisał w 1638 roku, że duże zwierzę potrzebuje grubszych kości.\nDwa razy większe zwierzę tego samego kształtu waży osiem razy więcej.\nPrzekrój jego kości rośnie tylko cztery razy.",
+   "18": "To prawo kwadratu i sześcianu: pole rośnie z kwadratem rozmiaru, a objętość z sześcianem.\nGalileusz opisał je w dziele o dwóch nowych naukach.\nPrzy tym samym kształcie naprężenie w nodze rośnie więc proporcjonalnie do rozmiaru."
+  },
+  "en": {
+   "9": "A thick bone spreads the weight over more room.\nSo an elephant has thick legs and a mouse thin ones.\nBone is alive and can repair itself.",
+   "12": "Galileo wrote in 1638 that a big animal needs thicker bones.\nAn animal twice as big, of the same shape, weighs eight times more.\nThe cut across its bones grows only four times.",
+   "18": "This is the square and cube law: area grows as size squared, volume as size cubed.\nGalileo described it in his book on two new sciences.\nWith the same shape, stress in a leg grows in proportion to size."
+  },
+  "books": [
+   [
+    "Galileo Galilei",
+    "Two New Sciences",
+    1638,
+    "https://en.wikipedia.org/wiki/Two_New_Sciences"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Naprężenie, odkształcenie i moduł sprężystości",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/12-3-naprezenie-odksztalcenie-i-modul-sprezystosci"
+   ],
+   [
+    "OpenStax",
+    "Anatomy and Physiology 2e: The Functions of the Skeletal System",
+    2022,
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-1-the-functions-of-the-skeletal-system"
+   ]
+  ]
+ },
+ "sleep": {
+  "formula": {
+   "text": "T = n × c",
+   "pl": {
+    "T": "ile trwa cały sen",
+    "n": "ile cykli snu minęło",
+    "c": "ile trwa jeden cykl"
+   },
+   "en": {
+    "T": "how long the whole sleep lasts",
+    "n": "how many sleep cycles passed",
+    "c": "how long one cycle lasts"
+   }
+  },
+  "pl": {
+   "9": "Sen płynie kółkami, jedno po drugim.\nW jednej jego części oczy szybko się ruszają.\nWtedy często coś się śni.",
+   "12": "Jeden cykl snu u dorosłego trwa około 90 minut.\nFazę szybkich ruchów oczu opisali w 1953 roku Aserinsky i Kleitman.\nTakie cykle powtarzają się przez całą noc.",
+   "18": "Długość cyklu to średnia, bo różni się między ludźmi i w ciągu nocy.\nFazę szybkich ruchów oczu nazywa się skrótem REM.\nEugene Aserinsky i Nathaniel Kleitman wykryli ją, zapisując ruchy oczu śpiących osób."
+  },
+  "en": {
+   "9": "Sleep goes in circles, one after another.\nIn one part of it the eyes move quickly.\nDreams often come then.",
+   "12": "One sleep cycle of an adult lasts about 90 minutes.\nAserinsky and Kleitman described the phase of rapid eye movements in 1953.\nSuch cycles repeat through the whole night.",
+   "18": "The cycle length is an average, as it differs between people and across the night.\nThe phase of rapid eye movements is called REM for short.\nEugene Aserinsky and Nathaniel Kleitman found it by recording the eye movements of sleepers."
+  },
+  "books": [
+   [
+    "Eugene Aserinsky, Nathaniel Kleitman",
+    "Regularly Occurring Periods of Eye Motility, and Concomitant Phenomena, During Sleep",
+    1953,
+    "https://doi.org/10.1126/science.118.3062.273"
+   ],
+   [
+    "Matthew Walker",
+    "Dlaczego śpimy",
+    2019,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,9788365973849"
+   ],
+   [
+    "OpenStax",
+    "Psychologia: Fazy snu",
+    2020,
+    "https://openstax.org/books/psychologia-polska/pages/4-3-fazy-snu"
+   ]
+  ]
+ },
+ "cat": {
+  "formula": {
+   "text": "I₁ × ω₁ + I₂ × ω₂ = 0",
+   "pl": {
+    "I₁": "jak trudno obrócić przód kota",
+    "ω₁": "jak szybko obraca się przód",
+    "I₂": "jak trudno obrócić tył kota",
+    "ω₂": "jak szybko obraca się tył"
+   },
+   "en": {
+    "I₁": "how hard it is to turn the front of the cat",
+    "ω₁": "how fast the front turns",
+    "I₂": "how hard it is to turn the back of the cat",
+    "ω₂": "how fast the back turns"
+   }
+  },
+  "pl": {
+   "9": "Kot obraca się po kawałku: najpierw jedna część, potem druga.\nSchowane łapki pomagają obrócić się łatwiej.\nNie musi się od niczego odpychać.",
+   "12": "Kot obraca się w locie, choć nic go z boku nie popycha.\nÉtienne-Jules Marey pokazał to na serii zdjęć w 1894 roku.\nW prostym modelu przód i tył skręcają przeciwnie, o różne kąty.",
+   "18": "Moment pędu kota w locie pozostaje równy zeru, jeśli pominąć opór powietrza.\nWzór opisuje prosty model dwóch części obracających się wokół wspólnej osi.\nThomas Kane i M. P. Scher w 1969 roku wyjaśnili obrót modelem z giętkim grzbietem."
+  },
+  "en": {
+   "9": "A cat turns in pieces: first one part, then the other.\nTucked paws help it turn more easily.\nIt does not need to push against anything.",
+   "12": "A cat turns in the air, though nothing pushes it from the side.\nÉtienne-Jules Marey showed this in a series of photos in 1894.\nIn a simple model the front and back twist opposite ways by different angles.",
+   "18": "The cat's angular momentum stays zero in the air, if air drag is ignored.\nThe formula describes a simple model of two parts turning about a common axis.\nThomas Kane and M. P. Scher explained the turn in 1969 with a bending back."
+  },
+  "books": [
+   [
+    "T. R. Kane, M. P. Scher",
+    "A dynamical explanation of the falling cat phenomenon",
+    1969,
+    "https://doi.org/10.1016/0020-7683(69)90086-9"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Zasada zachowania momentu pędu",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/11-3-zasada-zachowania-momentu-pedu"
+   ],
+   [
+    "John Bradshaw",
+    "Zrozumieć kota",
+    2014,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,9788375543933"
+   ]
+  ]
+ },
+ "dog": {
+  "formula": {
+   "text": "k = P : C",
+   "pl": {
+    "k": "ile razy więcej czujników ma pies",
+    "P": "czujniki zapachu psa",
+    "C": "czujniki zapachu człowieka"
+   },
+   "en": {
+    "k": "how many times more sensors a dog has",
+    "P": "the smell sensors of a dog",
+    "C": "the smell sensors of a human"
+   }
+  },
+  "pl": {
+   "9": "W nosie psa są kręte kostki z wilgotną wyściółką.\nCząsteczki zapachu osiadają na niej.\nPies zwykle zaczyna wąchać prawą dziurką nosa.",
+   "12": "Pies ma od 125 do prawie 300 milionów czujników zapachu.\nCzłowiek ma ich około 5 milionów.\nPodziel 200 milionów przez 5 milionów, a wyjdzie 40.",
+   "18": "Craven, Paterson i Settles w 2009 roku zbadali przepływ powietrza w nosie psa.\nPowietrze do wąchania płynie tam inną drogą niż powietrze do oddychania.\nLiczby czujników to przybliżenia i zależą od rasy psa."
+  },
+  "en": {
+   "9": "A dog's nose has curly bones with a damp lining.\nBits of smell settle on it.\nA dog usually starts sniffing with its right nostril.",
+   "12": "A dog has from 125 to almost 300 million smell sensors.\nA human has about 5 million of them.\nDivide 200 million by 5 million and you get 40.",
+   "18": "Craven, Paterson and Settles studied airflow in a dog's nose in 2009.\nAir for smelling takes a different path there than air for breathing.\nThe sensor counts are estimates and depend on the breed."
+  },
+  "books": [
+   [
+    "B. Craven, E. Paterson, G. Settles",
+    "The fluid dynamics of canine olfaction",
+    2009,
+    "https://doi.org/10.1098/rsif.2009.0490"
+   ],
+   [
+    "Alexandra Horowitz",
+    "Oczami psa: co psy wiedzą, myślą i czują",
+    2010,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,9788375542509"
+   ],
+   [
+    "OpenStax",
+    "Biology 2e: Taste and Smell",
+    2018,
+    "https://openstax.org/books/biology-2e/pages/36-3-taste-and-smell"
+   ]
+  ]
+ },
+ "mouse": {
+  "formula": {
+   "text": "n = f × t",
+   "pl": {
+    "n": "ile razy wąsy machnęły",
+    "f": "ile machnięć w sekundę",
+    "t": "ile sekund minęło"
+   },
+   "en": {
+    "n": "how many times the whiskers swept",
+    "f": "how many sweeps a second",
+    "t": "how many seconds passed"
+   }
+  },
+  "pl": {
+   "9": "Mysz sama macha wąsami do przodu i do tyłu.\nRobi to nawet 25 razy na sekundę.\nW ten sposób dotyka świata raz za razem.",
+   "12": "Na każdym policzku mysz ma około 30 dużych wąsów.\nSamiec myszy śpiewa dźwiękami od 30 do 110 tysięcy herców.\nCzłowiek słyszy najwyżej około 20 tysięcy herców.",
+   "18": "Timothy Holy i Zhongsheng Guo pokazali w 2005 roku, że te ultradźwięki mają budowę pieśni.\nSkładają się one z różnych sylab i powtarzanych fraz.\nRytmiczne machanie wąsami po angielsku nazywa się whisking i sięga 25 herców."
+  },
+  "en": {
+   "9": "A mouse waves its whiskers forwards and backwards by itself.\nIt can do that 25 times a second.\nThat way it touches the world again and again.",
+   "12": "On each cheek a mouse has about 30 big whiskers.\nA male mouse sings with sounds from 30 to 110 thousand hertz.\nPeople hear up to about 20 thousand hertz.",
+   "18": "Timothy Holy and Zhongsheng Guo showed in 2005 that these ultrasounds are built like songs.\nThey consist of different syllables and repeated phrases.\nThe rhythmic waving of whiskers is called whisking and reaches 25 hertz."
+  },
+  "books": [
+   [
+    "Timothy Holy, Zhongsheng Guo",
+    "Ultrasonic Songs of Male Mice",
+    2005,
+    "https://doi.org/10.1371/journal.pbio.0030386"
+   ],
+   [
+    "Suzana Herculano-Houzel i współautorzy",
+    "Updated Neuronal Scaling Rules for the Brains of Glires (Rodents/Lagomorphs)",
+    2011,
+    "https://doi.org/10.1159/000330825"
+   ],
+   [
+    "Jinny Johnson",
+    "Myszy i szczury",
+    2008,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,9788361482130"
+   ]
+  ]
+ },
+ "hamster": {
+  "formula": {
+   "text": "n = V : v",
+   "pl": {
+    "n": "ile ziaren się zmieści",
+    "V": "ile miejsca jest w kieszeniach",
+    "v": "ile miejsca zajmuje jedno ziarno"
+   },
+   "en": {
+    "n": "how many seeds fit",
+    "V": "how much room the pockets have",
+    "v": "how much room one seed takes"
+   }
+  },
+  "pl": {
+   "9": "Kieszenie w policzkach rozciągają się jak woreczki.\nMałych ziaren mieści się więcej niż dużych.\nW norze chomik je opróżnia i ma spiżarnię.",
+   "12": "Kieszenie sięgają od pyszczka aż przed barki.\nChomik przenosi w nich jedzenie do podziemnych komór.\nNiektóre chomiki napełniają je powietrzem i wtedy lepiej unoszą się na wodzie.",
+   "18": "Wzór daje tylko przybliżenie, bo między ziarnami zostają szparki.\nTak samo szacuje się, ile kulek zmieści się w słoiku.\nSuzana Herculano-Houzel z zespołem w 2011 roku podała dla chomika około 84 milionów neuronów."
+  },
+  "en": {
+   "9": "The cheek pockets stretch like little bags.\nMore small seeds fit than big ones.\nAt home the hamster empties them and has a pantry.",
+   "12": "The pockets reach from the mouth to the front of the shoulders.\nA hamster carries food in them to chambers underground.\nSome hamsters fill them with air and then float better on water.",
+   "18": "The formula gives just an estimate, as gaps remain between the seeds.\nThe same way you can guess how many marbles fit in a jar.\nSuzana Herculano-Houzel's team gave about 84 million neurons for a hamster in 2011."
+  },
+  "books": [
+   [
+    "Suzana Herculano-Houzel i współautorzy",
+    "Updated Neuronal Scaling Rules for the Brains of Glires (Rodents/Lagomorphs)",
+    2011,
+    "https://doi.org/10.1159/000330825"
+   ],
+   [
+    "Marek Zdann",
+    "Chomik i inne: hodujemy małe gryzonie",
+    1989,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,Zdann%20Chomik%20i%20inne%20hodujemy%20ma%C5%82e%20gryzonie"
+   ],
+   [
+    "Wikipedia",
+    "Cheek pouch",
+    2027,
+    "https://en.wikipedia.org/wiki/Cheek_pouch"
+   ]
+  ]
+ },
+ "rabbit": {
+  "formula": {
+   "text": "Q = h × A × (T − T₀)",
+   "pl": {
+    "Q": "ile ciepła ucho oddaje w sekundę",
+    "h": "jak chętnie ciepło przechodzi do powietrza",
+    "A": "powierzchnia ucha",
+    "T": "temperatura ucha",
+    "T₀": "temperatura powietrza"
+   },
+   "en": {
+    "Q": "how much heat the ear gives off each second",
+    "h": "how readily heat passes to the air",
+    "A": "the surface of the ear",
+    "T": "the temperature of the ear",
+    "T₀": "the temperature of the air"
+   }
+  },
+  "pl": {
+   "9": "W cienkich uszach królika jest dużo naczynek krwi.\nCiepła krew oddaje tam ciepło powietrzu.\nDuże ucho chłodzi lepiej niż małe.",
+   "12": "Ciepło ucieka tym szybciej, im większa jest różnica temperatur.\nDwa razy większa powierzchnia oddaje dwa razy więcej ciepła.\nKróliki i zające to zajęczaki, a nie gryzonie.",
+   "18": "Ten wzór to przybliżenie znane jako prawo stygnięcia Newtona.\nHill, Christian i Veghte w 1980 roku badali temperaturę uszu biegających zajęcy.\nNaczynia w uszach zwężają się i rozszerzają, więc temperatura T się zmienia."
+  },
+  "en": {
+   "9": "A rabbit's thin ears hold many little blood vessels.\nThere the warm blood gives heat to the air.\nA big ear cools better than a small one.",
+   "12": "Heat escapes faster when the difference in temperature is bigger.\nTwice the surface gives off twice as much heat.\nRabbits and hares are lagomorphs, not rodents.",
+   "18": "This formula is an approximation known as Newton's law of cooling.\nHill, Christian and Veghte studied the ear temperature of running jackrabbits in 1980.\nVessels in the ears narrow and widen, so the temperature T changes."
+  },
+  "books": [
+   [
+    "R. W. Hill, D. P. Christian, J. H. Veghte",
+    "Pinna Temperature in Exercising Jackrabbits, Lepus californicus",
+    1980,
+    "https://doi.org/10.2307/1379954"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 2: Mechanizmy przekazywania ciepła",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-2/pages/1-6-mechanizmy-przekazywania-ciepla"
+   ],
+   [
+    "Suzana Herculano-Houzel i współautorzy",
+    "Updated Neuronal Scaling Rules for the Brains of Glires (Rodents/Lagomorphs)",
+    2011,
+    "https://doi.org/10.1159/000330825"
+   ]
+  ]
+ },
+ "mouse_mind": {
+  "formula": {
+   "text": "k = t₁ : t₂",
+   "pl": {
+    "k": "ile razy szybciej wraca trasa we śnie",
+    "t₁": "ile trwał prawdziwy bieg",
+    "t₂": "ile trwała powtórka we śnie"
+   },
+   "en": {
+    "k": "how many times faster the route returns in sleep",
+    "t₁": "how long the real run took",
+    "t₂": "how long the replay in sleep took"
+   }
+  },
+  "pl": {
+   "9": "W mózgu szczura są komórki od miejsc.\nKażda z nich lubi inne miejsce na trasie.\nWe śnie odzywają się po kolei, bardzo szybko.",
+   "12": "Komórki miejsca odkryli John O’Keefe i Jonathan Dostrovsky w 1971 roku.\nWe śnie szczura ślady trasy wracały około 20 razy szybciej.\nBieg trwający 2 sekundy mieści się wtedy w 0,1 sekundy.",
+   "18": "Wilson i McNaughton w 1994 roku zobaczyli, że wzorce z biegu wracają we śnie.\nLee i Wilson w 2002 roku znaleźli we śnie wolnofalowym całe sekwencje komórek.\nBadania dotyczą szczurów i nie mówią, co zwierzę wtedy przeżywa."
+  },
+  "en": {
+   "9": "A rat's brain has cells for places.\nEach of them likes a different spot on the route.\nIn sleep they speak one after another, very fast.",
+   "12": "John O’Keefe and Jonathan Dostrovsky found place cells in 1971.\nIn a sleeping rat, traces of the route returned about 20 times faster.\nA run of 2 seconds then fits into 0.1 seconds.",
+   "18": "Wilson and McNaughton saw in 1994 that patterns from the run return in sleep.\nLee and Wilson found whole sequences of cells in slow wave sleep in 2002.\nThe studies are about rats and do not tell what the animal experiences."
+  },
+  "books": [
+   [
+    "John O'Keefe, Jonathan Dostrovsky",
+    "The hippocampus as a spatial map",
+    1971,
+    "https://doi.org/10.1016/0006-8993(71)90358-1"
+   ],
+   [
+    "Matthew Wilson, Bruce McNaughton",
+    "Reactivation of Hippocampal Ensemble Memories During Sleep",
+    1994,
+    "https://doi.org/10.1126/science.8036517"
+   ],
+   [
+    "Albert Lee, Matthew Wilson",
+    "Memory of Sequential Experience in the Hippocampus during Slow Wave Sleep",
+    2002,
+    "https://doi.org/10.1016/S0896-6273(02)01096-6"
+   ],
+   [
+    "Manfred Spitzer",
+    "Jak uczy się mózg",
+    2007,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,Spitzer%20Jak%20uczy%20si%C4%99%20m%C3%B3zg"
+   ]
+  ]
+ },
+ "grass": {
+  "formula": {
+   "text": "6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂",
+   "pl": {
+    "C": "atom węgla",
+    "H": "atom wodoru",
+    "O": "atom tlenu",
+    "→": "za pomocą światła powstaje"
+   },
+   "en": {
+    "C": "an atom of carbon",
+    "H": "an atom of hydrogen",
+    "O": "an atom of oxygen",
+    "→": "with the help of light it becomes"
+   }
+  },
+  "pl": {
+   "9": "Trawa robi cukier z powietrza i wody.\nŚwiatło daje jej do tego energię.\nPrzy okazji wypuszcza tlen.",
+   "12": "Z sześciu cząsteczek dwutlenku węgla i sześciu wody powstaje jedna cząsteczka glukozy.\nPowstaje przy tym sześć cząsteczek tlenu.\nJan Ingenhousz pokazał w 1779 roku, że rośliny potrzebują do tego światła.",
+   "18": "To równanie sumaryczne, a w liściu zachodzi wiele kolejnych reakcji.\nFaza zależna od światła rozkłada wodę i uwalnia tlen.\nCykl Calvina wiąże dwutlenek węgla z pomocą enzymu RuBisCO."
+  },
+  "en": {
+   "9": "Grass makes sugar from air and water.\nLight gives it the energy to do that.\nAlong the way it lets out oxygen.",
+   "12": "Six molecules of carbon dioxide and six of water give one molecule of glucose.\nSix molecules of oxygen are made along the way.\nJan Ingenhousz showed in 1779 that plants need light for this.",
+   "18": "This is a summary equation, and a leaf runs many reactions in turn.\nThe stage driven by light splits water and releases oxygen.\nThe Calvin cycle fixes carbon dioxide with the help of the enzyme RuBisCO."
+  },
+  "books": [
+   [
+    "Jan Ingenhousz",
+    "Experiments upon Vegetables",
+    1779,
+    "https://en.wikipedia.org/wiki/Jan_Ingenhousz"
+   ],
+   [
+    "OpenStax",
+    "Biology 2e: Overview of Photosynthesis",
+    2018,
+    "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis"
+   ],
+   [
+    "Jan Kopcewicz, Stanisław Lewak (red.)",
+    "Fizjologia roślin",
+    2002,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,8301137533"
+   ]
+  ]
+ },
+ "earth": {
+  "formula": {
+   "text": "ρ = M : V",
+   "pl": {
+    "ρ": "gęstość, czyli ile waży kawałek",
+    "M": "masa",
+    "V": "objętość, czyli ile miejsca zajmuje"
+   },
+   "en": {
+    "ρ": "density, how much a piece weighs",
+    "M": "mass",
+    "V": "volume, how much room it takes"
+   }
+  },
+  "pl": {
+   "9": "Ziemia jest cięższa, niż byłaby kula z samych zwykłych skał.\nTo znak, że w środku jest coś gęstszego.\nUczeni zaglądają tam, słuchając fal z trzęsień ziemi.",
+   "12": "Średnia gęstość Ziemi to około 5,5 grama na centymetr sześcienny.\nGranit z wierzchu ma około 2,7 grama na centymetr sześcienny.\nInge Lehmann odkryła w 1936 roku stałe jądro wewnętrzne.",
+   "18": "Henry Cavendish w 1798 roku wyznaczył gęstość Ziemi wagą skręceń.\nZ jego pomiarów wynika około 5,45 grama na centymetr sześcienny.\nInge Lehmann wywnioskowała istnienie jądra wewnętrznego z zapisów fal sejsmicznych."
+  },
+  "en": {
+   "9": "The Earth is heavier than a ball of ordinary rocks would be.\nThat is a sign of something denser inside.\nScientists look there by listening to waves from earthquakes.",
+   "12": "The average density of the Earth is about 5.5 grams per cubic centimetre.\nGranite at the surface has about 2.7 grams per cubic centimetre.\nInge Lehmann discovered the solid inner core in 1936.",
+   "18": "Henry Cavendish found the density of the Earth in 1798 with a torsion balance.\nHis measurements give about 5.45 grams per cubic centimetre.\nInge Lehmann inferred the inner core from records of seismic waves."
+  },
+  "books": [
+   [
+    "Henry Cavendish",
+    "Experiments to determine the density of the earth",
+    1798,
+    "https://doi.org/10.1098/rstl.1798.0022"
+   ],
+   [
+    "Bill Bryson",
+    "Krótka historia prawie wszystkiego",
+    2006,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,8372988889"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Płyny, gęstość i ciśnienie",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/14-1-plyny-gestosc-i-cisnienie"
+   ]
+  ]
+ },
+ "well": {
+  "formula": {
+   "text": "v = K × h : L",
+   "pl": {
+    "v": "jak szybko woda przesącza się przez grunt",
+    "K": "jak łatwo grunt przepuszcza wodę",
+    "h": "o ile wyżej stoi woda na początku",
+    "L": "długość drogi przez grunt"
+   },
+   "en": {
+    "v": "how fast water seeps through the ground",
+    "K": "how easily the ground lets water through",
+    "h": "how much higher the water stands at the start",
+    "L": "the length of the way through the ground"
+   }
+  },
+  "pl": {
+   "9": "Woda pod ziemią płynie, ale bardzo powoli.\nPrzez piasek przeciska się łatwiej niż przez glinę.\nPłynie stamtąd, gdzie stoi wyżej, tam, gdzie niżej.",
+   "12": "Henry Darcy badał w latach 1855 i 1856 wodę płynącą przez piasek.\nDwa razy większa różnica poziomów daje dwa razy szybszy przepływ.\nDwa razy dłuższa droga daje przepływ dwa razy wolniejszy.",
+   "18": "Prawo Darcy’ego opisuje powolny przepływ przez ośrodek porowaty.\nWielkość v to prędkość filtracji, a woda w porach porusza się szybciej.\nWspółczynnik K dla żwiru jest o wiele większy niż dla iłu."
+  },
+  "en": {
+   "9": "Water underground does flow, but very slowly.\nIt squeezes through sand more easily than through clay.\nIt goes from where it stands higher to where it stands lower.",
+   "12": "Henry Darcy studied water flowing through sand in 1855 and 1856.\nTwice the difference in level gives twice as fast a flow.\nTwice as long a way gives half as fast a flow.",
+   "18": "Darcy's law describes slow flow through a porous medium.\nThe value v is the filtration velocity, and water in the pores moves faster.\nThe coefficient K is far larger for gravel than for clay."
+  },
+  "books": [
+   [
+    "Zdzisław Pazdro, Bohdan Kozerski",
+    "Hydrogeologia ogólna",
+    1990,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,8322003579"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Dynamika płynów",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/14-5-dynamika-plynow"
+   ],
+   [
+    "Wikipedia",
+    "Darcy's law",
+    2027,
+    "https://en.wikipedia.org/wiki/Darcy%27s_law"
+   ]
+  ]
+ },
+ "tap": {
+  "formula": {
+   "text": "V = P × h",
+   "pl": {
+    "V": "ile litrów wody spadło",
+    "P": "powierzchnia w metrach kwadratowych",
+    "h": "wysokość deszczu w milimetrach"
+   },
+   "en": {
+    "V": "how many litres of water fell",
+    "P": "the area in square metres",
+    "h": "the depth of rain in millimetres"
+   }
+  },
+  "pl": {
+   "9": "Milimetr deszczu na metr kwadratowy to jeden litr wody.\nDuży dach zbiera więcej deszczu niż mały.\nRzeka zbiera wodę z ogromnej okolicy.",
+   "12": "Deszcz mierzy się deszczomierzem, w milimetrach.\n10 milimetrów na 100 metrach kwadratowych to 1000 litrów.\nTaką wodę trzeba jeszcze oczyścić, zanim nada się do picia.",
+   "18": "Jednostki się zgadzają, bo 1 mm razy 1 m² to 1 litr.\nNie cały deszcz trafia do rzek, bo część paruje, a część wsiąka.\nStacje uzdatniania filtrują wodę i odkażają ją przed wysłaniem do rur."
+  },
+  "en": {
+   "9": "One millimetre of rain on a square metre makes one litre.\nA big roof catches more rain than a small one.\nA river gathers water from a huge area around it.",
+   "12": "Rain is measured with a rain gauge, in millimetres.\n10 millimetres on 100 square metres make 1000 litres.\nSuch water still has to be cleaned before it is fit to drink.",
+   "18": "The units agree, as 1 mm times 1 m² is 1 litre.\nNot all rain reaches rivers, as some evaporates and some soaks in.\nTreatment works filter the water and disinfect it before sending it into pipes."
+  },
+  "books": [
+   [
+    "Zdzisław Pazdro, Bohdan Kozerski",
+    "Hydrogeologia ogólna",
+    1990,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,8322003579"
+   ],
+   [
+    "Wikipedia",
+    "Deszczomierz",
+    2027,
+    "https://pl.wikipedia.org/wiki/Deszczomierz"
+   ],
+   [
+    "Wikipedia",
+    "Rain gauge",
+    2027,
+    "https://en.wikipedia.org/wiki/Rain_gauge"
+   ]
+  ]
+ },
+ "sperm_whale": {
+  "formula": {
+   "text": "d = v × t : 2",
+   "pl": {
+    "d": "jak daleko jest kałamarnica",
+    "v": "prędkość dźwięku w morzu, około 1500 m/s",
+    "t": "po ilu sekundach wraca echo",
+    "2": "bo dźwięk leci tam i z powrotem"
+   },
+   "en": {
+    "d": "how far away the squid is",
+    "v": "the speed of sound in the sea, about 1500 m/s",
+    "t": "after how many seconds the echo returns",
+    "2": "because the sound goes there and back"
+   }
+  },
+  "pl": {
+   "9": "Dźwięk płynie do kałamarnicy i wraca.\nDlatego całą drogę dzielimy na pół.\nEcho po sekundzie oznacza 750 metrów.",
+   "12": "W powietrzu dźwięk przebywa około 340 metrów na sekundę.\nW morzu jest ponad cztery razy szybszy.\nKliknięcie kaszalota trwa około jednej dziesięciotysięcznej sekundy.",
+   "18": "Møhl z zespołem w 2003 roku nagrał kliknięcia dokładnie na osi wiązki.\nPoziom źródła sięgał 236 decybeli względem 1 mikropaskala.\nWąska wiązka skierowana do przodu pozwala wykrywać cele z dużej odległości."
+  },
+  "en": {
+   "9": "The sound travels to the squid and comes back.\nSo we cut the whole way in half.\nAn echo after one second means 750 metres.",
+   "12": "In air, sound covers about 340 metres a second.\nIn the sea it is over four times faster.\nA sperm whale's click lasts about one ten-thousandth of a second.",
+   "18": "Møhl's team recorded clicks right on the axis of the beam in 2003.\nThe source level reached 236 decibels relative to 1 micropascal.\nA narrow beam pointing forwards lets the whale detect targets from far away."
+  },
+  "books": [
+   [
+    "B. Møhl, M. Wahlberg, P. Madsen, A. Heerfordt",
+    "The monopulsed nature of sperm whale clicks",
+    2003,
+    "https://doi.org/10.1121/1.1586258"
+   ],
+   [
+    "Mark Carwardine",
+    "Walenie: wieloryby, delfiny, morświny i inne",
+    1994,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,0863189385"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Prędkość dźwięku",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/17-2-predkosc-dzwieku"
+   ]
+  ]
+ },
+ "whale_talk": {
+  "formula": {
+   "text": "r = Δ : T",
+   "pl": {
+    "r": "rytm, czyli jaka to część całości",
+    "Δ": "przerwa między dwoma kliknięciami",
+    "T": "czas całej serii kliknięć"
+   },
+   "en": {
+    "r": "rhythm, what share of the whole it is",
+    "Δ": "the gap between two clicks",
+    "T": "the time of the whole series of clicks"
+   }
+  },
+  "pl": {
+   "9": "Ten sam rytm można klaskać szybko albo wolno.\nPodziel każdą przerwę przez czas całego klaskania.\nWtedy szybkie i wolne wyglądają tak samo.",
+   "12": "Krótką serię kliknięć kaszalota nazywa się kodą.\nRoger Payne i Scott McVay opisali w 1971 roku pieśni humbaków.\nMelba i David Caldwellowie opisali w 1965 roku własne gwizdy delfinów.",
+   "18": "Zespół Sharmy zgłosił w 2024 roku cztery cechy kod: rytm, tempo, rubato i ozdobniki.\nIch połączenia dają prawie dziesięć razy więcej rozróżnialnych kod, niż dotąd opisywano.\nZnaczenie tych sygnałów pozostaje nieznane."
+  },
+  "en": {
+   "9": "The same rhythm can be clapped fast or slow.\nDivide each gap by the time of all the clapping.\nThen the fast one and the slow one look the same.",
+   "12": "A short series of sperm whale clicks is called a coda.\nRoger Payne and Scott McVay described humpback songs in 1971.\nMelba and David Caldwell described the own whistles of dolphins in 1965.",
+   "18": "Sharma's team reported four features of codas in 2024: rhythm, tempo, rubato and ornamentation.\nCombined, they give almost ten times more distinct codas than described before.\nThe meaning of these signals remains unknown."
+  },
+  "books": [
+   [
+    "Pratyusha Sharma, Shane Gero i współautorzy",
+    "Contextual and combinatorial structure in sperm whale vocalisations",
+    2024,
+    "https://doi.org/10.1038/s41467-024-47221-8"
+   ],
+   [
+    "Roger Payne, Scott McVay",
+    "Songs of Humpback Whales",
+    1971,
+    "https://doi.org/10.1126/science.173.3997.585"
+   ],
+   [
+    "Melba Caldwell, David Caldwell",
+    "Individualized Whistle Contours in Bottle-nosed Dolphins",
+    1965,
+    "https://doi.org/10.1038/207434a0"
+   ],
+   [
+    "Mark Carwardine",
+    "Walenie: wieloryby, delfiny, morświny i inne",
+    1994,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,0863189385"
+   ]
+  ]
+ },
+ "sharks": {
+  "formula": {
+   "text": "E = U : d",
+   "pl": {
+    "E": "siła pola elektrycznego",
+    "U": "napięcie między dwoma punktami",
+    "d": "odległość między tymi punktami"
+   },
+   "en": {
+    "E": "the strength of the electric field",
+    "U": "the voltage between two points",
+    "d": "the distance between those points"
+   }
+  },
+  "pl": {
+   "9": "Żywe zwierzęta wytwarzają bardzo słabe pola elektryczne.\nRekin ma na pysku maleńkie otworki, które je czują.\nDzięki nim wyczuwa nawet kogoś ukrytego w piasku.",
+   "12": "Te narządy nazywają się ampułkami Lorenziniego.\nStefano Lorenzini odkrył je w 1678 roku.\nRekiny i płaszczki reagują na pięć miliardowych wolta na centymetr.",
+   "18": "Adrianus Kalmijn w 1982 roku podał próg 5 nanowoltów na centymetr.\nRekiny na morzu reagowały na sztuczne pola podobne do pól zwierząt.\nTen zmysł pozwala też orientować się w polach wytwarzanych przez prądy morskie."
+  },
+  "en": {
+   "9": "Living animals make very weak electric fields.\nA shark has tiny holes on its snout that feel them.\nWith them it can sense even someone hidden in the sand.",
+   "12": "These organs are called the ampullae of Lorenzini.\nStefano Lorenzini discovered them in 1678.\nSharks and rays react to five billionths of a volt per centimetre.",
+   "18": "Adrianus Kalmijn gave a threshold of 5 nanovolts per centimetre in 1982.\nSharks at sea reacted to artificial fields like those of animals.\nThis sense also helps them find their way in fields made by ocean currents."
+  },
+  "books": [
+   [
+    "Adrianus Kalmijn",
+    "The Electric Sense of Sharks and Rays",
+    1971,
+    "https://doi.org/10.1242/jeb.55.2.371"
+   ],
+   [
+    "Adrianus Kalmijn",
+    "Electric and Magnetic Field Detection in Elasmobranch Fishes",
+    1982,
+    "https://doi.org/10.1126/science.7134985"
+   ],
+   [
+    "Miranda MacQuitty",
+    "Rekiny",
+    1997,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,8321339182"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 2: Pole elektryczne",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-2/pages/5-4-pole-elektryczne"
+   ]
+  ]
+ },
+ "leopards": {
+  "formula": {
+   "text": "D = 2 × T",
+   "pl": {
+    "D": "ile lat drogi po drzewie dzieli dwa gatunki",
+    "T": "ile lat temu żył ich wspólny przodek",
+    "2": "bo liczymy obie gałęzie"
+   },
+   "en": {
+    "D": "how many years along the tree part two species",
+    "T": "how many years ago their common ancestor lived",
+    "2": "because we count both branches"
+   }
+  },
+  "pl": {
+   "9": "Wspólny przodek lamparta i foki żył około 54 miliony lat temu.\nPrzodek lamparta i rekina żył dużo dawniej.\nIm bliższy w czasie przodek, tym bliższa rodzina.",
+   "12": "Po drzewie idziesz w dół do przodka, a potem w górę.\nOd lamparta do foki to około 108 milionów lat drogi.\nOd lamparta do rekina to około 926 milionów lat.",
+   "18": "Bazę TimeTree opisali w 2017 roku Kumar, Stecher, Suleski i Hedges.\nDla lamparta i foki lamparciej podaje około 54 milionów lat, z niepewnością 51 do 56.\nDla lamparta i rekina podaje około 463 milionów lat."
+  },
+  "en": {
+   "9": "Leopard and seal shared an ancestor about 54 million years ago.\nThe ancestor of leopard and shark lived much earlier.\nThe more recent the ancestor, the closer the family.",
+   "12": "On the tree you walk down to the ancestor and then up.\nFrom leopard to seal that is about 108 million years of road.\nFrom leopard to shark it is about 926 million years.",
+   "18": "Kumar, Stecher, Suleski and Hedges described the TimeTree database in 2017.\nFor the leopard and leopard seal it gives about 54 million years, from 51 to 56.\nFor the leopard and a shark it gives about 463 million years."
+  },
+  "books": [
+   [
+    "S. Kumar, G. Stecher, M. Suleski, S. B. Hedges",
+    "TimeTree: A Resource for Timelines, Timetrees, and Divergence Times",
+    2017,
+    "https://doi.org/10.1093/molbev/msx116"
+   ],
+   [
+    "OpenStax",
+    "Biology 2e: Perspectives on the Phylogenetic Tree",
+    2018,
+    "https://openstax.org/books/biology-2e/pages/20-3-perspectives-on-the-phylogenetic-tree"
+   ],
+   [
+    "Wikipedia",
+    "Drzewo filogenetyczne",
+    2027,
+    "https://pl.wikipedia.org/wiki/Drzewo_filogenetyczne"
+   ]
+  ]
+ },
+ "who_is_fish": {
+  "formula": {
+   "text": "St = f × A : U",
+   "pl": {
+    "St": "liczba Strouhala",
+    "f": "ile machnięć ogonem w sekundę",
+    "A": "jak szerokie jest machnięcie",
+    "U": "jak szybko zwierzę płynie"
+   },
+   "en": {
+    "St": "the Strouhal number",
+    "f": "how many tail beats a second",
+    "A": "how wide one beat is",
+    "U": "how fast the animal swims"
+   }
+  },
+  "pl": {
+   "9": "Rekin i delfin wyglądają podobnie, choć to daleka rodzina.\nOba mają kształt, który gładko tnie wodę.\nPodobny sposób życia dał podobny kształt.",
+   "12": "Liczba St łączy częstość machnięć, ich szerokość i prędkość.\nU delfinów, rekinów i ryb kostnych wynosi od 0,2 do 0,4.\nPrzy takich wartościach napęd ogonem działa bardzo oszczędnie.",
+   "18": "Taylor, Nudds i Thomas pokazali w 2003 roku, że ptaki i owady lecą w tym samym zakresie.\nLiczba Strouhala nie ma jednostki, więc można porównywać zwierzęta różnej wielkości.\nTo przykład konwergencji: różne linie ewolucji dochodzą do podobnego rozwiązania."
+  },
+  "en": {
+   "9": "A shark and a dolphin look alike, though they are distant family.\nBoth have a shape that cuts smoothly through water.\nA similar way of life gave a similar shape.",
+   "12": "The number St joins how often the tail beats, how wide, and how fast.\nIn dolphins, sharks and bony fish it is from 0.2 to 0.4.\nAt such values a tail drive works with little waste.",
+   "18": "Taylor, Nudds and Thomas showed in 2003 that birds and insects cruise in the same range.\nThe Strouhal number has no unit, so animals of different sizes can be compared.\nThis shows convergence: separate lines of evolution reach a similar solution."
+  },
+  "books": [
+   [
+    "G. Taylor, R. Nudds, A. Thomas",
+    "Flying and swimming animals cruise at a Strouhal number tuned for high power efficiency",
+    2003,
+    "https://doi.org/10.1038/nature02000"
+   ],
+   [
+    "Steve Parker",
+    "Ryby",
+    1991,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,0863184111"
+   ],
+   [
+    "OpenStax",
+    "Biology 2e: Fishes",
+    2018,
+    "https://openstax.org/books/biology-2e/pages/29-2-fishes"
+   ],
+   [
+    "Mark Carwardine",
+    "Walenie: wieloryby, delfiny, morświny i inne",
+    1994,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,0863189385"
+   ]
+  ]
+ }
+}

@@ -1,5 +1,6 @@
 // The Universe Knobs: physics, formulas, codes, ciphers, missions and texts.   node tests/test_knobs.mjs
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { KNOBS, KINDS, HOME, SI, atom, colour, kind, orbit, pure, roll, world } from "../site/knobs/physics.js";
 import { LONGEST, Mistake, parse } from "../site/knobs/formula.js";
 import { ALPHABET, REACH, born, cipher, decode, encode, factors, flight, machine, taps } from "../site/knobs/codes.js";
@@ -168,6 +169,14 @@ const leaves = (o, path = "") => typeof o === "string" ? [[path, o]] : Object.en
 const both = lang => [...leaves(T[lang]), ...leaves(PLANET[lang], ".planet"), ...FORMULAS.flatMap(f => leaves(FORMULA[f.id][lang], `.${f.id}`)), ...CONES.flatMap(c => leaves(CONE[c.id][lang], `.${c.id}`))];
 const [pl, en] = [both("pl"), both("en")];
 assert.deepEqual(pl.map(x => x[0]), en.map(x => x[0]));
+{ // a key written twice silently hides its first text
+  const source = readFileSync(new URL("../site/knobs/texts.js", import.meta.url), "utf8").replace(/"(?:[^"\\]|\\.)*"/g, '""').replace(/\/\/.*$/gm, ""), open = [], twice = [];
+  for (const [, brace, key] of source.matchAll(/([{}])|([\w$]+):/g)) {
+    if (brace === "{") open.push(new Set()); else if (brace === "}") open.pop();
+    else { if (open.at(-1)?.has(key)) twice.push(key); open.at(-1)?.add(key); }
+  }
+  assert.deepEqual(twice, []);
+}
 for (const [where, text] of [...pl, ...en]) {
   assert.ok(text.trim() && !BANNED.test(text), `${where}: "${text}"`);
   for (const s of text.split(/(?<=[.!?:])\s+/)) assert.ok(s.split(/\s+/).length <= 12, `${where}: too long: "${s}"`);

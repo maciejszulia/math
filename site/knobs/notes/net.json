@@ -1,0 +1,570 @@
+{
+ "ping": {
+  "formula": {
+   "text": "t = 2 × d : v",
+   "pl": {
+    "t": "ile trwa ping",
+    "2": "bo sygnał leci tam i z powrotem",
+    "d": "jak daleko jest drugi komputer",
+    "v": "prędkość sygnału"
+   },
+   "en": {
+    "t": "how long the ping takes",
+    "2": "because the signal goes there and back",
+    "d": "how far away the other computer is",
+    "v": "the speed of the signal"
+   }
+  },
+  "pl": {
+   "9": "Sygnał musi polecieć i wrócić.\nDlatego drogę liczymy dwa razy.\nDaleki komputer odpowiada później niż bliski.",
+   "12": "W światłowodzie światło pędzi około 200 tysięcy kilometrów na sekundę.\nDroga 1000 kilometrów tam i z powrotem zajmuje 0,01 sekundy.\nOle Rømer pokazał w 1676 roku, że światło potrzebuje czasu.",
+   "18": "W szkle światłowodu światło biegnie o około jedną trzecią wolniej niż w próżni.\nPrawdziwy ping jest dłuższy, bo kable nie idą prosto, a urządzenia też pracują.\nŚwiatło ze Słońca dociera do Ziemi w 8 minut i 19 sekund."
+  },
+  "en": {
+   "9": "The signal has to go and come back.\nSo we count the way twice.\nA distant computer answers later than a near one.",
+   "12": "In a glass fibre light runs about 200 thousand kilometres a second.\nA trip of 1000 kilometres there and back takes 0.01 seconds.\nOle Rømer showed in 1676 that light needs time.",
+   "18": "In the glass of a fibre light is about one third slower than in vacuum.\nA real ping is longer, as cables bend around and devices take time.\nLight from the Sun reaches the Earth in 8 minutes and 19 seconds."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 3: Rozchodzenie się światła",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-3/pages/1-1-rozchodzenie-sie-swiatla"
+   ],
+   [
+    "Andrew Tanenbaum, David Wetherall",
+    "Sieci komputerowe",
+    2012,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,9788324630790"
+   ],
+   [
+    "Wikipedia",
+    "Speed of light",
+    2027,
+    "https://en.wikipedia.org/wiki/Speed_of_light"
+   ]
+  ]
+ },
+ "viral": {
+  "formula": {
+   "text": "N = 2ⁿ",
+   "pl": {
+    "N": "ilu nowych widzów jest w tej rundzie",
+    "2": "każdy podaje dwóm",
+    "ⁿ": "numer rundy"
+   },
+   "en": {
+    "N": "how many new viewers this round has",
+    "2": "each one tells two",
+    "ⁿ": "the number of the round"
+   }
+  },
+  "pl": {
+   "9": "W trzeciej rundzie jest ośmiu nowych widzów.\nW dziesiątej byłoby ich już 1024.\nNaprawdę filmik trafia też do tych, którzy go już widzieli.",
+   "12": "Bakteria Escherichia coli w dobrych warunkach dzieli się co 20 minut.\nPo godzinie z jednej bakterii robi się osiem.\nPotem wzrost hamuje brak pokarmu i miejsca.",
+   "18": "To wzrost wykładniczy: każda runda mnoży liczbę przez ten sam czynnik.\nJacques Monod w 1949 roku opisał, jak rosną hodowle bakterii.\nPo fazie wykładniczej wzrost zwalnia, bo kończy się pożywka."
+  },
+  "en": {
+   "9": "In the third round there are eight new viewers.\nIn the tenth there would be 1024.\nIn truth a video also reaches people who saw it already.",
+   "12": "In good conditions the bacterium Escherichia coli splits every 20 minutes.\nAfter an hour one bacterium becomes eight.\nLater the lack of food and room slows the growth.",
+   "18": "This is exponential growth: each round multiplies the number by the same factor.\nJacques Monod described the growth of bacterial cultures in 1949.\nAfter the exponential phase growth slows because the food runs out."
+  },
+  "books": [
+   [
+    "Jacques Monod",
+    "The growth of bacterial cultures",
+    1949,
+    "https://doi.org/10.1146/annurev.mi.03.100149.002103"
+   ],
+   [
+    "Ed Yong",
+    "Mikrobiom: najmniejsze organizmy, które rządzą światem",
+    2018,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,9788323343585"
+   ],
+   [
+    "OpenStax",
+    "Biology 2e: Environmental Limits to Population Growth",
+    2018,
+    "https://openstax.org/books/biology-2e/pages/45-3-environmental-limits-to-population-growth"
+   ]
+  ]
+ },
+ "links": {
+  "formula": {
+   "text": "P = n × (n − 1) : 2",
+   "pl": {
+    "P": "ile różnych par da się utworzyć",
+    "n": "ile komputerów jest w sieci"
+   },
+   "en": {
+    "P": "how many different pairs can be made",
+    "n": "how many computers are in the network"
+   }
+  },
+  "pl": {
+   "9": "Cztery komputery tworzą sześć różnych par.\nDziesięć komputerów tworzy już 45 par.\nNie każda para potrzebuje kabla, bo wiadomość skacze dalej.",
+   "12": "Twój mózg ma około 86 miliardów neuronów.\nKażdy łączy się tylko z częścią pozostałych.\nSantiago Ramón y Cajal pokazał, że neurony to osobne komórki.",
+   "18": "Paul Baran w 1964 roku badał sieci rozproszone o wielu drogach.\nTaka sieć działa dalej, gdy część łączy przestaje pracować.\nLiczba możliwych par rośnie mniej więcej jak kwadrat liczby węzłów."
+  },
+  "en": {
+   "9": "Four computers make six different pairs.\nTen computers already make 45 pairs.\nNot every pair needs a cable, as a message hops onwards.",
+   "12": "Your brain has about 86 billion neurons.\nEach one links to just some of the others.\nSantiago Ramón y Cajal showed that neurons are separate cells.",
+   "18": "Paul Baran studied distributed networks with many paths in 1964.\nSuch a network keeps working when some links stop.\nThe number of possible pairs grows roughly as the square of the nodes."
+  },
+  "books": [
+   [
+    "Paul Baran",
+    "On Distributed Communications Networks",
+    1964,
+    "https://doi.org/10.1109/TCOM.1964.1088883"
+   ],
+   [
+    "Jerzy Vetulani",
+    "Mózg: fascynacje, problemy, tajemnice",
+    2010,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,9788361568216"
+   ],
+   [
+    "OpenStax",
+    "Biology 2e: Neurons and Glial Cells",
+    2018,
+    "https://openstax.org/books/biology-2e/pages/35-1-neurons-and-glial-cells"
+   ]
+  ]
+ },
+ "search": {
+  "formula": {
+   "text": "τ₂ = (1 − ρ) × τ₁ + Δ",
+   "pl": {
+    "τ₁": "ile zapachu było na ścieżce",
+    "ρ": "jaka część zapachu wywietrzała",
+    "Δ": "ile dodały nowe mrówki",
+    "τ₂": "ile zapachu jest teraz"
+   },
+   "en": {
+    "τ₁": "how much scent was on the trail",
+    "ρ": "what share of the scent faded",
+    "Δ": "how much the new ants added",
+    "τ₂": "how much scent there is now"
+   }
+  },
+  "pl": {
+   "9": "Zapach na ścieżce powoli wietrzeje.\nNowe mrówki dokładają świeży.\nNa krótszej drodze ślad szybciej robi się mocny.",
+   "12": "Goss i współpracownicy w 1989 roku opisali skróty mrówek argentyńskich.\nMrówki same znajdują krótszą drogę, bez żadnego kierownika.\nSergey Brin i Larry Page opisali w 1998 roku wyszukiwarkę Google.",
+   "18": "Marco Dorigo z zespołem opisał w 1996 roku algorytm mrówkowy.\nParowanie ρ pozwala stopniowo zapominać słabe rozwiązania.\nPageRank liczy ważność strony z ważności stron, które do niej prowadzą."
+  },
+  "en": {
+   "9": "The scent on a trail slowly fades.\nNew ants add fresh scent.\nOn the shorter way the trail grows strong sooner.",
+   "12": "Goss and colleagues described the shortcuts of Argentine ants in 1989.\nThe ants find the shorter way themselves, with no leader.\nSergey Brin and Larry Page described the Google search engine in 1998.",
+   "18": "Marco Dorigo's team described the ant system algorithm in 1996.\nThe evaporation ρ lets weak solutions be slowly forgotten.\nPageRank works out a page's weight from the weight of pages pointing to it."
+  },
+  "books": [
+   [
+    "S. Goss, S. Aron, J.-L. Deneubourg, J. Pasteels",
+    "Self-organized shortcuts in the Argentine ant",
+    1989,
+    "https://doi.org/10.1007/BF00462870"
+   ],
+   [
+    "Sergey Brin, Lawrence Page",
+    "The anatomy of a large-scale hypertextual Web search engine",
+    1998,
+    "https://doi.org/10.1016/S0169-7552(98)00110-X"
+   ],
+   [
+    "Marco Dorigo, Vittorio Maniezzo, Alberto Colorni",
+    "Ant system: optimization by a colony of cooperating agents",
+    1996,
+    "https://doi.org/10.1109/3477.484436"
+   ],
+   [
+    "Thomas Cormen",
+    "Algorytmy bez tajemnic",
+    2013,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,9788324674824"
+   ]
+  ]
+ },
+ "password": {
+  "formula": {
+   "text": "n = p × q",
+   "pl": {
+    "n": "liczba, którą można pokazać wszystkim",
+    "p": "pierwsza tajna liczba pierwsza",
+    "q": "druga tajna liczba pierwsza"
+   },
+   "en": {
+    "n": "the number that everyone may see",
+    "p": "the first secret prime number",
+    "q": "the second secret prime number"
+   }
+  },
+  "pl": {
+   "9": "Mnożenie to łatwa droga w jedną stronę.\nPowrót wymaga wielu prób.\nSpróbuj znaleźć dwie liczby, które po pomnożeniu dają 91.",
+   "12": "Liczby 13 i 17 to liczby pierwsze.\nDzielą się tylko przez 1 i przez siebie.\nRivest, Shamir i Adleman opublikowali szyfr RSA w 1978 roku.",
+   "18": "Bezpieczeństwo RSA opiera się na tym, że nie znamy szybkiego rozkładu wielkich liczb.\nDość duży komputer kwantowy mógłby to zrobić algorytmem Shora.\nDlatego powstają nowe szyfry, a dzisiejsze https często korzysta też z krzywych eliptycznych."
+  },
+  "en": {
+   "9": "Multiplying is an easy road one way.\nGoing back takes many tries.\nTry to find two numbers that multiply to 91.",
+   "12": "The numbers 13 and 17 are prime numbers.\nThey divide only by 1 and by themselves.\nRivest, Shamir and Adleman published the RSA cipher in 1978.",
+   "18": "RSA is safe because we know no fast way to factor huge numbers.\nA large enough quantum computer could do it with Shor's algorithm.\nSo new ciphers are being made, and modern https often uses elliptic curves too."
+  },
+  "books": [
+   [
+    "R. Rivest, A. Shamir, L. Adleman",
+    "A method for obtaining digital signatures and public-key cryptosystems",
+    1978,
+    "https://doi.org/10.1145/359340.359342"
+   ],
+   [
+    "Simon Singh",
+    "Księga szyfrów",
+    2001,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,8388087452"
+   ],
+   [
+    "Thomas Cormen",
+    "Algorytmy bez tajemnic",
+    2013,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,9788324674824"
+   ]
+  ]
+ },
+ "wifi": {
+  "formula": {
+   "text": "λ = c : f",
+   "pl": {
+    "λ": "długość fali",
+    "c": "prędkość światła, około 300 000 000 m/s",
+    "f": "ile razy fala drga w sekundę"
+   },
+   "en": {
+    "λ": "the length of the wave",
+    "c": "the speed of light, about 300,000,000 m/s",
+    "f": "how many times the wave swings in a second"
+   }
+  },
+  "pl": {
+   "9": "Jedna fala Wi-Fi zmieściłaby się na twojej kartce.\nFala światła jest krótsza niż grubość włosa.\nWi-Fi przejdzie przez drewniane drzwi, a światło nie.",
+   "12": "Domowa sieć często drga 2,4 miliarda razy na sekundę.\nPrędkość światła podzielona przez tę liczbę daje około 12,5 centymetra.\nJames Clerk Maxwell przewidział takie fale ze swoich równań.",
+   "18": "Maxwell w 1865 roku wykazał, że fale elektromagnetyczne biegną z prędkością światła.\nHeinrich Hertz wytworzył i wykrył fale radiowe w latach 1887 i 1888.\nPasma 2,4 i 5 gigaherców różnią się zasięgiem i liczbą kanałów."
+  },
+  "en": {
+   "9": "One Wi-Fi wave would fit on your sheet of paper.\nA wave of light is shorter than a hair is thick.\nWi-Fi goes through a wooden door, light does not.",
+   "12": "A home network often swings 2.4 billion times a second.\nThe speed of light divided by that gives about 12.5 centimetres.\nJames Clerk Maxwell predicted such waves from his equations.",
+   "18": "Maxwell showed in 1865 that electromagnetic waves travel at the speed of light.\nHeinrich Hertz made and detected radio waves in 1887 and 1888.\nThe bands at 2.4 and 5 gigahertz differ in range and number of channels."
+  },
+  "books": [
+   [
+    "James Clerk Maxwell",
+    "A dynamical theory of the electromagnetic field",
+    1865,
+    "https://doi.org/10.1098/rstl.1865.0008"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 2: Widmo promieniowania elektromagnetycznego",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-2/pages/16-5-widmo-promieniowania-elektromagnetycznego"
+   ],
+   [
+    "Andrew Tanenbaum, David Wetherall",
+    "Sieci komputerowe",
+    2012,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,9788324630790"
+   ]
+  ]
+ },
+ "packets": {
+  "formula": {
+   "text": "N = 4ⁿ",
+   "pl": {
+    "N": "ile różnych napisów da się ułożyć",
+    "4": "cztery litery DNA",
+    "ⁿ": "ile liter ma napis"
+   },
+   "en": {
+    "N": "how many different strings can be made",
+    "4": "the four letters of DNA",
+    "ⁿ": "how many letters the string has"
+   }
+  },
+  "pl": {
+   "9": "Z jednej litery DNA są cztery różne napisy.\nZ dwóch liter jest ich już szesnaście.\nZ trzech aż sześćdziesiąt cztery.",
+   "12": "Ludzki przepis ma około 3,1 miliarda par liter.\nPodwójną helisę opisali w 1953 roku James Watson i Francis Crick.\nPomogło im zdjęcie z laboratorium Rosalind Franklin.",
+   "18": "Paul Baran i Donald Davies rozwinęli w latach sześćdziesiątych przesyłanie danych w pakietach.\nPakiety mają numery, więc odbiorca składa całość nawet przy zmienionej kolejności.\nTrzy litery DNA tworzą kodon, a wszystkich kodonów jest 64."
+  },
+  "en": {
+   "9": "One DNA letter gives four different strings.\nTwo letters already give sixteen.\nThree give as many as sixty-four.",
+   "12": "The human recipe has about 3.1 billion pairs of letters.\nJames Watson and Francis Crick described the double helix in 1953.\nA photo from the laboratory of Rosalind Franklin helped them.",
+   "18": "Paul Baran and Donald Davies developed sending data in packets in the 1960s.\nPackets carry numbers, so the receiver rebuilds the whole even out of order.\nThree DNA letters make a codon, and there are 64 codons in all."
+  },
+  "books": [
+   [
+    "James Watson, Francis Crick",
+    "Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid",
+    1953,
+    "https://doi.org/10.1038/171737a0"
+   ],
+   [
+    "James Watson",
+    "Podwójna helisa",
+    1996,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,8386669470"
+   ],
+   [
+    "Paul Baran",
+    "On Distributed Communications Networks",
+    1964,
+    "https://doi.org/10.1109/TCOM.1964.1088883"
+   ],
+   [
+    "OpenStax",
+    "Biology 2e: DNA Structure and Sequencing",
+    2018,
+    "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+   ]
+  ]
+ },
+ "zip": {
+  "formula": {
+   "text": "k = d : s",
+   "pl": {
+    "k": "ile razy krótszy jest zapis",
+    "d": "długość przed spakowaniem",
+    "s": "długość po spakowaniu"
+   },
+   "en": {
+    "k": "how many times shorter the record is",
+    "d": "the length before packing",
+    "s": "the length after packing"
+   }
+  },
+  "pl": {
+   "9": "Zamiast AAAAAA można napisać 6A.\nSześć znaków mieści się wtedy w dwóch.\nNapis bez powtórek trudno skrócić.",
+   "12": "W napisie AAAAAA liczba k to 6 przez 2, czyli 3.\nDavid Huffman opisał w 1952 roku krótkie kody dla częstych znaków.\nJeden wzór ciążenia opisuje i spadające jabłko, i ruch planet.",
+   "18": "Claude Shannon w 1948 roku wyznaczył granicę bezstratnego skracania, zwaną entropią.\nBezstratne pakowanie odtwarza dane co do jednego bitu.\nPytanie, czy cała fizyka ma jeden krótki opis, pozostaje otwarte."
+  },
+  "en": {
+   "9": "Instead of AAAAAA you can write 6A.\nSix signs then fit into two.\nA string with no repeats is hard to shorten.",
+   "12": "For AAAAAA the number k is 6 by 2, which is 3.\nDavid Huffman described short codes for frequent signs in 1952.\nOne law of gravity describes both a falling apple and moving planets.",
+   "18": "Claude Shannon set the limit of lossless shortening, called entropy, in 1948.\nLossless packing brings back the data to the last bit.\nWhether all physics has one short description is still an open question."
+  },
+  "books": [
+   [
+    "Claude Shannon",
+    "A Mathematical Theory of Communication",
+    1948,
+    "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"
+   ],
+   [
+    "David Huffman",
+    "A Method for the Construction of Minimum-Redundancy Codes",
+    1952,
+    "https://doi.org/10.1109/JRPROC.1952.273898"
+   ],
+   [
+    "James Gleick",
+    "Informacja: bit, wszechświat, rewolucja",
+    2012,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,9788324022496"
+   ],
+   [
+    "Adam Drozdek",
+    "Wprowadzenie do kompresji danych",
+    2007,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,9788320433098"
+   ]
+  ]
+ },
+ "server": {
+  "formula": {
+   "text": "Q = P × t",
+   "pl": {
+    "Q": "ile ciepła oddał komputer",
+    "P": "moc, z jaką pobiera prąd",
+    "t": "jak długo pracował"
+   },
+   "en": {
+    "Q": "how much heat the computer gave off",
+    "P": "the power it draws",
+    "t": "how long it worked"
+   }
+  },
+  "pl": {
+   "9": "Prąd w komputerze zamienia się prawie cały w ciepło.\nDłuższa praca oznacza więcej ciepła.\nTo ciepło może zabrać woda płynąca w rurach.",
+   "12": "Serwer o mocy 500 watów przez 2 godziny daje 1 kilowatogodzinę ciepła.\nJames Joule zbadał w 1841 roku, jak prąd grzeje przewodniki.\nW sieci ciepłowniczej gorąca woda płynie od źródła do mieszkań.",
+   "18": "Sieć ciepłownicza często potrzebuje wody o temperaturze od 60 do 90 stopni Celsjusza.\nCiepło z serwerowni bywa dużo chłodniejsze, więc podnosi je pompa ciepła.\nEnergia nie znika, ale w niskiej temperaturze trudniej ją wykorzystać."
+  },
+  "en": {
+   "9": "Electricity in a computer turns almost all into heat.\nLonger work means more heat.\nWater flowing in pipes can take that heat away.",
+   "12": "A 500 watt server running for 2 hours gives 1 kilowatt hour of heat.\nJames Joule studied in 1841 how current heats conductors.\nIn a district network hot water flows from the source to flats.",
+   "18": "A district network often needs water at 60 to 90 degrees Celsius.\nHeat from a data centre can be much cooler, so a heat pump raises it.\nEnergy does not vanish, but at low temperature it is harder to use."
+  },
+  "books": [
+   [
+    "James Prescott Joule",
+    "On the heat evolved by metallic conductors of electricity",
+    1841,
+    "https://doi.org/10.1080/14786444108650416"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 2: Przekazywanie ciepła, ciepło właściwe i kalorymetria",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-2/pages/1-4-przekazywanie-ciepla-cieplo-wlasciwe-i-kalorymetria"
+   ],
+   [
+    "Wikipedia",
+    "District heating",
+    2027,
+    "https://en.wikipedia.org/wiki/District_heating"
+   ]
+  ]
+ },
+ "feed": {
+  "formula": {
+   "text": "s = w : a",
+   "pl": {
+    "s": "jak bardzo dwa filmy są podobne",
+    "w": "ile cech mają wspólnych",
+    "a": "ile różnych cech mają razem"
+   },
+   "en": {
+    "s": "how alike two videos are",
+    "w": "how many features they share",
+    "a": "how many different features they have together"
+   }
+  },
+  "pl": {
+   "9": "Dwa filmy o kotach mają wiele wspólnych słów.\nProgram liczy takie wspólne cechy.\nGdy jest ich dużo, może polecić drugi film.",
+   "12": "Gdy z czterech cech dwie są wspólne, podobieństwo wynosi 0,5.\nBotanik Paul Jaccard porównywał tak rośliny w Alpach.\nProgramy patrzą też na to, co oglądali inni ludzie.",
+   "18": "Robert Zajonc opisał w 1968 roku, że sam częsty kontakt zwiększa sympatię.\nSchultz, Dayan i Montague w 1997 roku powiązali neurony dopaminowe z przewidywaniem nagrody.\nSystemy rekomendacji łączą podobieństwo treści z zachowaniem wielu użytkowników."
+  },
+  "en": {
+   "9": "Two videos about cats share many words.\nThe app counts such shared features.\nWhen there are many, it may offer the second video.",
+   "12": "When two of four features are shared, the likeness is 0.5.\nThe botanist Paul Jaccard compared plants in the Alps this way.\nApps also look at what other people watched.",
+   "18": "Robert Zajonc described in 1968 that mere frequent contact increases liking.\nSchultz, Dayan and Montague linked dopamine neurons to reward prediction in 1997.\nRecommender systems join likeness of content with the behaviour of many users."
+  },
+  "books": [
+   [
+    "Paul Jaccard",
+    "The distribution of the flora in the alpine zone",
+    1912,
+    "https://doi.org/10.1111/j.1469-8137.1912.tb05611.x"
+   ],
+   [
+    "Robert Zajonc",
+    "Attitudinal effects of mere exposure",
+    1968,
+    "https://doi.org/10.1037/h0025848"
+   ],
+   [
+    "W. Schultz, P. Dayan, P. R. Montague",
+    "A Neural Substrate of Prediction and Reward",
+    1997,
+    "https://doi.org/10.1126/science.275.5306.1593"
+   ],
+   [
+    "Daniel Kahneman",
+    "Pułapki myślenia",
+    2012,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,9788372786777"
+   ]
+  ]
+ },
+ "gps": {
+  "formula": {
+   "text": "d = c × t",
+   "pl": {
+    "d": "odległość do satelity",
+    "c": "prędkość sygnału, równa prędkości światła",
+    "t": "jak długo leciał sygnał"
+   },
+   "en": {
+    "d": "the distance to the satellite",
+    "c": "the speed of the signal, equal to the speed of light",
+    "t": "how long the signal travelled"
+   }
+  },
+  "pl": {
+   "9": "Satelita nadaje, która jest u niego godzina.\nTelefon sprawdza, jak długo leciał ten sygnał.\nZ czasu wylicza, jak daleko jest satelita.",
+   "12": "W jedną milionową sekundy sygnał przelatuje około 300 metrów.\nZegary satelitów zyskują na dobę około 38 milionowych sekundy.\nTakie różnice przewidują teorie względności Alberta Einsteina.",
+   "18": "Słabsze ciążenie przyspiesza zegar o około 45,8 mikrosekundy na dobę, a ruch spowalnia o 7,2.\nRazem zegar satelity zyskuje około 38,6 mikrosekundy dziennie.\nBez poprawki błąd odległości rósłby o około 11 kilometrów na dobę."
+  },
+  "en": {
+   "9": "The satellite sends out what time it has.\nThe phone checks how long that signal travelled.\nFrom the time it works out how far the satellite is.",
+   "12": "In one millionth of a second the signal flies about 300 metres.\nSatellite clocks gain about 38 millionths of a second a day.\nAlbert Einstein's theories of relativity predict such differences.",
+   "18": "Weaker gravity speeds the clock by about 45.8 microseconds a day, motion slows it by 7.2.\nIn total the satellite clock gains about 38.6 microseconds a day.\nWithout a correction the distance error would grow by about 11 kilometres a day."
+  },
+  "books": [
+   [
+    "Neil Ashby",
+    "Relativity in the Global Positioning System",
+    2003,
+    "https://doi.org/10.12942/lrr-2003-1"
+   ],
+   [
+    "Janusz Narkiewicz",
+    "GPS i inne satelitarne systemy nawigacyjne",
+    2007,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,9788320616422"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 3: Dylatacja czasu",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-3/pages/5-3-dylatacja-czasu"
+   ]
+  ]
+ },
+ "game": {
+  "formula": {
+   "text": "x₂ = x₁ + v × Δt",
+   "pl": {
+    "x₁": "gdzie postać jest teraz",
+    "v": "jak szybko się porusza",
+    "Δt": "jeden mały krok czasu",
+    "x₂": "gdzie będzie po tym kroku"
+   },
+   "en": {
+    "x₁": "where the hero is now",
+    "v": "how fast it moves",
+    "Δt": "one small step of time",
+    "x₂": "where it will be after that step"
+   }
+  },
+  "pl": {
+   "9": "Gra pyta, gdzie jesteś i jak szybko biegniesz.\nPotem przesuwa cię o mały kroczek.\nRobi tak wiele razy w każdej sekundzie.",
+   "12": "Postać biegnąca 3 metry na sekundę w 0,1 sekundy przesuwa się 0,3 metra.\nLeonhard Euler opisał tę metodę około 1768 roku.\nMniejsze kroki dają zwykle dokładniejszy wynik.",
+   "18": "Lewis Fry Richardson w 1922 roku zaproponował liczenie pogody krok po kroku.\nPróbował liczyć ręcznie, bo szybkich komputerów jeszcze nie było.\nBłąd metody Eulera maleje z długością kroku, lecz inżynierowie często wybierają dokładniejsze metody."
+  },
+  "en": {
+   "9": "A game asks where you are and how fast you run.\nThen it moves you by a tiny step.\nIt does that many times in every second.",
+   "12": "A hero running 3 metres a second moves 0.3 metres in 0.1 seconds.\nLeonhard Euler described this method around 1768.\nSmaller steps usually give a more exact result.",
+   "18": "Lewis Fry Richardson proposed working out the weather step by step in 1922.\nHe tried to calculate by hand, as there were no fast computers yet.\nThe error of Euler's method shrinks with the step, yet engineers often choose better methods."
+  },
+  "books": [
+   [
+    "Lewis Fry Richardson, Peter Lynch",
+    "Weather Prediction by Numerical Process",
+    2007,
+    "https://doi.org/10.1017/CBO9780511618291"
+   ],
+   [
+    "Leonhard Euler",
+    "Institutionum calculi integralis",
+    1768,
+    "https://en.wikipedia.org/wiki/Euler_method"
+   ],
+   [
+    "Michael Hodgson",
+    "Prognozowanie pogody",
+    2008,
+    "https://katalogi.bn.org.pl/discovery/search?vid=48OMNIS_NLOP:48OMNIS_NLOP&search_scope=NLOP_IZ_NZ&tab=LibraryCatalog&query=any,contains,Hodgson%20Prognozowanie%20pogody"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "grow": {
+  "formula": {
+   "text": "R = 2ⁿ",
+   "pl": {
+    "R": "ile rogów ma kształt",
+    "2": "za każdym razem dwa razy więcej",
+    "ⁿ": "ile wymiarów ma kształt"
+   },
+   "en": {
+    "R": "how many corners the shape has",
+    "2": "twice as many each time",
+    "ⁿ": "how many dimensions the shape has"
+   }
+  },
+  "pl": {
+   "9": "Kwadrat ma cztery rogi, a sześcian osiem.\nTesserakt ma ich szesnaście.\nPiąty wymiar dałby trzydzieści dwa rogi.",
+   "12": "Kopiujesz kształt, odsuwasz kopię w nową stronę i łączysz rogi.\nDlatego liczba rogów podwaja się w każdym kroku.\nTesserakt ma też 32 krawędzie i 8 sześciennych ścian.",
+   "18": "Hipersześcian n-wymiarowy ma 2 do potęgi n wierzchołków.\nKrawędzi ma n razy 2 do potęgi n minus 1, więc dla n równego 4 wychodzą 32.\nTen sam rachunek porządkuje dane, w których każda cecha to osobny wymiar."
+  },
+  "en": {
+   "9": "A square has four corners and a cube has eight.\nA tesseract has sixteen.\nA fifth dimension would give thirty-two corners.",
+   "12": "You copy a shape, move the copy in a new direction and join the corners.\nSo the number of corners doubles in each step.\nA tesseract also has 32 edges and 8 cubes as its walls.",
+   "18": "A hypercube of n dimensions has 2 to the power of n corners.\nIt has n times 2 to the power of n minus 1 edges, which gives 32 for n equal to 4.\nThe same counting orders data in which each feature is a separate dimension."
+  },
+  "books": [
+   [
+    "Wikipedia",
+    "Hipersześcian",
+    2027,
+    "https://pl.wikipedia.org/wiki/Hipersze%C5%9Bcian"
+   ],
+   [
+    "Edwin A. Abbott",
+    "Flatland (po polsku: Flatlandia)",
+    1884,
+    "https://www.gutenberg.org/ebooks/201"
+   ]
+  ]
+ },
+ "turn": {
+  "formula": {
+   "text": "k = d : (d − w)",
+   "pl": {
+    "k": "ile razy większy jest cień",
+    "d": "jak daleko stoi lampa",
+    "w": "miejsce w czwartym wymiarze"
+   },
+   "en": {
+    "k": "how many times bigger the shadow is",
+    "d": "how far away the lamp is",
+    "w": "the place in the fourth dimension"
+   }
+  },
+  "pl": {
+   "9": "Ręka bliżej lampy rzuca większy cień.\nTutaj jest tak samo, tylko w czwartym wymiarze.\nMały sześcian w środku jest po prostu dalej.",
+   "12": "Sześciany na obrazku raz rosną, raz maleją.\nNaprawdę wszystkie są cały czas równe.\nZmienia się tylko ich odległość w czwartym wymiarze.",
+   "18": "To rzut perspektywiczny z czterech wymiarów na trzy, a potem na płaski ekran.\nObrót odbywa się w płaszczyźnie, która zawiera czwartą oś.\nOdległości w czterech wymiarach są stałe, zmienia się tylko obraz."
+  },
+  "en": {
+   "9": "A hand closer to the lamp makes a bigger shadow.\nIt is the same here, only in the fourth dimension.\nThe small cube in the middle is simply farther away.",
+   "12": "The cubes in the picture grow and shrink.\nIn truth they are all equal all the time.\nOnly their distance in the fourth dimension changes.",
+   "18": "This is a perspective projection from four dimensions to three, and then to a flat screen.\nThe rotation happens in a plane that contains the fourth axis.\nDistances in four dimensions stay fixed, only the image changes."
+  },
+  "books": [
+   [
+    "Wikipedia",
+    "Hipersześcian",
+    2027,
+    "https://pl.wikipedia.org/wiki/Hipersze%C5%9Bcian"
+   ],
+   [
+    "Edwin A. Abbott",
+    "Flatland (po polsku: Flatlandia)",
+    1884,
+    "https://www.gutenberg.org/ebooks/201"
+   ]
+  ]
+ },
+ "pass": {
+  "formula": {
+   "text": "r² = R² − h²",
+   "pl": {
+    "r": "promień koła, które widzi stworek",
+    "R": "promień całej kuli",
+    "h": "jak daleko środek kuli jest od płaskiego świata"
+   },
+   "en": {
+    "r": "the radius of the circle that the creature sees",
+    "R": "the radius of the whole ball",
+    "h": "how far the middle of the ball is from the flat world"
+   }
+  },
+  "pl": {
+   "9": "Kroisz pomarańczę i każdy plasterek jest kołem.\nNajwiększy plasterek jest w środku.\nStworek widzi plasterki jeden po drugim.",
+   "12": "Ten wzór to twierdzenie Pitagorasa dla kuli.\nGdy h rośnie, koło maleje.\nGdy h jest równe R, zostaje tylko punkt.",
+   "18": "Kula czterowymiarowa przechodząca przez nasz świat wyglądałaby jak rosnąca i malejąca kula.\nTen pomysł spopularyzowała powieść z 1884 roku o płaskiej krainie.\nTak samo działa tomograf, który składa bryłę z plasterków."
+  },
+  "en": {
+   "9": "Cut an orange and each slice is a circle.\nThe biggest slice is in the middle.\nThe creature sees the slices one after another.",
+   "12": "This formula is the theorem of Pythagoras for a ball.\nWhen h grows, the circle shrinks.\nWhen h equals R, only a point is left.",
+   "18": "A four-dimensional ball passing through our world would look like a ball that grows and shrinks.\nA novel about a flat land made this idea popular in 1884.\nA medical scanner works alike when it builds a solid from slices."
+  },
+  "books": [
+   [
+    "Edwin A. Abbott",
+    "Flatland (po polsku: Flatlandia)",
+    1884,
+    "https://www.gutenberg.org/ebooks/201"
+   ],
+   [
+    "Wikipedia",
+    "Hipersześcian",
+    2027,
+    "https://pl.wikipedia.org/wiki/Hipersze%C5%9Bcian"
+   ]
+  ]
+ },
+ "time": {
+  "formula": {
+   "text": "s² = (c·t)² − x²",
+   "pl": {
+    "s": "odstęp, taki sam dla każdego",
+    "c": "prędkość światła",
+    "t": "ile czasu minęło",
+    "x": "jaka była droga"
+   },
+   "en": {
+    "s": "the interval, the same for everyone",
+    "c": "the speed of light",
+    "t": "how much time has passed",
+    "x": "how far it was"
+   }
+  },
+  "pl": {
+   "9": "Spotkanie ma miejsce i godzinę.\nTrzy liczby mówią gdzie, a czwarta mówi kiedy.\nBez godziny nikt się nie spotka.",
+   "12": "Szybki podróżnik mierzy inny czas i inną drogę niż ty.\nOdstęp s wychodzi wam jednak taki sam.\nDlatego przestrzeń i czas to jedna całość.",
+   "18": "Czas nie jest zwykłym czwartym kierunkiem, bo w metryce ma przeciwny znak niż przestrzeń.\nHermann Minkowski opisał tę geometrię w 1908 roku.\nDylatacja czasu i skrócenie długości wynikają z niezmienności odstępu."
+  },
+  "en": {
+   "9": "A meeting has a place and a time.\nThree numbers say where, the fourth says when.\nWithout the time nobody would meet.",
+   "12": "A fast traveller measures another time and another distance than you.\nYet the interval s comes out the same for both of you.\nSo space and time are one whole.",
+   "18": "Time is not an ordinary fourth direction, because its sign in the metric is opposite to that of space.\nHermann Minkowski described this geometry in 1908.\nTime dilation and length contraction follow from the fixed interval."
+  },
+  "books": [
+   [
+    "Wikipedia",
+    "Czasoprzestrzeń",
+    2027,
+    "https://pl.wikipedia.org/wiki/Czasoprzestrze%C5%84"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 3: Dylatacja czasu",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-3/pages/5-3-dylatacja-czasu"
+   ],
+   [
+    "Stephen Hawking",
+    "Krótka historia czasu",
+    1988,
+    "https://pl.wikipedia.org/wiki/Kr%C3%B3tka_historia_czasu"
+   ]
+  ]
+ }
+}

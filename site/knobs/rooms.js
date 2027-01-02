@@ -10,10 +10,16 @@ import { BRIDGES, GOALS, drawBridge } from "./net.js";
 import { daily, make, next, pick, right } from "./challenges.js";
 import { EARTH, GROUND, LIMITS, THINGS as STICKERS, WORDS as PLANET, design, drawDesign, real } from "./design.js";
 import { CONES, WORDS as CONE, drawCone } from "./cone.js";
+import * as light from "./light.js";
+import * as motion from "./motion.js";
+import * as news from "./news.js";
+import { SYSTEMS, WORDS as FORESEE, drawPredict, miss, round, truth } from "./predict.js";
 import { FORMULAS, WORDS as FORMULA, drawFormula } from "./formulas.js";
 
-// ponytail: living things (life.js) and data (data.js) wait for a review of their texts; then import them here like the others.
-const life = null, data = null;
+import * as life from "./life.js";
+import * as data from "./data.js";
+
+export const LEVELS = [7, 9, 12, 18]; // the age of the reader; notes/<room>.json adds the deeper words, a formula and the literature to each card
 
 const LOOKS = { skin: ["#eab38a", "#8a5433", "#f6d3b5", "#c68552", "#5b3620"], hair: ["#4a2c17", "#1d1a1a", "#d9a441", "#b5502a", "#8a8f98", "#7b4bd1"], style: ["short", "long", "curly", "bun"], shirt: [ORANGE, BLUE, GREEN, PINK, "#8a63d2", YELLOW] };
 const TEAMS = ["jump", "star", "neon", "bricks", "planet"]; // the secret of team 1, 2, ...
@@ -27,15 +33,34 @@ export function rooms({ h, t, u, lang, my, keep, once, button, listen, dial, sta
   const source = address => h("a", { href: address, rel: "noopener" }, u.source);
 
   // ---------------------------------------------------------------- a gallery: names, one moving picture, one slider, few words
-  function gallery(id, items, { draw, range, label, say, body, beats }) { // beats: how many pieces click into place on the way of the slider
+  const extra = {}; // room -> its notes, loaded when the room opens for the first time
+  const notes = id => extra[id] ??= fetch(new URL(`knobs/notes/${id}.json`, site)).then(r => r.ok ? r.json() : {}).catch(() => ({})); // a card without notes still works
+  const redraw = new Set();
+  const ages = () => h("div", { className: "tools ages", role: "group", "aria-label": u.age }, h("span", {}, u.age), LEVELS.map(n => button(u.ages[n], () => { my.level = n; keep(); redraw.forEach(f => f()); }, { "aria-pressed": String(my.level === n), className: "chip" })));
+  const INKS = ["#9a6b00", BLUE, PINK, GREEN, ORANGE, "#8a63d2"];
+  function formula({ text, [lang]: means }) { // every letter of the formula has its colour, and the list says what it means
+    const keys = Object.keys(means), paint = k => { const b = h("b", {}, k); b.style.color = INKS[keys.indexOf(k) % INKS.length]; return b; };
+    const split = new RegExp(`(${[...keys].sort((a, b) => b.length - a.length).map(k => k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})`, "u");
+    return [h("p", { className: "formula" }, text.split(split).map(s => keys.includes(s) ? paint(s) : s)), h("ul", { className: "letters" }, keys.map(k => h("li", {}, paint(k), " ", means[k])))];
+  }
+  const literature = books => [h("h3", {}, u.books), h("ul", { className: "books" }, books.map(([who, title, year, url]) => h("li", {}, `${who}, `, h("a", { href: url, rel: "noopener" }, title), `, ${year}`)))];
+
+  function mark(chips, id) { // the chosen card; on a phone the strip of cards moves to it
+    for (const a of chips.children) {
+      a.setAttribute("aria-current", String(a.dataset.id === id));
+      if (a.dataset.id === id) chips.scrollTo({ left: a.offsetLeft - chips.offsetLeft - 24, behavior: calm ? "auto" : "smooth" });
+    }
+  }
+  function gallery(id, items, { draw, range, label, say, body, beats, story }) { // beats: how many pieces click into place on the way of the slider; story: the slider value at a time, when the picture tells itself
     for (const x of items) names[`${id}/${x.id}`] = say(x);
     let now = items[0], since = 0, auto = true, value = 0;
-    const chips = h("nav", { className: "fields", "aria-label": t.tabs[id] }), text = h("div", { className: "verdict" }), bar = h("div", { className: "dials" });
+    const chips = h("nav", { className: "fields strip", "aria-label": t.tabs[id] }), text = h("div", { className: "verdict" }), bar = h("div", { className: "dials" });
     const canvas = stage(t.tabs[id], (p, time, dt) => {
       since += dt;
       const r = range(now);
-      if (auto && r && !calm) { value = lerp(r[0], r[1], 0.5 - 0.5 * Math.cos(2 * Math.PI * since / 12)); slider?.set(value); } // it shows itself until the child takes the slider
-      draw(p, calm ? 60 : since, now.id, value);
+      if (auto && r && story) slider?.set(story(now, calm ? 60 : since));
+      else if (auto && r && !calm) { value = lerp(r[0], r[1], 0.5 - 0.5 * Math.cos(2 * Math.PI * since / 12)); slider?.set(value); } // it shows itself until the child takes the slider
+      draw(p, calm ? 60 : since, now.id, auto && story ? null : value);
     });
     let slider = null;
     function show(item, aloud) {
@@ -44,18 +69,28 @@ export function rooms({ h, t, u, lang, my, keep, once, button, listen, dial, sta
       auto = true;
       const r = range(now);
       value = r ? r[3] ?? r[0] : 0;
-      slider = r && dial(label(now), { min: r[0], max: r[1], step: r[2], value, show: x => sig(x, 3) }, v => {
+      slider = r && dial(label(now), { min: r[0], max: r[1], step: r[2], value, show: x => r[1] <= 1 || r[0] < 0 || r[2] === 1 && r[1] <= 6 ? "" : sig(x, 3) }, v => { // a share, a power or a choice has no number that a child needs
         const n = beats?.(now), before = Math.floor(value * n + 1e-9), after = Math.floor(v * n + 1e-9);
         if (n && before !== after) sound(after >= n ? "win" : "pop");
         [auto, value] = [false, v];
       });
       bar.replaceChildren(...slider ? [slider.box] : []);
-      text.replaceChildren(h("h2", {}, say(now), " ", listen(say(now))), ...body(now));
-      for (const a of chips.children) a.setAttribute("aria-current", String(a.dataset.id === now.id));
+      tell();
+      mark(chips, now.id);
       if (!aloud) return;
       once(my.rooms, `${id}/${now.id}`);
       speak(say(now));
     }
+    function tell() {
+      const item = now, head = [h("h2", {}, say(item), " ", listen(say(item))), ages(), ...body(item)];
+      text.replaceChildren(...head);
+      if (text.offsetParent || extra[id]) notes(id).then(all => {
+        const n = all[item.id];
+        if (!n || item !== now) return;
+        text.replaceChildren(...head, ...n[lang][my.level] ? [h("div", { className: "deeper" }, n[lang][my.level].split("\n").map(s => h("p", {}, s)))] : [], ...n.formula ? formula(n.formula) : [], ...literature(n.books));
+      });
+    }
+    redraw.add(tell);
     chips.append(...items.map(x => h("a", { className: "chip", href: `#${id}/${x.id}`, "data-id": x.id }, x[lang]?.name ?? x.name)));
     show(items[0].id);
     const step = by => { location.hash = `${id}/${items[(items.indexOf(now) + by + items.length) % items.length].id}`; };
@@ -79,12 +114,21 @@ export function rooms({ h, t, u, lang, my, keep, once, button, listen, dial, sta
     draw: (p, time, id, v) => drawCone(p, time, id, v), range: c => c.range, label: c => c[lang].slider, say: c => c[lang].name,
     body: c => [h("h3", {}, u.letters), h("ul", { className: "letters" }, c[lang].parts.map(letter)), line(u.because, c[lang].why), line(u.life2 + ":", c[lang].real), h("p", {}, source(c.source), " ", h("a", { href: "https://github.com/maciejszulia/null-cone-gravity-explained/blob/main/guide/00-big-picture.md", rel: "noopener" }, u.guide))],
   });
-  if (life) shows.life = gallery("life", life.CARDS, {
+  for (const [id, room, draw] of [["motion", motion, motion.drawMotion], ["light", light, light.drawLight]]) shows[id] = gallery(id, room.CARDS.map(c => ({ ...c, ...room.WORDS[c.id] })), {
+    draw, story: c => c.range[3], range: c => c.range, label: c => c[lang].slider, say: c => c[lang].name,
+    body: c => [h("h3", {}, u.letters), h("ul", { className: "letters" }, c[lang].parts.map(letter)), line(u.because, c[lang].why), line(u.life2 + ":", c[lang].real), h("p", {}, source(c.source))],
+  });
+  shows.news = gallery("news", news.CARDS.map(c => ({ ...c, ...news.WORDS[c.id] })), {
+    draw: news.drawNews, range: c => c.range, label: c => c[lang].slider, say: c => c[lang].name,
+    body: c => [h("h3", {}, u.letters), h("ul", { className: "letters" }, c[lang].parts.map(letter)), line(u.because, c[lang].why), line(u.life2 + ":", c[lang].real),
+      h("details", { className: "quest" }, h("summary", {}, c[lang].ask), h("p", {}, c[lang].answer)), h("p", {}, u.preprint, " ", source(c.source))],
+  });
+  shows.life = gallery("life", life.CARDS, {
     draw: life.drawCard, range: c => c.slider && [c.slider.min, c.slider.max, c.slider.step, c.slider.value], label: c => c.slider[lang], say: c => c[lang].ask ?? c[lang].name,
     body: c => [...c[lang].parts.map(s => h("p", {}, s)), line(u.fun + ":", c[lang].funny), h("p", { className: "ask" }, c[lang].think), h("p", {}, source(c.source))],
   });
-  if (data) shows.data = gallery("data", data.CHARTS, {
-    draw: (p, time, id, v) => data.drawChart(p, time, id, v, lang), range: c => c.slider && [c.slider.min, c.slider.max, c.slider.step, c.slider.value], label: c => c.slider[lang], say: c => c[lang].name,
+  shows.data = gallery("data", data.CHARTS, {
+    draw: (p, time, id, v) => data.drawChart(p, time, id, v, lang), story: (c, time) => c.story(clamp(time / data.STORY)), range: c => c.slider && [c.slider.min, c.slider.max, c.slider.step, c.slider.value], label: c => c.slider[lang], say: c => c[lang].name,
     body: c => [h("p", {}, c[lang].see), h("p", {}, c[lang].wow), h("p", { className: "ask" }, c[lang].think), h("p", {}, `${u.data}: `, h("a", { href: c.source.url, rel: "noopener" }, c.source.name), `, ${c.source.asOf}, ${c.source.licence}`)],
   });
 
@@ -193,6 +237,46 @@ export function rooms({ h, t, u, lang, my, keep, once, button, listen, dial, sta
   const fresh = aloud => pose(make(pick(my.skill, Math.random), my.skill.level, Math.random, lang), aloud);
   fresh();
   const challengeTab = [task.level, task.box, toolBox];
+
+  // ---------------------------------------------------------------- predict: see the beginning, say what comes next, compare
+  const ahead = (() => {
+    let now = SYSTEMS[0], k, guess = 0, open = 0, done = false, slider;
+    const chips = h("nav", { className: "fields strip", "aria-label": t.tabs.predict }), ask = h("div", {}), bar = h("div", { className: "dials" }), out = h("div", { role: "status" }), score = h("div", {});
+    const canvas = stage(t.tabs.predict, (p, time, dt) => { if (done) open = calm ? 1 : Math.min(1, open + dt / 2.5); drawPredict(p, calm ? 1 : time, now.id, guess, k, open); });
+    const check = button(u.verify, () => {
+      if (done) return;
+      done = true;
+      const e = miss(now.id, k, guess), w = FORESEE[now.id][lang];
+      my.misses = [...my.misses, [now.id, Math.round(e)]].slice(-60);
+      once(my.did, "predict");
+      keep();
+      sound(e < 8 ? "win" : "pop");
+      out.replaceChildren(h("p", { className: "ask" }, fill(u.truth, { x: sig(truth(now.id, k), 3), unit: now.unit, e: Math.round(e) })), h("p", {}, w.rule), ...formula({ text: now.formula, [lang]: w.parts }), h("p", {}, source(now.source)));
+      check.hidden = true;
+      tellScore();
+    }, { className: "tool film" });
+    function tellScore() { // the mean miss of the first five and of the last five answers
+      const all = my.misses.map(x => x[1]), mean = list => Math.round(list.reduce((s, v) => s + v, 0) / list.length);
+      score.replaceChildren(...all.length ? [h("h3", {}, u.progress), h("p", {}, all.length < 6 ? fill(u.firstMiss, { e: mean(all) }) : fill(u.progressSay, { a: mean(all.slice(0, 5)), b: mean(all.slice(-5)) })), h("div", { className: "bars", "aria-hidden": "true" }, all.slice(-30).map(e => { const b = h("i"); b.style.height = `${4 + e * 0.9}px`; return b; }))] : []);
+    }
+    function show(id) {
+      now = SYSTEMS.find(x => x.id === id) ?? now;
+      [done, open, k] = [false, 0, round(now.id, my.misses.filter(x => x[0] === now.id).length)];
+      const w = FORESEE[now.id][lang];
+      guess = Math.round((now.range[0] + now.range[1]) / 2);
+      slider = dial(u.guess, { min: now.range[0], max: now.range[1], step: now.range[2], value: guess, show: x => `${sig(x, 3)} ${now.unit}` }, v => { if (!done) guess = v; else slider.set(guess); });
+      bar.replaceChildren(slider.box);
+      ask.replaceChildren(h("h2", {}, w.name), h("p", { className: "ask" }, w.ask, " ", listen(w.ask)), h("p", {}, `${u.axis}: ${w.time}.`));
+      out.replaceChildren();
+      check.hidden = false;
+      mark(chips, now.id);
+    }
+    chips.append(...SYSTEMS.map(s => h("a", { className: "chip", href: `#predict/${s.id}`, "data-id": s.id }, FORESEE[s.id][lang].name)));
+    show(now.id);
+    tellScore();
+    return { show, box: [chips, h("div", { className: "bench" }, h("div", {}, canvas, bar), h("div", {}, ask, h("div", { className: "tools" }, check, button(u.nextRound, () => show(now.id))), out, score))] };
+  })();
+  shows.predict = ahead;
 
   // ---------------------------------------------------------------- the power: who set the rules, and now the child sets them
   const reply = h("p", { role: "status", className: "ask" }), mine = h("div", { hidden: !my.power }), maker = desk(), ticks = THINGS.map(x => h("input", { type: "checkbox", value: x, checked: x === "jump" })), codeOut = h("p", { role: "status" });
@@ -337,7 +421,7 @@ export function rooms({ h, t, u, lang, my, keep, once, button, listen, dial, sta
 
   // the rooms as pictures
   const PICTURES = {
-    design: p => drawDesign(p, 1, EARTH, [[0, 170, 385], [2, 70, 400], [4, 330, 385], [1, 470, 400], [7, 250, 200]]), formulas: p => drawFormula(p, 1, "pythagoras", 1), cone: p => drawCone(p, 1, "trip", 6),
+    design: p => drawDesign(p, 1, EARTH, [[0, 170, 385], [2, 70, 400], [4, 330, 385], [1, 470, 400], [7, 250, 200]]), formulas: p => drawFormula(p, 1, "pythagoras", 1), cone: p => drawCone(p, 1, "trip", 6), news: p => news.drawNews(p, 0.4, "cube", 2), motion: p => motion.drawMotion(p, 1.3, "coaster", null), light: p => light.drawLight(p, 1, "rainbow", null), predict: p => drawPredict(p, 1, "moon", 40, round("moon", 1), 0),
     life: life && (p => life.drawCard(p, 1, "mouse", 0)), data: data && (p => data.drawChart(p, 60, data.CHARTS[0].id, data.CHARTS[0].slider?.value ?? 0, lang)), four: p => FOUR.turn(p, 0, 0.12), net: p => drawBridge(p, 1, "wifi", 0.3),
     quanta: p => { p.clear("#fff8df"); for (let i = 0; i < 24; i++) p.circle(300 + 46 * Math.sqrt(i) * Math.cos(i * 2.4), 260 + 46 * Math.sqrt(i) * Math.sin(i * 2.4), 20, { fill: [BLUE, ORANGE, GREEN, PINK, YELLOW][i % 5] }); },
     world: p => { const hero = new Hero(); hero.step(0.4, at(0.3)); drawWorld(p, 1, at(0.3), hero, { still: true }); },
@@ -358,7 +442,7 @@ export function rooms({ h, t, u, lang, my, keep, once, button, listen, dial, sta
   showShelf();
 
   return {
-    panels: { life: life && [...shows.life.box, neurons], data: data && shows.data.box, four: shows.four.box, net: netTab, challenge: challengeTab, power: powerTab, team: teamTab, design: designTab, formulas: shows.formulas.box, cone: shows.cone.box }, start: startTab, paradise, names, paint,
+    panels: { life: life && [...shows.life.box, neurons], data: data && shows.data.box, four: shows.four.box, net: netTab, challenge: challengeTab, power: powerTab, team: teamTab, design: designTab, formulas: shows.formulas.box, cone: shows.cone.box, news: shows.news.box, motion: shows.motion.box, light: shows.light.box, predict: ahead.box }, start: startTab, paradise, names, paint,
     show: (tab, item) => shows[tab]?.show(item, true), give: values => given.set(values, false), open: values => setPlanet(draft(values)), quiet: () => { if (playing) { playing = false; player.textContent = u.walk; } },
   };
 }

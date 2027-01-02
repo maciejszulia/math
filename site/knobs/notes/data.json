@@ -1,0 +1,682 @@
+{
+ "scale": {
+  "formula": {
+   "text": "d = 10ⁿ m",
+   "pl": {
+    "d": "szerokość pomarańczowej ramki",
+    "10": "każdy krok to dziesięć razy więcej",
+    "ⁿ": "ile kroków od jednego metra"
+   },
+   "en": {
+    "d": "the width of the orange frame",
+    "10": "each step is ten times more",
+    "ⁿ": "how many steps from one metre"
+   }
+  },
+  "pl": {
+   "9": "Każda ramka ma bok 10 razy dłuższy niż poprzednia.\nLiczba n mówi, ile kroków dzieli ramkę od metra.\nKroki w dół, ku atomom, liczymy z minusem.",
+   "12": "Szerokość protonu zmierzono, rozpraszając na nim cząstki i badając atomy.\nWłos nie ma jednej grubości: źródło podaje od 80 do 100 tysięcy nanometrów.\nRysunki pokazują kształty umownie, bo atomu nie widać jak zwykłej kulki.",
+   "18": "Promień protonu 8,41 × 10⁻¹⁶ m pochodzi ze zbioru stałych CODATA 2022.\nŚrednica atomu wodoru to tutaj dwa promienie Bohra, choć chmura elektronu nie ma ostrego brzegu.\nDziecko o wzroście 1 m jest tylko znacznikiem skali, nie pomiarem."
+  },
+  "en": {
+   "9": "Each frame has a side 10 times longer than the one before.\nThe number n counts the steps from one metre to the frame.\nSteps down, towards atoms, are counted with a minus.",
+   "12": "The width of the proton was measured by scattering particles and studying atoms.\nA hair has no single width: the source gives 80 to 100 thousand nanometres.\nThe drawings are symbols, because an atom does not look like a ball.",
+   "18": "The proton radius 8.41 × 10⁻¹⁶ m comes from the CODATA 2022 set of constants.\nThe hydrogen atom is drawn as two Bohr radii wide, though the electron cloud has no sharp edge.\nThe child of 1 m only marks the scale and is not a measurement."
+  },
+  "books": [
+   [
+    "Philip Morrison, Phylis Morrison",
+    "Powers of Ten",
+    1982,
+    "https://openlibrary.org/works/OL1900654W"
+   ],
+   [
+    "Bill Bryson",
+    "Krótka historia prawie wszystkiego",
+    2006,
+    "https://data.bn.org.pl/api/institutions/bibs.json?id=3148817"
+   ],
+   [
+    "P. Mohr, D. Newell, B. Taylor, E. Tiesinga",
+    "CODATA recommended values of the fundamental physical constants: 2022",
+    2025,
+    "https://doi.org/10.1103/RevModPhys.97.025002"
+   ]
+  ]
+ },
+ "planets": {
+  "formula": {
+   "text": "m = 100 × r : N",
+   "pl": {
+    "m": "metry na rysunku",
+    "100": "tyle metrów ma droga do Neptuna",
+    "r": "prawdziwa odległość planety od Słońca",
+    "N": "prawdziwa odległość Neptuna od Słońca"
+   },
+   "en": {
+    "m": "metres in the drawing",
+    "100": "the metres from the Sun to Neptune",
+    "r": "the true distance of a planet from the Sun",
+    "N": "the true distance of Neptune from the Sun"
+   }
+  },
+  "pl": {
+   "9": "Na tym rysunku 1 metr to około 45 milionów kilometrów.\nDo Ziemi masz trochę ponad 3 metry.\nDo Neptuna jest 30 razy dalej niż do Ziemi.",
+   "12": "Liczby to średnie odległości od Słońca z tabeli NASA.\nPlanety nie stoją w jednym rzędzie, bo każda krąży w swoim tempie.\nKółka planet są powiększone, więc porównuj tylko odległości, nie wielkości.",
+   "18": "Orbity są elipsami, więc Merkury bywa od 46 do 70 milionów kilometrów od Słońca.\nW tej skali Słońce miałoby około 3 cm średnicy, a Ziemia 0,3 mm.\nWykres pomija planety karłowate, planetoidy i komety."
+  },
+  "en": {
+   "9": "In this drawing 1 metre is about 45 million kilometres.\nThe Earth is a little over 3 metres away.\nNeptune is 30 times farther than the Earth.",
+   "12": "The numbers are average distances from the Sun in a NASA table.\nThe planets never stand in one row, because each circles at its own pace.\nThe planet dots are enlarged, so compare distances only, not sizes.",
+   "18": "Orbits are ellipses, so Mercury is from 46 to 70 million kilometres from the Sun.\nAt this scale the Sun would be about 3 cm wide and the Earth 0.3 mm.\nThe chart leaves out dwarf planets, asteroids and comets."
+  },
+  "books": [
+   [
+    "Carl Sagan",
+    "Kosmos",
+    1997,
+    "https://data.bn.org.pl/api/institutions/bibs.json?id=1093453"
+   ],
+   [
+    "OpenStax",
+    "Astronomy 2e: Overview of Our Planetary System",
+    2022,
+    "https://openstax.org/books/astronomy-2e/pages/7-1-overview-of-our-planetary-system"
+   ],
+   [
+    "NASA",
+    "Planetary Fact Sheet",
+    2026,
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+   ]
+  ]
+ },
+ "earthday": {
+  "formula": {
+   "text": "g = 24 × (4540 − w) : 4540",
+   "pl": {
+    "g": "godzina na zegarze",
+    "24": "godziny w jednej dobie",
+    "4540": "wiek Ziemi w milionach lat",
+    "w": "ile milionów lat temu to było"
+   },
+   "en": {
+    "g": "the hour on the clock",
+    "24": "the hours in one day",
+    "4540": "the age of the Earth in millions of years",
+    "w": "how many million years ago it was"
+   }
+  },
+  "pl": {
+   "9": "Jedna godzina na tym zegarze to około 189 milionów lat.\nJedna sekunda to ponad 50 tysięcy lat.\nSto lat to tylko 2 tysięczne sekundy.",
+   "12": "Wiek Ziemi wyznaczono z ołowiu w meteorytach, z niepewnością poniżej 1%.\nPoczątek życia jest mniej pewny, bo najstarsze ślady trudno odczytać.\nDaty z tego zegara to okrągłe przybliżenia, nie dokładne godziny.",
+   "18": "Wiek 4,54 miliarda lat opiera się na izotopach ołowiu, między innymi z meteorytu Canyon Diablo.\nKnoll pisze o życiu ponad 3,5 miliarda lat temu, więc 05:30 to najpóźniejsza godzina początku.\nZegar pokazuje pierwsze pojawienie się grupy, a nie to, ile organizmów wtedy żyło."
+  },
+  "en": {
+   "9": "One hour on this clock is about 189 million years.\nOne second is more than 50 thousand years.\nA hundred years is only 2 thousandths of a second.",
+   "12": "The age of the Earth comes from lead in meteorites, uncertain by under 1%.\nThe start of life is less certain, because the oldest traces are hard to read.\nThe times on this clock are round estimates, not exact hours.",
+   "18": "The age of 4.54 billion years rests on lead isotopes, among others from the Canyon Diablo meteorite.\nKnoll writes of life over 3.5 billion years ago, so 05:30 is the latest hour it began.\nThe clock shows when a group first appears, not how many organisms lived then."
+  },
+  "books": [
+   [
+    "Steven M. Stanley",
+    "Historia Ziemi",
+    2002,
+    "https://data.bn.org.pl/api/institutions/bibs.json?id=1482017"
+   ],
+   [
+    "Clair Patterson",
+    "Age of meteorites and the earth",
+    1956,
+    "https://doi.org/10.1016/0016-7037(56)90036-9"
+   ],
+   [
+    "Andrew H. Knoll",
+    "Paleobiological Perspectives on Early Microbial Evolution",
+    2015,
+    "https://doi.org/10.1101/cshperspect.a018093"
+   ],
+   [
+    "USGS",
+    "Age of the Earth",
+    2027,
+    "https://pubs.usgs.gov/gip/geotime/age.html"
+   ]
+  ]
+ },
+ "world100": {
+  "formula": {
+   "text": "n = 100 × c : W",
+   "pl": {
+    "n": "ilu ludzików ze stu świeci",
+    "100": "tyle ludzików ma cały obrazek",
+    "c": "ilu ludzi ma daną cechę",
+    "W": "wszyscy ludzie na świecie"
+   },
+   "en": {
+    "n": "how many of the hundred figures light up",
+    "100": "the figures in the whole picture",
+    "c": "how many people have the feature",
+    "W": "all the people in the world"
+   }
+  },
+  "pl": {
+   "9": "Jeden ludzik zastępuje około 81 milionów osób.\nLiczby są zaokrąglone do całych ludzików.\nDlatego mała grupa może wyglądać na większą albo zniknąć.",
+   "12": "Dane zbierają różne urzędy: ONZ, ITU, Bank Światowy, WHO i UNICEF.\nInternet ma tu ten, kto użył go w ostatnich 3 miesiącach.\nSłowo prąd może oznaczać tylko światło i ładowanie telefonu przez 4 godziny.",
+   "18": "Każdy kraj inaczej wyznacza granicę między miastem a wsią, więc te liczby porównuj ostrożnie.\nCzysta woda blisko to ulepszone źródło w domu albo do 30 minut w obie strony.\nŚrednia dla świata ukrywa duże różnice między krajami i wewnątrz krajów."
+  },
+  "en": {
+   "9": "One figure stands for about 81 million people.\nThe numbers are rounded to whole figures.\nSo a small group may look bigger or disappear.",
+   "12": "Different bodies collect the data: the UN, ITU, World Bank, WHO and UNICEF.\nBeing online means here: used the internet in the last 3 months.\nHaving power may mean only light and phone charging for 4 hours.",
+   "18": "Each country draws its own line between town and country, so compare these numbers with care.\nClean water nearby means an improved source at home or within a 30-minute round trip.\nA world average hides large differences between countries and inside them."
+  },
+  "books": [
+   [
+    "Hans Rosling, Ola Rosling, Anna Rosling Rönnlund",
+    "Factfulness (po polsku)",
+    2018,
+    "https://data.bn.org.pl/api/institutions/bibs.json?id=1000000294954"
+   ],
+   [
+    "Our World in Data",
+    "Share of individuals using the Internet",
+    2026,
+    "https://ourworldindata.org/grapher/share-of-individuals-using-the-internet"
+   ],
+   [
+    "Our World in Data",
+    "Share of the population with access to electricity",
+    2025,
+    "https://ourworldindata.org/grapher/share-of-the-population-with-access-to-electricity"
+   ]
+  ]
+ },
+ "elements": {
+  "formula": {
+   "text": "k = M × p : 100",
+   "pl": {
+    "k": "kilogramy jednego pierwiastka",
+    "M": "cała masa w kilogramach",
+    "p": "liczba kafelków tego pierwiastka",
+    "100": "wszystkie kafelki"
+   },
+   "en": {
+    "k": "the kilograms of one element",
+    "M": "the whole mass in kilograms",
+    "p": "the number of tiles of this element",
+    "100": "all the tiles"
+   }
+  },
+  "pl": {
+   "9": "Kafelki mierzą masę, a nie liczbę atomów.\nAtom wodoru jest bardzo lekki, więc daje mało masy.\nAtom tlenu waży około 16 razy więcej niż atom wodoru.",
+   "12": "Woda to około połowa ciała dorosłego albo trochę więcej.\nW samej wodzie tlen stanowi prawie 9 części masy na 10.\nLiczby 18 i 10 są zaokrąglone z 18,5 i 9,5, żeby wyszło 100 kafelków.",
+   "18": "Skład ciała to wartości typowe z podręcznika anatomii, więc u różnych ludzi trochę się różni.\nSłupek Wszechświata obejmuje tylko zwykłą materię, czyli około 5% całej zawartości kosmosu.\nResztę stanowią ciemna materia i ciemna energia, których ten wykres nie pokazuje."
+  },
+  "en": {
+   "9": "The tiles measure mass, not the number of atoms.\nA hydrogen atom is very light, so it adds little mass.\nAn oxygen atom is about 16 times heavier than a hydrogen one.",
+   "12": "Water makes up about half of an adult body or a bit more.\nIn water itself oxygen is almost 9 parts of the mass in 10.\nThe tiles 18 and 10 are rounded from 18.5 and 9.5 to make 100.",
+   "18": "The body figures are typical textbook values, so they differ a little between people.\nThe Universe bar counts only normal matter, about 5% of all that the cosmos holds.\nThe rest is dark matter and dark energy, which this chart does not show."
+  },
+  "books": [
+   [
+    "John Emsley",
+    "Chemia. Przewodnik po pierwiastkach",
+    1997,
+    "https://data.bn.org.pl/api/institutions/bibs.json?id=1091577"
+   ],
+   [
+    "OpenStax",
+    "Anatomy and Physiology 2e: Elements and Atoms",
+    2022,
+    "https://openstax.org/books/anatomy-and-physiology-2e/pages/2-1-elements-and-atoms-the-building-blocks-of-matter"
+   ],
+   [
+    "Chandra X-ray Center",
+    "Chemistry of the Universe",
+    2027,
+    "https://chandra.si.edu/chemistry/"
+   ],
+   [
+    "NASA",
+    "The Universe's Building Blocks",
+    2027,
+    "https://science.nasa.gov/universe/overview/building-blocks/"
+   ]
+  ]
+ },
+ "universeyear": {
+  "formula": {
+   "text": "d = 365 × (13 800 − w) : 13 800",
+   "pl": {
+    "d": "dzień roku w kalendarzu",
+    "365": "dni w jednym roku",
+    "13 800": "wiek Wszechświata w milionach lat",
+    "w": "ile milionów lat temu to było"
+   },
+   "en": {
+    "d": "the day of the year in the calendar",
+    "365": "the days in one year",
+    "13 800": "the age of the Universe in millions of years",
+    "w": "how many million years ago it was"
+   }
+  },
+  "pl": {
+   "9": "Jeden dzień tego kalendarza to prawie 38 milionów lat.\nJedna sekunda to około 437 lat.\nTwoje życie trwa tu mniej niż jedną sekundę.",
+   "12": "Wiek Wszechświata oblicza się z mikrofalowej poświaty po Wielkim Wybuchu.\nNikt nie widział pierwszych gwiazd w chwili narodzin, więc ich data jest przybliżona.\nBrak znaczków od lutego do sierpnia nie znaczy, że nic się nie działo.",
+   "18": "Wiek 13,8 miliarda lat wynika z modelu dopasowanego do pomiarów promieniowania tła, na przykład z satelity Planck.\nWykres pokazuje kilka chwil ważnych dla ludzi, więc pomija prawie wszystkie dzieje kosmosu.\nPomysł takiego kalendarza spopularyzował Carl Sagan w 1977 roku."
+  },
+  "en": {
+   "9": "One day of this calendar is almost 38 million years.\nOne second is about 437 years.\nYour life lasts less than one second here.",
+   "12": "The age of the Universe is worked out from the microwave afterglow of the Big Bang.\nNobody has watched the very first stars being born, so that date is rough.\nNo marks from February to August does not mean that nothing happened.",
+   "18": "The age of 13.8 billion years follows from a model fitted to the background radiation, measured for example by Planck.\nThe chart picks a few moments that matter to people and skips almost all cosmic history.\nCarl Sagan made such a calendar popular in 1977."
+  },
+  "books": [
+   [
+    "Stephen Hawking",
+    "Krótka historia czasu",
+    1990,
+    "https://data.bn.org.pl/api/institutions/bibs.json?id=1048748"
+   ],
+   [
+    "Carl Sagan",
+    "Kosmos",
+    1997,
+    "https://data.bn.org.pl/api/institutions/bibs.json?id=1093453"
+   ],
+   [
+    "Planck Collaboration",
+    "Planck 2018 results. VI. Cosmological parameters",
+    2020,
+    "https://doi.org/10.1051/0004-6361/201833910"
+   ],
+   [
+    "Wikipedia",
+    "Cosmic Calendar",
+    2027,
+    "https://en.wikipedia.org/wiki/Cosmic_Calendar"
+   ]
+  ]
+ },
+ "speeds": {
+  "formula": {
+   "text": "k = v : u",
+   "pl": {
+    "k": "ile razy dłuższy jest pasek",
+    "v": "większa prędkość",
+    "u": "mniejsza prędkość"
+   },
+   "en": {
+    "k": "how many times longer the bar is",
+    "v": "the larger speed",
+    "u": "the smaller speed"
+   }
+  },
+  "pl": {
+   "9": "Dwa razy dłuższy pasek to dwa razy większa prędkość.\nGepard z rekordu biegł prawie 19 razy szybciej niż idący człowiek.\nStrzałka mówi, że pasek wychodzi poza obrazek.",
+   "12": "Rekord geparda zmierzono obrożą z GPS u dzikich zwierząt w Botswanie.\nZwykle gepard poluje dużo wolniej.\nKażda prędkość ma swój punkt odniesienia: ziemię, Ziemię albo Słońce.",
+   "18": "Chód 1,4 m/s to żwawe tempo: w przeglądzie 41 prac średnie sięgały od 0,94 do 1,43 m/s.\nDźwięk ma 1225 km/h tylko w powietrzu przy ziemi i w temperaturze około 15 °C.\nPrędkość światła w próżni jest dokładna, bo od niej zależy definicja metra."
+  },
+  "en": {
+   "9": "A bar twice as long means twice the speed.\nThe record cheetah ran almost 19 times faster than a walking person.\nAn arrow says that the bar leaves the picture.",
+   "12": "The cheetah record was measured with GPS collars on wild animals in Botswana.\nA cheetah usually hunts much more slowly.\nEach speed has its own reference: the ground, the Earth or the Sun.",
+   "18": "Walking at 1.4 m/s is brisk: in a review of 41 studies averages ran from 0.94 to 1.43 m/s.\nSound does 1225 km/h only in air near the ground at about 15 °C.\nThe speed of light in vacuum is exact, because the metre is defined by it."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 3: Rozchodzenie się światła",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-3/pages/1-1-rozchodzenie-sie-swiatla"
+   ],
+   [
+    "A. M. Wilson i in.",
+    "Locomotion dynamics of hunting in wild cheetahs",
+    2013,
+    "https://doi.org/10.1038/nature12295"
+   ],
+   [
+    "R. W. Bohannon, A. Williams Andrews",
+    "Normal walking speed: a descriptive meta-analysis",
+    2011,
+    "https://doi.org/10.1016/j.physio.2010.12.004"
+   ]
+  ]
+ },
+ "temperatures": {
+  "formula": {
+   "text": "T = t + 273",
+   "pl": {
+    "T": "długość paska w kelwinach",
+    "t": "temperatura w stopniach Celsjusza",
+    "273": "droga od zera bezwzględnego do zera Celsjusza"
+   },
+   "en": {
+    "T": "the length of the bar in kelvins",
+    "t": "the temperature in degrees Celsius",
+    "273": "the step from absolute zero to zero Celsius"
+   }
+  },
+  "pl": {
+   "9": "Pasek liczy od zera bezwzględnego, czyli od -273 °C.\nDlatego nawet Pluton ma tu krótki pasek.\nW kosmicznym tle zostały prawie 3 stopnie ponad to zero.",
+   "12": "Liczby dla planet to średnie, a w dzień i w nocy bywa inaczej.\nWenus ma gęstą atmosferę, która zatrzymuje ciepło.\nŚrodka Słońca nikt nie zmierzył termometrem: tę liczbę daje model.",
+   "18": "Temperaturę tła 2,7 K wyznaczono z widma mikrofal mierzonego między innymi z kosmosu.\nPowierzchnię Słońca określa się z jego promieniowania, a wnętrze z modeli sprawdzanych obserwacjami.\nPorównanie „ile razy cieplej” ma sens w kelwinach, nie w stopniach Celsjusza."
+  },
+  "en": {
+   "9": "The bar counts from absolute zero, which is -273 °C.\nSo even Pluto has a short bar here.\nThe cosmic background is almost 3 degrees above that zero.",
+   "12": "The planet numbers are averages, and day and night differ.\nVenus has a thick atmosphere that holds the heat.\nNobody put a thermometer in the middle of the Sun: a model gives it.",
+   "18": "The background temperature of 2.7 K comes from the microwave spectrum measured from space among other places.\nThe Sun's surface is read from its light, its inside from models tested by observation.\nSaying how many times hotter makes sense in kelvins, not in degrees Celsius."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 2: Termometry i skale temperatur",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-2/pages/1-2-termometry-i-skale-temperatur"
+   ],
+   [
+    "D. J. Fixsen",
+    "The temperature of the cosmic microwave background",
+    2009,
+    "https://doi.org/10.1088/0004-637X/707/2/916"
+   ],
+   [
+    "NASA",
+    "Planetary Fact Sheet",
+    2026,
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+   ]
+  ]
+ },
+ "stars": {
+  "formula": {
+   "text": "λ = 2898 : T",
+   "pl": {
+    "λ": "fala, którą gwiazda świeci najmocniej, w mikrometrach",
+    "2898": "stała liczba z prawa Wiena",
+    "T": "temperatura powierzchni w kelwinach"
+   },
+   "en": {
+    "λ": "the wave in which the star shines most, in micrometres",
+    "2898": "the fixed number of Wien's law",
+    "T": "the surface temperature in kelvins"
+   }
+  },
+  "pl": {
+   "9": "Gorąca gwiazda świeci najmocniej krótszymi falami, bardziej niebieskimi.\nChłodniejsza świeci najmocniej dłuższymi, bardziej czerwonymi.\nSłońce na powierzchni ma około 5500 stopni.",
+   "12": "Słońce: 2898 : 5772 daje około 0,5 mikrometra.\nPionowa oś liczy tylko światło widzialne, więc zaniża moc niektórych gwiazd.\nWybrano głównie jasne i bliskie gwiazdy, więc słabych czerwonych widać za mało.",
+   "18": "Wysokość punktu wynika z jasności na niebie i paralaksy z katalogu Hipparcos z 1997 roku.\nBłąd paralaksy daje błąd jasności, a pył i gwiazdy podwójne mogą zmieniać kolor.\nPróbka ma wszystkie 172 gwiazdy jaśniejsze niż 3 magnitudo i co szóstą bliższą niż 25 parseków, więc nie jest losowa."
+  },
+  "en": {
+   "9": "A hot star shines most in shorter, bluer waves.\nA cooler one shines most in longer, redder waves.\nThe surface of the Sun is about 5500 degrees.",
+   "12": "The Sun: 2898 : 5772 gives about 0.5 micrometres.\nThe vertical axis counts visible light only, so it understates some stars.\nMostly bright and near stars were picked, so faint red ones are too few.",
+   "18": "The height of a dot follows from brightness in the sky and parallax in the 1997 Hipparcos catalogue.\nAn error in parallax gives an error in brightness, and dust and double stars can change colour.\nThe sample holds all 172 stars brighter than magnitude 3 and every sixth one within 25 parsecs, so it is not random."
+  },
+  "books": [
+   [
+    "Eugeniusz Rybka",
+    "Astronomia ogólna",
+    1983,
+    "https://data.bn.org.pl/api/institutions/bibs.json?id=1257306"
+   ],
+   [
+    "OpenStax",
+    "Astronomy 2e: The H–R Diagram",
+    2022,
+    "https://openstax.org/books/astronomy-2e/pages/18-4-the-h-r-diagram"
+   ],
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 3: Promieniowanie ciała doskonale czarnego",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-3/pages/6-1-promieniowanie-ciala-doskonale-czarnego"
+   ],
+   [
+    "Floor van Leeuwen",
+    "Validation of the new Hipparcos reduction",
+    2007,
+    "https://doi.org/10.1051/0004-6361:20078357"
+   ]
+  ]
+ },
+ "exoplanets": {
+  "formula": {
+   "text": "S = P + n",
+   "pl": {
+    "S": "planety znane na koniec roku",
+    "P": "planety znane rok wcześniej",
+    "n": "słupek tego roku"
+   },
+   "en": {
+    "S": "planets known at the end of a year",
+    "P": "planets known a year before",
+    "n": "the bar of that year"
+   }
+  },
+  "pl": {
+   "9": "Liczba u góry to suma wszystkich słupków do wybranego roku.\nPierwsze takie planety znaleziono przy pulsarze, czyli gęstej pozostałości gwiazdy.\nJednym z ich odkrywców był Polak, Aleksander Wolszczan.",
+   "12": "Wysoki słupek nie znaczy, że w tym roku planety powstały.\nW 2016 roku potwierdzono naraz 1284 planety z teleskopu Kepler.\nMetody łatwiej znajdują duże planety blisko gwiazd, więc lista nie jest sprawiedliwa.",
+   "18": "Skoki w 2014 i 2016 roku to głównie statystyczne potwierdzanie wielu kandydatów z Keplera.\nArchiwum bywa uzupełniane i poprawiane, więc słupki z ostatnich lat mogą się zmienić.\nWykres nie mówi, ile planet istnieje, tylko ile ich potwierdzono."
+  },
+  "en": {
+   "9": "The top number adds all bars up to the chosen year.\nThe first ones were found at a pulsar, a dense star remnant.\nOne of their discoverers was a Pole, Aleksander Wolszczan.",
+   "12": "A tall bar does not mean that planets formed in that year.\nIn 2016 as many as 1284 planets from the Kepler telescope were confirmed at once.\nThe methods find big planets close to stars more easily, so the list is unfair.",
+   "18": "The jumps of 2014 and 2016 come mostly from confirming many Kepler candidates by statistics.\nThe archive is still being filled and corrected, so the recent bars may change.\nThe chart tells how many planets are confirmed, not how many exist."
+  },
+  "books": [
+   [
+    "A. Wolszczan, D. A. Frail",
+    "A planetary system around the millisecond pulsar PSR1257 + 12",
+    1992,
+    "https://doi.org/10.1038/355145a0"
+   ],
+   [
+    "M. Mayor, D. Queloz",
+    "A Jupiter-mass companion to a solar-type star",
+    1995,
+    "https://doi.org/10.1038/378355a0"
+   ],
+   [
+    "T. D. Morton i in.",
+    "False positive probabilities for all Kepler objects of interest",
+    2016,
+    "https://doi.org/10.3847/0004-637X/822/2/86"
+   ],
+   [
+    "J. F. Rowe i in.",
+    "Validation of Kepler's multiple planet candidates. III",
+    2014,
+    "https://doi.org/10.1088/0004-637X/784/1/45"
+   ],
+   [
+    "Wikipedia",
+    "Planeta pozasłoneczna",
+    2027,
+    "https://pl.wikipedia.org/wiki/Planeta_pozas%C5%82oneczna"
+   ]
+  ]
+ },
+ "reading": {
+  "formula": {
+   "text": "w = 100 × c : d",
+   "pl": {
+    "w": "ilu ludzików czyta",
+    "100": "tyle ludzików ma obrazek",
+    "c": "czytający od 15 lat wzwyż",
+    "d": "wszyscy od 15 lat wzwyż"
+   },
+   "en": {
+    "w": "how many figures can read",
+    "100": "the figures in the picture",
+    "c": "readers aged 15 and over",
+    "d": "everyone aged 15 and over"
+   }
+  },
+  "pl": {
+   "9": "Na obrazku jest 100 ludzików od 15 lat wzwyż.\nLiczymy czytających i dzielimy przez wszystkich.\nDzieci młodszych niż 15 lat tu nie ma.",
+   "12": "Umieć czytać znaczy tu: przeczytać i napisać krótkie, proste zdanie o swoim życiu.\nZielona linia łączy tylko 9 wybranych lat prostymi odcinkami.\nPominęliśmy rok 1940: źródło podaje 42, czyli więcej niż 36 w 1950 roku.",
+   "18": "Dawne wartości pochodzą z innych źródeł i definicji, więc autorzy radzą porównywać je ostrożnie.\nTa podstawowa umiejętność nie oznacza rozumienia trudnych tekstów.\nInterpolacja liniowa ukrywa wahania, na przykład między 1940 a 1960 rokiem."
+  },
+  "en": {
+   "9": "The picture has 100 figures aged 15 and over.\nWe count those who read and divide by everyone.\nChildren under 15 are not here.",
+   "12": "Reading means here: read and write a short, simple sentence about your life.\nThe green line joins only 9 chosen years with straight pieces.\nWe left out 1940: the source gives 42, more than 36 in 1950.",
+   "18": "Old values come from other sources and definitions, so the authors advise comparing with care.\nThis basic skill does not mean understanding hard texts.\nLinear interpolation hides ups and downs, for example between 1940 and 1960."
+  },
+  "books": [
+   [
+    "Hans Rosling, Ola Rosling, Anna Rosling Rönnlund",
+    "Factfulness (po polsku)",
+    2018,
+    "https://data.bn.org.pl/api/institutions/bibs.json?id=1000000294954"
+   ],
+   [
+    "UNESCO",
+    "World illiteracy at mid-century",
+    1957,
+    "https://openlibrary.org/works/OL7094252W"
+   ],
+   [
+    "Our World in Data",
+    "Literate and illiterate world population",
+    2024,
+    "https://ourworldindata.org/grapher/literate-and-illiterate-world-population"
+   ]
+  ]
+ },
+ "water": {
+  "formula": {
+   "text": "a = f × k : 100",
+   "pl": {
+    "a": "kratki z 1000, czyli część całej wody",
+    "f": "słodka woda: 25 kratek z 1000",
+    "k": "część słodkiej wody, na 100",
+    "100": "cała słodka woda w dolnym kwadracie"
+   },
+   "en": {
+    "a": "squares out of 1000, a part of all water",
+    "f": "fresh water: 25 squares out of 1000",
+    "k": "a part of the fresh water, out of 100",
+    "100": "all fresh water in the lower square"
+   }
+  },
+  "pl": {
+   "9": "Górny kwadrat ma 1000 kratek.\nDolny kwadrat powiększa tylko 25 kratek słodkiej wody.\nDlatego kratki na dole znaczą dużo mniej wody.",
+   "12": "Lód to 25 × 69 : 100, czyli około 17 kratek z 1000.\nRzeki to mniej niż setna część jednej kratki.\nNapis „na wierzchu” obejmuje też bagna, wilgoć w glebie i parę w powietrzu.",
+   "18": "To szacunki Igora Shiklomanova z 1993 roku, a nie pomiar całej wody naraz.\nNajtrudniej ocenić wodę podziemną, bo leży poza zasięgiem wzroku.\nWykres pokazuje zapasy w jednej chwili, a nie to, jak szybko woda się odnawia."
+  },
+  "en": {
+   "9": "The top square has 1000 small squares.\nThe lower square enlarges just the 25 squares of fresh water.\nSo a square below means much less water.",
+   "12": "Ice is 25 × 69 : 100, about 17 squares out of 1000.\nRivers are less than a hundredth of one square.\nOn top also means swamps, soil moisture and vapour in the air.",
+   "18": "These are Igor Shiklomanov's estimates of 1993, not one measurement of all water.\nGroundwater is the hardest to judge, because it lies out of sight.\nThe chart shows the stores at one moment, not how fast water is renewed."
+  },
+  "books": [
+   [
+    "Peter H. Gleick (red.)",
+    "Water in Crisis (rozdział I. Shiklomanova)",
+    1993,
+    "https://openlibrary.org/works/OL4043927W"
+   ],
+   [
+    "USGS",
+    "Where is Earth's Water?",
+    2027,
+    "https://www.usgs.gov/special-topics/water-science-school/science/where-earths-water"
+   ],
+   [
+    "Wikipedia",
+    "Hydrosfera",
+    2027,
+    "https://pl.wikipedia.org/wiki/Hydrosfera"
+   ]
+  ]
+ },
+ "waves": {
+  "formula": {
+   "text": "c = f × λ",
+   "pl": {
+    "c": "prędkość światła",
+    "f": "ile fal mija w jednej sekundzie",
+    "λ": "długość jednej fali"
+   },
+   "en": {
+    "c": "the speed of light",
+    "f": "how many waves pass in one second",
+    "λ": "the length of one wave"
+   }
+  },
+  "pl": {
+   "9": "Im krótsza fala, tym więcej fal mija cię w sekundę.\nWszystkie te fale są tym samym rodzajem zjawiska.\nW próżni biegną jednakowo szybko.",
+   "12": "Radio 100 MHz ma falę długości około 3 metrów.\nGranice między rodzajami są umowne i różne książki podają trochę inne.\nPasek ma skalę dziesiętną, więc równe kroki nie oznaczają równych długości.",
+   "18": "Wzór c = f × λ działa w próżni, a w szkle czy wodzie prędkość jest mniejsza.\nŚwiatło widzialne od 400 do 700 nm to około ćwierć jednego kroku tej skali.\nWykres nie pokazuje energii ani natężenia, więc nie mówi nic o ilości promieniowania."
+  },
+  "en": {
+   "9": "The shorter the wave, the more waves pass you each second.\nAll these waves are the same kind of thing.\nIn empty space they travel equally fast.",
+   "12": "A 100 MHz radio station has a wave about 3 metres long.\nThe borders between kinds are a convention, and books differ a little.\nThe bar has a tenfold scale, so equal steps are not equal lengths.",
+   "18": "The formula c = f × λ holds in vacuum, and in glass or water the speed is lower.\nVisible light from 400 to 700 nm covers about a quarter of one step here.\nThe chart shows neither energy nor intensity, so it says nothing about the amount of radiation."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 2: Widmo promieniowania elektromagnetycznego",
+    2018,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-2/pages/16-5-widmo-promieniowania-elektromagnetycznego"
+   ],
+   [
+    "James Clerk Maxwell",
+    "A dynamical theory of the electromagnetic field",
+    1865,
+    "https://doi.org/10.1098/rstl.1865.0008"
+   ],
+   [
+    "NASA Imagine the Universe",
+    "The Electromagnetic Spectrum",
+    2027,
+    "https://imagine.gsfc.nasa.gov/science/toolbox/spectrum_chart.html"
+   ]
+  ]
+ },
+ "hearing": {
+  "formula": {
+   "text": "f = n : t",
+   "pl": {
+    "f": "drgania na sekundę, czyli wysokość dźwięku",
+    "n": "liczba drgań",
+    "t": "czas w sekundach"
+   },
+   "en": {
+    "f": "shakes per second, the pitch of the sound",
+    "n": "the number of shakes",
+    "t": "the time in seconds"
+   }
+  },
+  "pl": {
+   "9": "Wysokość dźwięku liczymy drganiami na sekundę.\nStrunę, która drga 200 razy w 2 sekundy, opisuje liczba 100.\nIm większa liczba, tym wyższy dźwięk.",
+   "12": "Słuch zwierząt bada się, ucząc je reagować na cichnące dźwięki.\nRóżne badania używały różnych metod, więc porównania są tylko przybliżone.\nWykres nie mówi, jak głośny musi być dźwięk, żeby ktoś go usłyszał.",
+   "18": "Zakresy zebrał G. M. Strain z prac Faya (1988) i Warfielda (1973), z ostrzeżeniem przed porównywaniem gatunków.\nGranice słuchu zależą od przyjętej głośności, od osobnika i od wieku.\nDla człowieka podręczniki podają zwykle zakres od 20 Hz do 20 kHz."
+  },
+  "en": {
+   "9": "The pitch of a sound is counted in shakes per second.\nA string shaking 200 times in 2 seconds gives 100.\nThe bigger the number, the higher the sound.",
+   "12": "Animal hearing is tested by teaching animals to react to fading sounds.\nDifferent studies used different methods, so the comparisons are rough.\nThe chart does not say how loud a sound must be to be heard.",
+   "18": "G. M. Strain gathered the ranges from Fay (1988) and Warfield (1973), warning against comparing species.\nThe limits of hearing depend on the chosen loudness, the individual and age.\nFor people textbooks usually give a range from 20 Hz to 20 kHz."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Fale dźwiękowe",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/17-1-fale-dzwiekowe"
+   ],
+   [
+    "H. E. Heffner, R. S. Heffner",
+    "Hearing ranges of laboratory animals",
+    2007,
+    "https://pubmed.ncbi.nlm.nih.gov/17203911/"
+   ],
+   [
+    "G. M. Strain",
+    "How well do dogs and other animals hear?",
+    2023,
+    "https://web.archive.org/web/2023/https://www.lsu.edu/deafness/HearingRange.html"
+   ]
+  ]
+ }
+}

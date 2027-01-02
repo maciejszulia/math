@@ -69,7 +69,7 @@ const onlyM = total => KNOBS.map(name => name === "m" ? -total : 0); // the elec
 
 function neon(level, r, t) {
   const [placePl, placeEn] = r.one(PLACES);
-  const why = t("Kolor neonu wynika ze stałych przyrody. Po kolorach światła astronomowie poznają gwiazdy.", "The colour of a lamp comes from the constants of nature. Astronomers read stars by their colours.");
+  const why = t("Kolor lampy wynika ze stałych przyrody. Po kolorach światła astronomowie poznają gwiazdy.", "The colour of a lamp comes from the constants of nature. Astronomers read stars by their colours.");
   const hint = t("Większa masa elektronu daje krótszą falę.", "A heavier electron gives a shorter wave.");
   const pickStep = (low, high) => { // a step of the electron mass whose wave falls well inside the band
     const all = [];
@@ -79,13 +79,13 @@ function neon(level, r, t) {
   if (level <= 3) {
     const [pl, en, low, high] = r.one(COLOURS.slice(0, level + 2));
     return { why, hint, answer: knobs(onlyM(pickStep(low, high)), w => w.line >= low && w.line <= high),
-      ask: t(`Pokręć tak, żeby neon ${placePl} świecił na ${pl}.`, `Turn the knobs until the lamp ${placeEn} glows ${en}.`) };
+      ask: t(`Pokręć tak, żeby lampa ${placePl} świeciła na ${pl}.`, `Turn the knobs until the lamp ${placeEn} glows ${en}.`) };
   }
   const half = level <= 5 ? 20 : level <= 6 ? 12 : level <= 8 ? 8 : 3;
   const n = r.int(-23, level <= 8 ? -4 : -1), // only visible light: the page shows no number for the rest
      middle = Math.round(LINE_NM * 10 ** (n / 100)), low = middle - half, high = middle + half;
   return { why, hint, answer: knobs(onlyM(n), w => w.line >= low && w.line <= high),
-    ask: t(`Ustaw neon ${placePl} na falę od ${low} do ${high} nm.`, `Lamp ${placeEn}: set a wave from ${low} to ${high} nm.`) };
+    ask: t(`Ustaw lampę ${placePl} na falę od ${low} do ${high} nm.`, `Lamp ${placeEn}: set a wave from ${low} to ${high} nm.`) };
 }
 
 function atomsize(level, r, t, lang) {
