@@ -63,7 +63,8 @@ Tabs of the game:
 - Light and time shows in 3D the light cone and the diamond from [arXiv:2611.34924](https://arxiv.org/abs/2611.34924).
 - Design a world computes the warmth, the year and the jump on a planet that the child invents.
 - Internet and the world joins things from the internet with science.
-- What follows from what is a map of causes: 45 cards and 58 arrows, from one formula to a rainbow, a tap and a star. Every arrow is one sentence, and a trip gives the child a goal.
+- What follows from what is a map of causes: 47 cards and 60 arrows, from one formula to a rainbow, a tap and a star. Every arrow is one sentence, and a trip gives the child a goal.
+- Systems lets the child set the parts of a bath, a boiler with a thermostat, a lake with fish, rabbits and foxes, a cold at school and savings. The pale line shows the story before the last change.
 - Motion, forces and heat has twelve 3D cards: a throw, a rocket, a pendulum, a coaster, a boiler with pipes and more.
 - Waves, current and quanta has twelve 3D cards: a siren, a rainbow, a circuit, a neon sign, tunnelling and more.
 - Living things shows a human, a cat, a mouse, grass, a well, a sperm whale and a shark.

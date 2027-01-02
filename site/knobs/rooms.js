@@ -15,6 +15,7 @@ import * as motion from "./motion.js";
 import * as news from "./news.js";
 import { BOOKS } from "./books.js";
 import { ARROWS, STOPS, causes, drawWhy, layout, results, steps, touched, trip } from "./why.js";
+import * as active from "./systems.js";
 import { SYSTEMS, WORDS as FORESEE, drawPredict, miss, round, truth } from "./predict.js";
 import { FORMULAS, WORDS as FORMULA, drawFormula } from "./formulas.js";
 
@@ -46,6 +47,8 @@ export function rooms({ h, t, u, lang, my, keep, once, button, listen, dial, sta
     return [h("p", { className: "formula" }, text.split(split).map(s => keys.includes(s) ? paint(s) : s)), h("ul", { className: "letters" }, keys.map(k => h("li", {}, paint(k), " ", means[k])))];
   }
   const literature = books => [h("h3", {}, u.books), h("ul", { className: "books" }, books.map(([who, title, year, url]) => h("li", {}, `${who}, `, h("a", { href: url, rel: "noopener" }, title), `, ${year}`)))];
+
+  const deeper = n => [...n[lang][my.level] ? [h("div", { className: "deeper" }, n[lang][my.level].split("\n").map(s => h("p", {}, s)))] : [], ...n.formula ? formula(n.formula) : [], ...literature(n.books)];
 
   function mark(chips, id) { // the chosen card; on a phone the strip of cards moves to it
     for (const a of chips.children) {
@@ -89,7 +92,7 @@ export function rooms({ h, t, u, lang, my, keep, once, button, listen, dial, sta
       if (text.offsetParent || extra[id]) notes(id).then(all => {
         const n = all[item.id];
         if (!n || item !== now) return;
-        text.replaceChildren(...head, ...n[lang][my.level] ? [h("div", { className: "deeper" }, n[lang][my.level].split("\n").map(s => h("p", {}, s)))] : [], ...n.formula ? formula(n.formula) : [], ...literature(n.books));
+        text.replaceChildren(...head, ...deeper(n));
       });
     }
     redraw.add(tell);
@@ -377,6 +380,47 @@ export function rooms({ h, t, u, lang, my, keep, once, button, listen, dial, sta
   settle();
   const paradise = h("section", {}, h("h2", {}, u.paradise), h("p", {}, u.paradiseSay), rules, h("form", { className: "tools", onsubmit: e => { e.preventDefault(); const x = rule.value.trim(); if (!x || my.rules.length > 50) return; my.rules.push(x); rule.value = ""; keep(); settle(); win(x); } }, h("label", {}, u.ownRule + " ", rule), h("button", { className: "tool film" }, u.addRule)));
 
+  // ---------------------------------------------------------------- active systems: set the parts, watch the whole story, change one thing and compare
+  shows.systems = (() => {
+    const { SYSTEMS, WORDS, drawSystem } = active, SHOW = 9; // seconds of one story
+    let now, k, run, old = null, since = 0, told = false;
+    const chips = h("nav", { className: "fields strip", "aria-label": t.tabs.systems }), bar = h("div", { className: "dials" }), text = h("div", { className: "verdict" }), out = h("p", { className: "ask", role: "status" });
+    const canvas = stage(t.tabs.systems, (p, time, dt) => {
+      since += dt;
+      const share = calm ? 1 : Math.min(1, since / SHOW);
+      drawSystem(p, calm ? 1 : time, now.id, k, run, share, old, lang === "pl" ? "pl-PL" : "en-GB");
+      if (share < 1 || told) return;
+      told = true;
+      const good = now.good(run), say = `${fill(WORDS[now.id][lang].result, { x: now.result(run) < 20 ? sig(now.result(run)) : sig(Math.round(now.result(run)), 5) })} ${good ? u.sysGood : u.sysTry}`;
+      out.textContent = say;
+      if (good && once(my.did, "systems/" + now.id)) win(say);
+    });
+    const start = () => { [run, since, told] = [now.run(k), 0, false]; out.textContent = ""; };
+    const change = f => { if (since > 1) old = run; f(); start(); }; // one pull of a slider is one change
+    const dials = () => bar.replaceChildren(...now.dials.map(([min, max, step], i) => dial(WORDS[now.id][lang].dials[i], { min, max, step, value: k[i], show: x => sig(x, 3) }, v => change(() => { k[i] = v; })).box));
+    function tell() {
+      const item = now, w = WORDS[item.id][lang], stop = stopOf[`systems/${item.id}`], head = [h("h2", {}, w.name, " ", listen(w.name)), h("p", { className: "ask" }, w.ask, " ", listen(w.ask)), out,
+        h("div", { className: "tools" }, button(u.sysAgain, start, { className: "tool film" }), button(u.sysRandom, () => { change(() => { k = now.dials.map(([a, b, step]) => +(a + Math.round(Math.random() * (b - a) / step) * step).toFixed(2)); }); dials(); })),
+        h("ul", { className: "legend" }, w.lines.map((name, i) => { const b = h("b", {}, "━"); b.style.color = item.lines[i]; return h("li", {}, b, " ", name); })), h("p", {}, `${u.axis}: ${w.axis}.`), ages(), line(u.because, w.why), line(u.life2 + ":", w.real), stop ? h("p", {}, h("a", { href: "#why/" + stop }, u.whyMap)) : ""];
+      text.replaceChildren(...head);
+      if (text.offsetParent || extra.systems) notes("systems").then(all => { if (all[item.id] && item === now) text.replaceChildren(...head, ...deeper(all[item.id])); });
+    }
+    function show(id, aloud) {
+      now = SYSTEMS.find(x => x.id === id) ?? SYSTEMS[0];
+      [k, old] = [now.dials.map(d => d[3]), null];
+      dials();
+      start();
+      tell();
+      mark(chips, now.id);
+      if (aloud) { once(my.rooms, "systems/" + now.id); speak(WORDS[now.id][lang].ask); }
+    }
+    for (const s of SYSTEMS) names["systems/" + s.id] = WORDS[s.id][lang].name;
+    redraw.add(tell);
+    chips.append(...SYSTEMS.map(s => h("a", { className: "chip", href: `#systems/${s.id}`, "data-id": s.id }, WORDS[s.id][lang].name)));
+    show();
+    return { show, box: [chips, h("div", { className: "bench" }, h("div", {}, canvas, bar), text)] };
+  })();
+
   // ---------------------------------------------------------------- what follows from what: a walk on the map of causes
   shows.why = (() => {
     const pl = lang === "pl", name = id => STOPS[id][pl ? 1 : 2].replace("|", " ");
@@ -454,7 +498,7 @@ export function rooms({ h, t, u, lang, my, keep, once, button, listen, dial, sta
 
   // the rooms as pictures
   const PICTURES = {
-    design: p => drawDesign(p, 1, EARTH, [[0, 170, 385], [2, 70, 400], [4, 330, 385], [1, 470, 400], [7, 250, 200]]), formulas: p => drawFormula(p, 1, "pythagoras", 1), cone: p => drawCone(p, 1, "trip", 6), news: p => news.drawNews(p, 0.4, "cube", 2), motion: p => motion.drawMotion(p, 1.3, "coaster", null), light: p => light.drawLight(p, 1, "rainbow", null), why: p => drawWhy(p, 0.3, "gravity", { lang }), predict: p => drawPredict(p, 1, "moon", 40, round("moon", 1), 0),
+    design: p => drawDesign(p, 1, EARTH, [[0, 170, 385], [2, 70, 400], [4, 330, 385], [1, 470, 400], [7, 250, 200]]), formulas: p => drawFormula(p, 1, "pythagoras", 1), cone: p => drawCone(p, 1, "trip", 6), news: p => news.drawNews(p, 0.4, "cube", 2), motion: p => motion.drawMotion(p, 1.3, "coaster", null), light: p => light.drawLight(p, 1, "rainbow", null), why: p => drawWhy(p, 0.3, "gravity", { lang }), systems: p => { const s = active.SYSTEMS[1], k = s.dials.map(d => d[3]); active.drawSystem(p, 1, s.id, k, s.run(k), 0.9); }, predict: p => drawPredict(p, 1, "moon", 40, round("moon", 1), 0),
     life: life && (p => life.drawCard(p, 1, "mouse", 0)), data: data && (p => data.drawChart(p, 60, data.CHARTS[0].id, data.CHARTS[0].slider?.value ?? 0, lang)), four: p => FOUR.turn(p, 0, 0.12), net: p => drawBridge(p, 1, "wifi", 0.3),
     quanta: p => { p.clear("#fff8df"); for (let i = 0; i < 24; i++) p.circle(300 + 46 * Math.sqrt(i) * Math.cos(i * 2.4), 260 + 46 * Math.sqrt(i) * Math.sin(i * 2.4), 20, { fill: [BLUE, ORANGE, GREEN, PINK, YELLOW][i % 5] }); },
     world: p => { const hero = new Hero(); hero.step(0.4, at(0.3)); drawWorld(p, 1, at(0.3), hero, { still: true }); },
@@ -475,7 +519,7 @@ export function rooms({ h, t, u, lang, my, keep, once, button, listen, dial, sta
   showShelf();
 
   return {
-    panels: { life: life && [...shows.life.box, neurons], data: data && shows.data.box, four: shows.four.box, net: netTab, challenge: challengeTab, power: powerTab, team: teamTab, design: designTab, formulas: shows.formulas.box, cone: shows.cone.box, news: shows.news.box, motion: shows.motion.box, light: shows.light.box, predict: ahead.box, why: shows.why.box }, start: startTab, paradise, names, paint, books: id => BOOKS[id] ? literature(BOOKS[id]) : [],
+    panels: { life: life && [...shows.life.box, neurons], data: data && shows.data.box, four: shows.four.box, net: netTab, challenge: challengeTab, power: powerTab, team: teamTab, design: designTab, formulas: shows.formulas.box, cone: shows.cone.box, news: shows.news.box, motion: shows.motion.box, light: shows.light.box, predict: ahead.box, why: shows.why.box, systems: shows.systems.box }, start: startTab, paradise, names, paint, books: id => BOOKS[id] ? literature(BOOKS[id]) : [],
     show: (tab, item) => shows[tab]?.show(item, true), give: values => given.set(values, false), open: values => setPlanet(draft(values)), quiet: () => { if (playing) { playing = false; player.textContent = u.walk; } },
   };
 }

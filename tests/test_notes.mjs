@@ -5,7 +5,7 @@ import { existsSync, readFileSync } from "node:fs";
 const at = file => new URL(`../site/knobs/${file}`, import.meta.url);
 const ids = async (file, list) => existsSync(at(file)) ? (await import(at(file)))[list].map(x => x.id) : [];
 const { T: TEXTS } = await import(at("texts.js"));
-const ROOMS = { life: await ids("life.js", "CARDS"), data: await ids("data.js", "CHARTS"), formulas: await ids("formulas.js", "FORMULAS"), cone: await ids("cone.js", "CONES"), four: Object.keys(TEXTS.pl.four), net: await ids("net.js", "BRIDGES"), motion: await ids("motion.js", "CARDS"), light: await ids("light.js", "CARDS"), news: await ids("news.js", "CARDS") };
+const ROOMS = { systems: await ids("systems.js", "SYSTEMS"), life: await ids("life.js", "CARDS"), data: await ids("data.js", "CHARTS"), formulas: await ids("formulas.js", "FORMULAS"), cone: await ids("cone.js", "CONES"), four: Object.keys(TEXTS.pl.four), net: await ids("net.js", "BRIDGES"), motion: await ids("motion.js", "CARDS"), light: await ids("light.js", "CARDS"), news: await ids("news.js", "CARDS") };
 const OWN = ["formulas", "cone", "motion", "light", "news"]; // these cards already show a formula with its letters
 const LONGEST = { 9: 12, 12: 16, 18: 25 }, BANNED = /·(?= )|\p{Extended_Pictographic}|ranking|wróg|enemy|zginie|umrze/iu;
 

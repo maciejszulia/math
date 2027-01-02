@@ -1,0 +1,296 @@
+{
+ "bath": {
+  "formula": {
+   "text": "ΔV = (q − a × √V) × Δt",
+   "pl": {
+    "ΔV": "o ile zmienia się ilość wody",
+    "q": "ile litrów na minutę leje kran",
+    "a": "jak mocno otwarty jest odpływ",
+    "V": "ile wody jest teraz",
+    "Δt": "krótka chwila"
+   },
+   "en": {
+    "ΔV": "how much the amount of water changes",
+    "q": "how many litres the tap gives each minute",
+    "a": "how far the drain is open",
+    "V": "how much water there is now",
+    "Δt": "a short moment"
+   }
+  },
+  "pl": {
+   "9": "Kran dolewa zawsze tyle samo wody.\nIm więcej wody w wannie, tym szybciej ucieka.\nGdy wpływa tyle, ile wypływa, poziom stoi.",
+   "12": "Wanna to zbiornik z jednym wejściem i jednym wyjściem.\nPoziom ustala się tam, gdzie oba przepływy są równe.\nTo sprzężenie, które uspokaja: nadmiar sam się zmniejsza.",
+   "18": "Odpływ jest proporcjonalny do pierwiastka z ilości wody, co wynika z prawa Torricellego dla pionowych ścian.\nPunkt równowagi to kwadrat ilorazu q przez a.\nTak samo działa magazyn, kolejka do lekarza i skrzynka z pocztą, gdy tempo obsługi rośnie z zaległościami."
+  },
+  "en": {
+   "9": "The tap always adds the same amount of water.\nThe more water in the bath, the faster it leaves.\nWhen as much comes in as goes out, the level stands.",
+   "12": "The bath is a store with one way in and one way out.\nThe level settles where both flows are equal.\nThis is a calming feedback: too much makes itself smaller.",
+   "18": "The outflow goes with the square root of the amount, as Torricelli's law says for straight walls.\nThe point of balance is the square of q divided by a.\nA warehouse, a queue and a mailbox work the same way when the speed of work grows with the backlog."
+  },
+  "books": [
+   [
+    "Wikipedia",
+    "Torricelli's law",
+    2027,
+    "https://en.wikipedia.org/wiki/Torricelli%27s_law"
+   ],
+   [
+    "OpenStax",
+    "University Physics, Volume 1: Bernoulli's Equation",
+    2016,
+    "https://openstax.org/books/university-physics-volume-1/pages/14-6-bernoullis-equation"
+   ],
+   [
+    "Donella Meadows",
+    "Leverage Points: Places to Intervene in a System",
+    1999,
+    "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/"
+   ]
+  ]
+ },
+ "boiler": {
+  "formula": {
+   "text": "ΔT = (P − k × (T − To)) × Δt : C",
+   "pl": {
+    "ΔT": "o ile zmienia się temperatura",
+    "P": "moc kotła, gdy grzeje",
+    "k": "jak szybko ucieka ciepło",
+    "T": "temperatura w pokoju",
+    "To": "temperatura na dworze",
+    "Δt": "krótka chwila",
+    "C": "ile ciepła mieści pokój"
+   },
+   "en": {
+    "ΔT": "how much the temperature changes",
+    "P": "the power of the boiler when it heats",
+    "k": "how fast heat escapes",
+    "T": "the temperature in the room",
+    "To": "the temperature outside",
+    "Δt": "a short moment",
+    "C": "how much heat the room holds"
+   }
+  },
+  "pl": {
+   "9": "Termostat włącza kocioł, gdy jest za zimno.\nWyłącza kocioł, gdy jest za ciepło.\nGdy czujnik się spóźnia, temperatura huśta się mocniej.",
+   "12": "Termostat porównuje temperaturę z tą, którą chcesz mieć.\nTakie sprawdzanie własnego skutku to sprzężenie zwrotne.\nOpóźnienie psuje sterowanie, bo kocioł działa według starych wiadomości.",
+   "18": "Model ma jeden zbiornik ciepła, stałą temperaturę 0 °C na dworze i termostat z histerezą jednego stopnia.\nWahanie rośnie z opóźnieniem i z mocą kotła, a maleje z pojemnością cieplną.\nW firmie tak samo szkodzi raport, który przychodzi miesiąc po zdarzeniu."
+  },
+  "en": {
+   "9": "The thermostat starts the boiler when it is too cold.\nIt stops the boiler when it is too warm.\nWhen the sensor is late, the temperature swings more.",
+   "12": "The thermostat compares the temperature with the one you want.\nChecking your own result like this is called feedback.\nA delay spoils control, as the boiler acts on old news.",
+   "18": "The model has one store of heat, a steady 0 °C outside and a thermostat with one degree of hysteresis.\nThe swing grows with the delay and the power, and shrinks with the heat capacity.\nA report that comes a month after the event does the same harm in a company."
+  },
+  "books": [
+   [
+    "Karl J. Åström, Richard M. Murray",
+    "Feedback Systems: An Introduction for Scientists and Engineers",
+    2008,
+    "https://fbswiki.org/wiki/index.php/Main_Page"
+   ],
+   [
+    "Wikipedia",
+    "Thermostat",
+    2027,
+    "https://en.wikipedia.org/wiki/Thermostat"
+   ],
+   [
+    "Donella Meadows",
+    "Leverage Points: Places to Intervene in a System",
+    1999,
+    "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/"
+   ]
+  ]
+ },
+ "lake": {
+  "formula": {
+   "text": "ΔN = r × N × (1 − N : K) − c",
+   "pl": {
+    "ΔN": "o ile zmienia się liczba ryb w rok",
+    "r": "jak szybko ryb przybywa",
+    "N": "ile ryb jest teraz",
+    "K": "ile ryb mieści jezioro",
+    "c": "ile ryb łowisz w rok"
+   },
+   "en": {
+    "ΔN": "how much the number of fish changes in a year",
+    "r": "how fast fish grow in number",
+    "N": "how many fish there are now",
+    "K": "how many fish the lake can hold",
+    "c": "how many fish you catch each year"
+   }
+  },
+  "pl": {
+   "9": "Mało ryb daje mało młodych.\nW pełnym jeziorze brakuje jedzenia i też jest mało młodych.\nNajwięcej młodych jest pośrodku.",
+   "12": "W tym jeziorze rocznie przybywa najwyżej 125 ryb.\nPołów 130 ryb wydaje się prawie taki sam, a po latach opróżnia jezioro.\nTaka granica to punkt, za którym układ się załamuje.",
+   "18": "Największy trwały połów w modelu logistycznym to iloczyn r i K podzielony przez cztery.\nBlisko tej granicy mały błąd w liczeniu ryb niszczy stado, więc bezpieczny połów jest wyraźnie mniejszy.\nGordon opisał w 1954 roku, dlaczego wspólne łowisko bez zasad bywa przełowione."
+  },
+  "en": {
+   "9": "Few fish give few young.\nIn a full lake food is short, so few young come.\nMost young come in the middle.",
+   "12": "In this lake at most 125 fish are added each year.\nA catch of 130 looks almost the same, yet over the years it empties the lake.\nSuch a limit is a point where a system breaks down.",
+   "18": "The largest lasting catch in the logistic model is r times K divided by four.\nNear this limit a small error in counting destroys the shoal, so a safe catch is clearly smaller.\nIn 1954 Gordon described why a shared fishery without rules is often overfished."
+  },
+  "books": [
+   [
+    "H. Scott Gordon",
+    "The Economic Theory of a Common-Property Resource: The Fishery",
+    1954,
+    "https://doi.org/10.1086/257497"
+   ],
+   [
+    "Wikipedia",
+    "Maximum sustainable yield",
+    2027,
+    "https://en.wikipedia.org/wiki/Maximum_sustainable_yield"
+   ],
+   [
+    "Donella Meadows",
+    "Leverage Points: Places to Intervene in a System",
+    1999,
+    "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/"
+   ]
+  ]
+ },
+ "foxes": {
+  "formula": {
+   "text": "Δx = a × x − b × x × y",
+   "pl": {
+    "Δx": "o ile zmienia się liczba królików",
+    "a": "jak szybko królików przybywa",
+    "x": "ile jest królików",
+    "b": "jak często lis spotyka królika",
+    "y": "ile jest lisów"
+   },
+   "en": {
+    "Δx": "how much the number of rabbits changes",
+    "a": "how fast rabbits grow in number",
+    "x": "how many rabbits there are",
+    "b": "how often a fox meets a rabbit",
+    "y": "how many foxes there are"
+   }
+  },
+  "pl": {
+   "9": "Lisy jedzą króliki, więc potrzebują ich do życia.\nGdy królików ubywa, lisom brakuje jedzenia.\nWtedy króliki znów mają spokój i wracają.",
+   "12": "Liczba lisów rośnie z opóźnieniem za liczbą królików.\nDlatego obie linie falują, ale szczyty się mijają.\nBlisko punktu równowagi fale są małe.",
+   "18": "To model Lotki i Volterry, w którym każda orbita jest zamknięta i zachowuje jedną wielkość.\nPrawdziwe stada mają też choroby, pogodę i kryjówki, więc model pokazuje mechanizm, a nie prognozę.\nVolterra opisał w 1926 roku wahania liczby gatunków wzorami."
+  },
+  "en": {
+   "9": "Foxes eat rabbits, so they need them to live.\nWhen rabbits get fewer, foxes have too little food.\nThen rabbits have peace again and come back.",
+   "12": "The number of foxes follows the number of rabbits with a delay.\nSo both lines make waves, but the tops do not meet.\nNear the point of balance the waves are small.",
+   "18": "This is the model of Lotka and Volterra, where every orbit is closed and one quantity stays the same.\nReal herds also have illness, weather and hiding places, so the model shows a mechanism, not a forecast.\nIn 1926 Volterra described the swings of species with formulas."
+  },
+  "books": [
+   [
+    "Alfred J. Lotka",
+    "Analytical Note on Certain Rhythmic Relations in Organic Systems",
+    1920,
+    "https://doi.org/10.1073/pnas.6.7.410"
+   ],
+   [
+    "Vito Volterra",
+    "Fluctuations in the Abundance of a Species Considered Mathematically",
+    1926,
+    "https://doi.org/10.1038/118558a0"
+   ],
+   [
+    "Donella Meadows",
+    "Leverage Points: Places to Intervene in a System",
+    1999,
+    "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/"
+   ]
+  ]
+ },
+ "cold": {
+  "formula": {
+   "text": "R = s × p × n",
+   "pl": {
+    "R": "ile osób zaraża jeden chory",
+    "s": "ile osób spotyka dziennie",
+    "p": "szansa zarażenia przy spotkaniu",
+    "n": "ile dni chory chodzi między ludźmi"
+   },
+   "en": {
+    "R": "how many people one ill person infects",
+    "s": "how many people they meet each day",
+    "p": "the chance to infect at one meeting",
+    "n": "how many days they walk among people"
+   }
+  },
+  "pl": {
+   "9": "Jeden chory może zarazić kilka osób.\nTe osoby zarażają następne, więc liczba szybko rośnie.\nMniej spotkań w chorobie to mniej chorych.",
+   "12": "Liczba R mówi, ile osób zaraża jeden chory na początku.\nPowyżej jedynki chorych przybywa, poniżej ubywa.\nKatar gaśnie też wtedy, gdy większość już go miała.",
+   "18": "To model SIR Kermacka i McKendricka z 1927 roku dla 1000 osób i przyjętej szansy zarażenia 6 %.\nModel zakłada, że każdy spotyka każdego tak samo często, a po chorobie jest odporny.\nSłuży do zrozumienia mechanizmu; w sprawie zdrowia pytaj lekarza."
+  },
+  "en": {
+   "9": "One ill person can infect a few people.\nThey infect the next ones, so the number grows fast.\nFewer meetings during illness mean fewer ill people.",
+   "12": "The number R says how many people one ill person infects at first.\nAbove one the number of ill people grows, below one it falls.\nThe cold also fades when most people have already had it.",
+   "18": "This is the SIR model of Kermack and McKendrick from 1927 for 1000 people and an assumed 6 % chance.\nIt assumes that everybody meets everybody equally often and is immune after the illness.\nIt serves to understand the mechanism; ask a doctor about your health."
+  },
+  "books": [
+   [
+    "William O. Kermack, Anderson G. McKendrick",
+    "A Contribution to the Mathematical Theory of Epidemics",
+    1927,
+    "https://doi.org/10.1098/rspa.1927.0118"
+   ],
+   [
+    "Wikipedia",
+    "Basic reproduction number",
+    2027,
+    "https://en.wikipedia.org/wiki/Basic_reproduction_number"
+   ],
+   [
+    "Donella Meadows",
+    "Leverage Points: Places to Intervene in a System",
+    1999,
+    "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/"
+   ]
+  ]
+ },
+ "money": {
+  "formula": {
+   "text": "S₁ = S × (1 + r : 12) + w",
+   "pl": {
+    "S₁": "oszczędności za miesiąc",
+    "S": "oszczędności teraz",
+    "r": "procent na rok jako ułamek",
+    "w": "wpłata na miesiąc"
+   },
+   "en": {
+    "S₁": "savings one month later",
+    "S": "savings now",
+    "r": "interest for a year as a fraction",
+    "w": "the payment each month"
+   }
+  },
+  "pl": {
+   "9": "Co miesiąc dokładasz tyle samo.\nBank dolicza mały kawałek od tego, co już masz.\nIm więcej masz, tym większy jest ten kawałek.",
+   "12": "Same wpłaty dają prostą linię.\nProcent od procentu wygina ją w górę.\nTak samo rośnie dług, więc pożyczka też przyspiesza.",
+   "18": "Model dolicza odsetki co miesiąc i nie uwzględnia podatku ani opłat.\nInflacja zmniejsza to, co kupisz, więc liczy się procent ponad wzrost cen.\nTen sam wzór opisuje ratę kredytu, gdy wpłatę zapiszesz z minusem."
+  },
+  "en": {
+   "9": "Every month you add the same amount.\nThe bank adds a small piece of what you already have.\nThe more you have, the bigger this piece is.",
+   "12": "Payments alone give a straight line.\nInterest on interest bends it up.\nA debt grows the same way, so a loan speeds up too.",
+   "18": "The model adds interest every month and leaves out tax and fees.\nRising prices reduce what you can buy, so the interest above inflation is what counts.\nThe same formula describes a loan when you write the payment with a minus."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Contemporary Mathematics: Compound Interest",
+    2023,
+    "https://openstax.org/books/contemporary-mathematics/pages/6-4-compound-interest"
+   ],
+   [
+    "Wikipedia",
+    "Compound interest",
+    2027,
+    "https://en.wikipedia.org/wiki/Compound_interest"
+   ],
+   [
+    "Donella Meadows",
+    "Leverage Points: Places to Intervene in a System",
+    1999,
+    "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/"
+   ]
+  ]
+ }
+}

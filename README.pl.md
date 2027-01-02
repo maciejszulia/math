@@ -63,7 +63,8 @@ Zakładki gry:
 - Światło i czas pokazuje w 3D stożek światła i diament z pracy [arXiv:2611.34924](https://arxiv.org/abs/2611.34924).
 - Zaprojektuj świat liczy pogodę, rok i skok na planecie, którą dziecko wymyśli.
 - Internet i świat łączy rzeczy z internetu z nauką.
-- Z czego co wynika to mapa przyczyn: 45 kart i 58 strzałek, od jednego wzoru do tęczy, kranu i gwiazdy. Każda strzałka to jedno zdanie, a wyprawa daje dziecku cel.
+- Z czego co wynika to mapa przyczyn: 47 kart i 60 strzałek, od jednego wzoru do tęczy, kranu i gwiazdy. Każda strzałka to jedno zdanie, a wyprawa daje dziecku cel.
+- Układy pozwalają ustawić części wanny, kotła z termostatem, jeziora z rybami, królików i lisów, kataru w szkole i oszczędności. Blada linia pokazuje historię sprzed ostatniej zmiany.
 - Ruch, siły i ciepło ma dwanaście kart w 3D: rzut, rakieta, wahadło, kolejka, piec z rurami i inne.
 - Fale, prąd i kwanty ma dwanaście kart w 3D: karetka, tęcza, obwód, neon, tunelowanie i inne.
 - Żywe rzeczy pokazuje człowieka, kota, mysz, trawę, studnię, kaszalota i rekina.
