@@ -63,6 +63,7 @@ Tabs of the game:
 - Light and time shows in 3D the light cone and the diamond from [arXiv:2611.34924](https://arxiv.org/abs/2611.34924).
 - Design a world computes the warmth, the year and the jump on a planet that the child invents.
 - Internet and the world joins things from the internet with science.
+- What follows from what is a map of causes: 45 cards and 58 arrows, from one formula to a rainbow, a tap and a star. Every arrow is one sentence, and a trip gives the child a goal.
 - Motion, forces and heat has twelve 3D cards: a throw, a rocket, a pendulum, a coaster, a boiler with pipes and more.
 - Waves, current and quanta has twelve 3D cards: a siren, a rainbow, a circuit, a neon sign, tunnelling and more.
 - Living things shows a human, a cat, a mouse, grass, a well, a sperm whale and a shark.
@@ -76,6 +77,8 @@ Tabs of the game:
 Each card in nine of the tabs has a formula, the meaning of its letters and two to five sources. The player picks a level: 7–9, 9–12, 12–15 or adult. The card then explains the same thing in more depth.
 
 ![Twelve 3D cards about waves, current and quanta](media/knobs/light.webp)
+
+![Eight places on the map of causes](media/knobs/why.webp)
 
 Pages for adults who teach children (in Polish):
 

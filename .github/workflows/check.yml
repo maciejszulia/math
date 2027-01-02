@@ -23,4 +23,5 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 22
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils # pdfinfo reads the page sizes of the posters
       - run: for test in tests/test_*.mjs; do node "$test"; done

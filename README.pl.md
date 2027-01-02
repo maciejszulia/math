@@ -63,6 +63,7 @@ Zakładki gry:
 - Światło i czas pokazuje w 3D stożek światła i diament z pracy [arXiv:2611.34924](https://arxiv.org/abs/2611.34924).
 - Zaprojektuj świat liczy pogodę, rok i skok na planecie, którą dziecko wymyśli.
 - Internet i świat łączy rzeczy z internetu z nauką.
+- Z czego co wynika to mapa przyczyn: 45 kart i 58 strzałek, od jednego wzoru do tęczy, kranu i gwiazdy. Każda strzałka to jedno zdanie, a wyprawa daje dziecku cel.
 - Ruch, siły i ciepło ma dwanaście kart w 3D: rzut, rakieta, wahadło, kolejka, piec z rurami i inne.
 - Fale, prąd i kwanty ma dwanaście kart w 3D: karetka, tęcza, obwód, neon, tunelowanie i inne.
 - Żywe rzeczy pokazuje człowieka, kota, mysz, trawę, studnię, kaszalota i rekina.
@@ -76,6 +77,8 @@ Zakładki gry:
 Każda karta w dziewięciu zakładkach ma wzór, objaśnienie liter i od dwóch do pięciu źródeł. Gracz wybiera poziom: 7–9, 9–12, 12–15 albo dorosły. Karta tłumaczy to samo zjawisko coraz dokładniej.
 
 ![Dwanaście kart w 3D o ruchu, siłach i cieple](media/knobs/motion.webp)
+
+![Osiem miejsc na mapie przyczyn](media/knobs/why.webp)
 
 Strony dla dorosłych, którzy uczą dzieci:
 

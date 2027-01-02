@@ -1,0 +1,18 @@
+// The literature of the tabs that are one game, not a set of cards. The cards keep their own books in notes/<tab>.json.
+const FEYNMAN = "The Feynman Lectures on Physics", CARROLL = ["Sean M. Carroll", "The Quantum Field Theory on Which the Everyday World Supervenes", 2021, "https://arxiv.org/abs/2101.07884"];
+export const BOOKS = { // tab: [who, title, year, address]
+  start: [["Richard P. Feynman", `${FEYNMAN}: Atoms in Motion`, 1963, "https://www.feynmanlectures.caltech.edu/I_01.html"], CARROLL],
+  why: [["Richard P. Feynman", FEYNMAN, 1963, "https://www.feynmanlectures.caltech.edu/"], ["Emmy Noether", "Invariant Variation Problems", 1918, "https://arxiv.org/abs/physics/0503066"], CARROLL],
+  quanta: [["Particle Data Group", "Review of Particle Physics", 2024, "https://pdg.lbl.gov/"], ["NIST", "CODATA Fundamental Physical Constants", 2022, "https://physics.nist.gov/cuu/Constants/"]],
+  design: [["Ravi Kumar Kopparapu", "Habitable Zones Around Main-Sequence Stars: New Estimates", 2013, "https://arxiv.org/abs/1301.6674"], ["Fred C. Adams", "The Degree of Fine-Tuning in our Universe and Others", 2019, "https://arxiv.org/abs/1902.03928"]],
+  world: [["Fred C. Adams", "The Degree of Fine-Tuning in our Universe and Others", 2019, "https://arxiv.org/abs/1902.03928"], CARROLL],
+  law: [["Isaac Newton", "The Mathematical Principles of Natural Philosophy", 1729, "https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1729)"], ["OpenStax", "University Physics, Volume 1", 2016, "https://openstax.org/details/books/university-physics-volume-1"]],
+  power: [["Seymour Papert", "Mindstorms: Children, Computers, and Powerful Ideas", 1980, "https://mindstorms.media.mit.edu/"], ["Michelene T. H. Chi", "Eliciting Self-Explanations Improves Understanding", 1994, "https://doi.org/10.1207/s15516709cog1803_3"]],
+  challenge: [["Robert C. Wilson", "The Eighty Five Percent Rule for Optimal Learning", 2019, "https://doi.org/10.1038/s41467-019-12552-4"], ["Dedre Gentner", "Learning and Transfer: A General Role for Analogical Encoding", 2003, "https://doi.org/10.1037/0022-0663.95.2.393"]],
+  predict: [["Barbara Mellers", "Psychological Strategies for Winning a Geopolitical Forecasting Tournament", 2014, "https://doi.org/10.1177/0956797614524255"], ["Edward N. Lorenz", "Deterministic Nonperiodic Flow", 1963, "https://doi.org/10.1175/1520-0469(1963)020%3C0130:DNF%3E2.0.CO;2"]],
+  secret: [["Claude E. Shannon", "Communication Theory of Secrecy Systems", 1949, "https://doi.org/10.1002/j.1538-7305.1949.tb00928.x"], ["Claude E. Shannon", "A Mathematical Theory of Communication", 1948, "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"]],
+  two: [["Claude E. Shannon", "A Mathematical Theory of Communication", 1948, "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"], ["OpenStax", "University Physics, Volume 1", 2016, "https://openstax.org/details/books/university-physics-volume-1"]],
+  team: [["Elliot Aronson", "The Jigsaw Classroom", 1978, "https://www.jigsaw.org/"], ["Michelene T. H. Chi", "Eliciting Self-Explanations Improves Understanding", 1994, "https://doi.org/10.1207/s15516709cog1803_3"]],
+  mind: [["Michelene T. H. Chi", "Eliciting Self-Explanations Improves Understanding", 1994, "https://doi.org/10.1207/s15516709cog1803_3"], ["Henry L. Roediger, Jeffrey D. Karpicke", "Test-Enhanced Learning", 2006, "https://doi.org/10.1111/j.1467-9280.2006.01693.x"]],
+  garden: [["Lara B. Aknin", "Giving Leads to Happiness in Young Children", 2012, "https://doi.org/10.1371/journal.pone.0039211"], ["Henry L. Roediger, Jeffrey D. Karpicke", "Test-Enhanced Learning", 2006, "https://doi.org/10.1111/j.1467-9280.2006.01693.x"]],
+};

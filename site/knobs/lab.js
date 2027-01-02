@@ -59,9 +59,10 @@ export function start(lab, { lang, memory, speak, sound }) {
     const nudge = (sign, text, word) => h("button", { type: "button", className: "nudge", "aria-label": `${name}: ${word}`, onclick: () => turn(+input.value + sign * jump) }, text);
     return { set, box: h("div", { className: "dial", title: help }, h("span", { className: "name" }, name), nudge(-1, "−", u.less), input, nudge(1, "+", u.more), out) };
   }
-  const stages = [];
+  const stages = [], pens = new WeakMap();
   function stage(label, draw, down) {
     const canvas = h("canvas", { className: "stage", role: "img", "aria-label": label }), ctx = canvas.getContext("2d"), pen = new Pen(ctx);
+    pens.set(canvas, pen);
     if (down) canvas.onpointerdown = e => { const r = canvas.getBoundingClientRect(); down({ x: (e.clientX - r.left) / r.width * W, y: (e.clientY - r.top) / r.height * H }); };
     stages.push(dt => {
       const width = canvas.clientWidth, k = Math.min(devicePixelRatio || 1, 2), full = Math.round(width * k);
@@ -71,6 +72,18 @@ export function start(lab, { lang, memory, speak, sound }) {
     });
     return canvas;
   }
+  // For a child who listens instead of looking: after every move of a slider the page says the words and numbers that stand on the picture.
+  const heard = h("p", { className: "sr", role: "status" });
+  let soon = 0;
+  const hear = e => {
+    const canvas = e.target.closest?.(".dial") && e.target.closest("[role=tabpanel]")?.querySelector("canvas.stage");
+    if (!canvas) return;
+    clearTimeout(soon);
+    soon = setTimeout(() => { const lines = {}; // the signs of one formula stand in one line and are read together
+      for (const { s, box } of pens.get(canvas).labels) (lines[Math.round((box[1] + box[3]) / 24)] ??= []).push(s);
+      heard.textContent = `${u.onPicture} ${Object.values(lines).map(x => x.join(" ")).join(", ")}`;
+    }, 700);
+  };
   const win = text => { sound("win"); return speak(text); };
 
   // Missions: one at a time, nobody loses. A hint comes by itself after 20 seconds of trying.
@@ -474,11 +487,11 @@ export function start(lab, { lang, memory, speak, sound }) {
 
   // ---------------------------------------------------------------- the tabs
   const all = { ...extra.panels, world: worldTab, law: lawTab, secret: secretTab, two: twoTab, quanta: quantaTab, mind: mindTab, garden: gardenTab };
-  const GROUPS = { start: ["start"], physics: ["motion", "light", "formulas", "cone", "four", "quanta"], know: ["life", "data", "net", "news"], bend: ["design", "world", "law", "power"], play: ["challenge", "predict", "secret", "two", "team"], mine: ["mind", "garden"] };
+  const GROUPS = { start: ["start"], physics: ["why", "motion", "light", "formulas", "cone", "four", "quanta"], know: ["life", "data", "net", "news"], bend: ["design", "world", "law", "power"], play: ["challenge", "predict", "secret", "two", "team"], mine: ["mind", "garden"] };
   for (const g in GROUPS) GROUPS[g] = GROUPS[g].filter(id => id === "start" || all[id]);
   const names = Object.values(GROUPS).flat(), panels = { ...all, start: extra.start(names.slice(1)) }, last2 = {};
   const tabs = names.map(id => h("button", { type: "button", role: "tab", id: "tab-" + id, "aria-controls": "panel-" + id, onclick: () => { tab(id); history.replaceState(null, "", "#" + id); speak(t.hello[id]); } }, t.tabs[id], h("small", {}, t.ages[id])));
-  const sheets = names.map(id => h("div", { role: "tabpanel", id: "panel-" + id, "aria-labelledby": "tab-" + id, className: "sheet" }, h("p", { className: "hello" }, t.hello[id]), panels[id]));
+  const sheets = names.map(id => h("div", { role: "tabpanel", id: "panel-" + id, "aria-labelledby": "tab-" + id, className: "sheet" }, h("p", { className: "hello" }, t.hello[id]), panels[id], extra.books(id)));
   const groups = Object.entries(GROUPS).map(([g, list]) => button(t.groups[g], () => tabs[names.indexOf(last2[g] ?? list[0])].click(), { "data-group": g }));
   function tab(id) {
     const group = Object.keys(GROUPS).find(g => GROUPS[g].includes(id));
@@ -496,7 +509,8 @@ export function start(lab, { lang, memory, speak, sound }) {
     const move = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
     if (move) { const open = tabs.filter(b => !b.hidden), next = open[(open.indexOf(document.activeElement) + move + open.length) % open.length]; next.focus(); next.click(); }
   } }, tabs);
-  lab.replaceChildren(h("nav", { className: "groups", "aria-label": u.menu }, groups), bar, ...sheets);
+  lab.replaceChildren(h("nav", { className: "groups", "aria-label": u.menu }, groups), bar, ...sheets, heard);
+  lab.oninput = lab.onclick = hear;
 
   let clock = 0, last = 0, alive = true;
   renew();

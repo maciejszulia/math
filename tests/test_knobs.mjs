@@ -187,3 +187,10 @@ for (const t of [T.pl, T.en]) {
   for (const k of KNOBS) assert.ok(t.knobs[k].name && t.knobs[k].say);
 }
 console.log(`ok   knobs: ${MISSIONS.length} missions, ${KINDS.length} kinds of universes`);
+
+// every tab has its literature: the cards in notes/, the games in books.js
+{
+  const { BOOKS } = await import("../site/knobs/books.js"), { T } = await import("../site/knobs/texts.js"), { existsSync } = await import("node:fs");
+  for (const tab of Object.keys(T.pl.tabs)) assert.ok(BOOKS[tab] || existsSync(new URL(`../site/knobs/notes/${tab}.json`, import.meta.url)), `no books: ${tab}`);
+  for (const [tab, list] of Object.entries(BOOKS)) { assert.ok(list.length >= 2 && T.pl.tabs[tab], tab); for (const [who, title, year, url] of list) assert.ok(who && title && year > 1600 && url.startsWith("https://"), title); }
+}
