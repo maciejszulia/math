@@ -1,0 +1,331 @@
+{
+  "lang": "pl",
+  "title": "Pokrętła Wszechświata w klasie",
+  "lead": "Gra dla klas 7–8 i liceum. Jedno ustawienie pokręteł, pięć drużyn i wspólny problem.",
+  "game": { "text": "Otwórz grę", "href": "/gra/#start" },
+  "author": { "name": "Maciej Szulia", "href": "https://github.com/maciejszulia" },
+  "license": "MIT",
+  "support": { "text": "Wsparcie projektu", "url": "https://maciejszulia.github.io/wallets/" },
+  "checked": "2027-01-02",
+  "before": [
+    {
+      "title": "Co jest potrzebne",
+      "text": "Wystarczą komputer nauczyciela, rzutnik, przeglądarka i wydrukowane karty."
+    },
+    {
+      "title": "Telefony",
+      "text": "Od 1 września 2026 r. uczniowie szkół podstawowych nie używają telefonów w szkole. Nauczyciel może się zgodzić, gdy telefon służy programowi nauczania. W liceum zasady określa statut szkoły.",
+      "source": { "text": "Ustawa z 3 lipca 2026 r. (Dz.U. 2026 poz. 1036)", "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1036/text.pdf" }
+    },
+    {
+      "title": "Która podstawa programowa",
+      "text": "W roku szkolnym 2026/2027 klasy VII i VIII uczą się według dotychczasowej podstawy z 2017 roku. Nowa podstawa weszła w klasach I i IV.",
+      "source": { "text": "Rozporządzenie z 11 marca 2026 r. (Dz.U. 2026 poz. 378)", "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/378/text.pdf" }
+    },
+    {
+      "title": "Prywatność",
+      "text": "Gra nie ma konta, reklam, rankingu ani czatu. Nic nie wychodzi z przeglądarki."
+    }
+  ],
+  "materials": [
+    { "title": "Plakat A3", "file": "promo/plakat-a3.pdf" },
+    { "title": "Ulotka A5, dwie strony", "file": "promo/ulotka-a5.pdf" },
+    { "title": "Prezentacja, dziesięć slajdów", "file": "promo/prezentacja.pdf" }
+  ],
+  "evidence_note": "Badania opisują średnie z wielu klas albo grup studentów. Żadne z nich nie badało tej gry. Pole „czytane” mówi, ile źródła przeczytaliśmy.",
+  "evidence": [
+    {
+      "id": "goals",
+      "title": "Wspólny cel i odpowiedzialność każdej osoby",
+      "idea": "Praca w grupie pomaga, gdy grupa ma cel, a każdy odpowiada za własną naukę. Przy jednym wspólnym produkcie bywa, że pracuje jedna lub dwie osoby.",
+      "in_game": "W zakładce Klasa pięć drużyn dostaje po jednej tajemnicy. Na koniec każdy uczeń sam zapisuje odpowiedź.",
+      "limits": "Przewagę dawała nagroda grupy oparta na nauce każdej osoby (mediana efektu 0,32). Bez tego efekt był bliski zera (0,07). Gra sama nie pilnuje, czy każdy się uczy.",
+      "sources": [
+        { "cite": "R. E. Slavin, Cooperative learning and academic achievement: why does groupwork work?, Anales de Psicología 30(3), 2014", "url": "https://doi.org/10.6018/analesps.30.3.201201", "read": "cały artykuł" },
+        { "cite": "D. W. Johnson, R. T. Johnson, An educational psychology success story, Educational Researcher 38(5), 2009", "url": "https://doi.org/10.3102/0013189X09339057", "read": "abstrakt" }
+      ]
+    },
+    {
+      "id": "jigsaw",
+      "title": "Układanka: każdy ma jeden kawałek",
+      "idea": "W układance Aronsona każda osoba uczy się jednej części i przekazuje ją reszcie. Nikt nie zna całości bez innych.",
+      "in_game": "Każda drużyna zna tylko jedną tajemnicę świata. Jedno ustawienie pokręteł musi spełnić wszystkie naraz.",
+      "limits": "Wyniki są nierówne. Przegląd 43 badań dał średnio g = 0,77, ale z bardzo dużym rozrzutem. Pięć losowych eksperymentów z szóstoklasistami dało efekt 0,00. Gra przypomina układankę, lecz nią nie jest: brak grup eksperckich.",
+      "sources": [
+        { "cite": "The Jigsaw Classroom, strona o metodzie E. Aronsona (książki z 1978 r. nie czytaliśmy)", "url": "https://www.jigsaw.org/", "read": "przegląd metody i pierwsze kroki" },
+        { "cite": "M. Cochon Drouet i in., The effects of the Jigsaw method, Frontiers in Psychology, 2023", "url": "https://doi.org/10.3389/fpsyg.2023.1216437", "read": "abstrakt i wybrane części" },
+        { "cite": "A. Stanczak i in., Do jigsaw classrooms improve learning outcomes?, Journal of Educational Psychology 114(6), 2022", "url": "https://hal.science/hal-03441734", "read": "abstrakt" }
+      ]
+    },
+    {
+      "id": "peer",
+      "title": "Najpierw sam, potem rozmowa",
+      "idea": "Uczeń wybiera odpowiedź sam, potem tłumaczy ją sąsiadowi i odpowiada drugi raz.",
+      "in_game": "Przed ruchem pokrętła każdy zapisuje przewidywanie. Potem drużyna ustala wspólne i dopiero wtedy sprawdza.",
+      "limits": "Dane Mazura pochodzą od studentów Harvardu. Rozmowa działa najlepiej, gdy dobrze odpowiada od 35 do 70 procent sali.",
+      "sources": [
+        { "cite": "C. H. Crouch, E. Mazur, Peer Instruction: Ten years of experience and results, American Journal of Physics 69, 2001", "url": "https://doi.org/10.1119/1.1374249", "read": "opis metody i wyniki" },
+        { "cite": "M. K. Smith i in., Why peer discussion improves student performance, Science 323, 2009", "url": "https://doi.org/10.1126/science.1165919", "read": "abstrakt" }
+      ]
+    },
+    {
+      "id": "zpd",
+      "title": "Strefa najbliższego rozwoju",
+      "idea": "Wygotski opisał zadania, których uczeń jeszcze sam nie zrobi, ale zrobi z pomocą dorosłego lub sprawniejszego kolegi.",
+      "in_game": "Podpowiedź pojawia się na prośbę. Drużyna mówi na głos, co zmieniła i dlaczego.",
+      "limits": "To pojęcie teoretyczne, nie pomiar. Nie ma dla niego jednej wielkości efektu.",
+      "sources": [
+        { "cite": "E. Filipiak, artykuł o strefie najbliższego rozwoju, Studia Pedagogiczne LXVIII, 2015 (dzieł Wygotskiego nie czytaliśmy)", "url": "https://journals.pan.pl//Content/109682/PDF/EWA%20FILIPIAK%20Studia%20pedagogiczne%202015%20LXVIII-13.pdf", "read": "początek artykułu" }
+      ]
+    },
+    {
+      "id": "retrieval",
+      "title": "Pytanie po przerwie",
+      "idea": "Przypominanie sobie z pamięci utrwala wiedzę lepiej niż ponowne czytanie, gdy sprawdzian przychodzi później.",
+      "in_game": "Po tygodniu nauczyciel zadaje jedno pytanie z lekcji. Uczniowie odpowiadają z pamięci, potem sprawdzają w grze.",
+      "limits": "Badanie dotyczyło studentów i krótkich tekstów. Po tygodniu pamiętali 56 zamiast 42 procent. Po pięciu minutach lepsze było ponowne czytanie.",
+      "sources": [
+        { "cite": "H. L. Roediger, J. D. Karpicke, Test-enhanced learning, Psychological Science 17(3), 2006", "url": "https://learninglab.psych.purdue.edu/downloads/2006/2006_Roediger_Karpicke_PsychSci.pdf", "read": "metoda i wyniki" },
+        { "cite": "National Academies, How People Learn II, 2018", "url": "https://doi.org/10.17226/24783", "read": "wnioski z rozdziałów 5, 6 i 8" },
+        { "cite": "J. Dunlosky i in., Improving students' learning with effective learning techniques, 2013", "url": "https://doi.org/10.1177/1529100612453266", "read": "abstrakt" }
+      ]
+    },
+    {
+      "id": "guidance",
+      "title": "Jedno pokrętło naraz i przykład na początek",
+      "idea": "Pamięć robocza mieści mało nowych informacji. Początkujący uczą się więcej, gdy dostają jasny przykład i prowadzące pytania.",
+      "in_game": "Nauczyciel pokazuje pierwszy przykład. Drużyny ruszają jednym pokrętłem naraz i zapisują liczby.",
+      "limits": "Samodzielne odkrywanie bez wsparcia wypadało gorzej niż jasne wyjaśnienie (d = −0,38). Odkrywanie z pomocą wypadało lepiej od innych metod (d = 0,30). Otwarta gra bez pytań nie wystarczy.",
+      "sources": [
+        { "cite": "R. E. Clark, P. A. Kirschner, J. Sweller, Putting students on the path to learning, American Educator, 2012", "url": "https://www.aft.org/sites/default/files/Clark.pdf", "read": "wybrane części artykułu" },
+        { "cite": "L. Alfieri i in., Does discovery-based instruction enhance learning?, Journal of Educational Psychology 103(1), 2011", "url": "https://doi.org/10.1037/a0021017", "read": "abstrakt i wybrane części" }
+      ]
+    },
+    {
+      "id": "active",
+      "title": "Uczeń coś robi, a nie tylko słucha",
+      "idea": "W analizie 225 badań aktywne zajęcia dawały lepsze wyniki egzaminów (o 0,47 odchylenia standardowego) i mniej niezaliczeń.",
+      "in_game": "Uczniowie przewidują, liczą, ustawiają pokrętła i porównują wynik z przewidywaniem.",
+      "limits": "Badania dotyczyły studiów ścisłych, nie szkół. Aktywność może być bardzo różna i sama zabawa nie wystarcza.",
+      "sources": [
+        { "cite": "S. Freeman i in., Active learning increases student performance in science, engineering, and mathematics, PNAS 111, 2014", "url": "https://doi.org/10.1073/pnas.1319030111", "read": "artykuł w PubMed Central" }
+      ]
+    },
+    {
+      "id": "feedback",
+      "title": "Informacja zwrotna z treścią",
+      "idea": "Informacja zwrotna pomaga najbardziej, gdy mówi, co poprawić i jak, a nie tylko czy wyszło.",
+      "in_game": "Gra od razu pokazuje liczby i lampki. Nauczyciel dopytuje: co się zmieniło i dlaczego?",
+      "limits": "Średni efekt w przeglądzie 435 badań to d = 0,48. Część efektów (17 procent) była ujemna. Sama lampka to mało informacji.",
+      "sources": [
+        { "cite": "J. Hattie, H. Timperley, The power of feedback, Review of Educational Research 77(1), 2007", "url": "https://doi.org/10.3102/003465430298487", "read": "abstrakt" },
+        { "cite": "B. Wisniewski, K. Zierer, J. Hattie, The power of feedback revisited, Frontiers in Psychology, 2020", "url": "https://doi.org/10.3389/fpsyg.2019.03087", "read": "abstrakt i wyniki" }
+      ]
+    },
+    {
+      "id": "autonomy",
+      "title": "Wybór, sprawczość i ciekawość",
+      "idea": "Motywacja wewnętrzna rośnie, gdy uczeń czuje, że wybiera, radzi sobie i należy do grupy.",
+      "in_game": "W zakładce Twoja moc uczeń sam wyznacza misję i daje kod innym. Nie ma rankingu.",
+      "limits": "Teoria opisuje warunki motywacji. Nie obiecuje lepszych ocen po jednej lekcji.",
+      "sources": [
+        { "cite": "R. M. Ryan, E. L. Deci, Self-determination theory, American Psychologist 55(1), 2000", "url": "https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf", "read": "wybrane strony" }
+      ]
+    },
+    {
+      "id": "eef",
+      "title": "Małe grupy: średnio plus pięć miesięcy",
+      "idea": "Brytyjska fundacja EEF szacuje, że nauka we współpracy daje średnio pięć dodatkowych miesięcy postępu. W szkołach średnich sześć.",
+      "in_game": "Grupy od trzech do pięciu osób, jeden wynik do osiągnięcia i jasne role.",
+      "limits": "EEF ocenia te dowody jako słabe. Same grupy nie wystarczą: zadanie i wsparcie muszą być przemyślane. Rywalizacja może odciągać od nauki.",
+      "sources": [
+        { "cite": "Education Endowment Foundation, Collaborative learning approaches (przegląd z lipca 2021 r.)", "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/collaborative-learning-approaches", "read": "cała strona" }
+      ]
+    }
+  ],
+  "roles": [
+    { "name": "Sternik", "job": "mówi, co ustawić, i rusza pokrętłem, gdy przyjdzie kolej drużyny" },
+    { "name": "Rachmistrz", "job": "prowadzi obliczenia i pokazuje je reszcie" },
+    { "name": "Pisarz", "job": "zapisuje przewidywanie i wynik na karcie" },
+    { "name": "Strażnik czasu", "job": "pilnuje zegara i tego, żeby każdy coś powiedział" },
+    { "name": "Rzecznik", "job": "opowiada wynik; nauczyciel losuje go na końcu, więc każdy musi być gotów" }
+  ],
+  "roles_note": "W mniejszej drużynie jedna osoba bierze dwie role.",
+  "class_game": {
+    "title": "Zagadka dla drużyn w zakładce Klasa",
+    "href": "/gra/#team",
+    "text": "Gotowa gra na pierwszą albo ostatnią lekcję. Jedno wspólne ustawienie pokręteł musi zapalić wszystkie lampki.",
+    "steps": [
+      "Prowadzący wybiera od trzech do pięciu drużyn i klika Losuj zagadkę.",
+      "Klika Wydrukuj karty. Każda drużyna dostaje kartę z jedną tajemnicą.",
+      "Drużyny nie pokazują kart. Mówią o tajemnicy własnymi słowami.",
+      "Klasa rusza jednym pokrętłem naraz na rzutniku, aż zapalą się wszystkie lampki.",
+      "Na koniec każdy sam pisze, które pokrętło zmieniło jego tajemnicę."
+    ]
+  },
+  "lessons": [
+    {
+      "id": "gravity",
+      "title": "Ciążenie: jedno pokrętło, inny skok",
+      "grade": "klasy 7–8",
+      "subject": "fizyka",
+      "goal": "Uczeń liczy siłę ciężkości i przewiduje, jak ciążenie zmienia skok.",
+      "curriculum": [
+        { "point": "II.16", "text": "opisuje spadek swobodny z przyspieszeniem niezależnym od masy ciała", "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/996/text.pdf" },
+        { "point": "II.17", "text": "stosuje związek między siłą ciężkości, masą i przyspieszeniem grawitacyjnym", "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/996/text.pdf" },
+        { "point": "I.8", "text": "rozpoznaje zależność rosnącą lub malejącą z tabeli", "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/996/text.pdf" }
+      ],
+      "prep": [
+        "Wydrukuj pięć kart z numerem drużyny i jej ustawieniem ciążenia.",
+        "Narysuj na tablicy tabelę: ciążenie, ciężar, przewidywany skok, skok w grze."
+      ],
+      "teams": [
+        { "name": "Drużyna 1", "task": "ciążenie × 0,25" },
+        { "name": "Drużyna 2", "task": "ciążenie × 0,5" },
+        { "name": "Drużyna 3", "task": "ciążenie × 1, nasz dom" },
+        { "name": "Drużyna 4", "task": "ciążenie × 2" },
+        { "name": "Drużyna 5", "task": "ciążenie × 4" }
+      ],
+      "steps": [
+        { "minutes": 5, "what": "Pytanie na tablicy: jak wysoko skoczysz przy dwa razy słabszym ciążeniu? Każdy zapisuje przewidywanie i powód." },
+        { "minutes": 5, "what": "Przykład: postać o masie 40 kg, g = 10 N/kg, więc F = m × g = 400 N. Na rzutniku skok 0,25 wzrostu." },
+        { "minutes": 10, "what": "Drużyny liczą ciężar dla swojego ciążenia i przewidują skok. Każda osoba ma zdanie, potem drużyna wybiera jedno." },
+        { "minutes": 10, "what": "Rzutnik: sternicy po kolei ustawiają pokrętło ciążenia. Klasa wypełnia tabelę i porównuje ją z przewidywaniami." },
+        { "minutes": 7, "what": "Zakładka Własny wzór: zmieńcie masę planety m na 3. Droga się nie zmienia. Tak samo jest ze spadaniem." },
+        { "minutes": 8, "what": "Pytania na koniec. Każdy odpowiada sam na kartce, potem rzecznicy opowiadają." }
+      ],
+      "exit": [
+        "Ciążenie rośnie dwa razy. Co dzieje się z ciężarem, a co ze skokiem?",
+        "Czy cięższy przedmiot spada szybciej bez oporów powietrza? Dlaczego?",
+        "Dla chętnych: pomnóż ciężar przez wysokość skoku w każdym wierszu. Co zauważasz?"
+      ],
+      "no_phone": "Lekcja działa z jednym komputerem i rzutnikiem. Uczniowie piszą na kartkach.",
+      "tab": "/gra/#world",
+      "extra": { "text": "Dla chętnych: zakładka Zaprojektuj świat. Dwa razy większa planeta daje dwa razy niższy skok. Gra przyjmuje gęstość Ziemi.", "href": "/gra/#design" }
+    },
+    {
+      "id": "machine",
+      "title": "Maszyna z liczbami: wzór, tabela, wykres",
+      "grade": "klasy 7–8",
+      "subject": "matematyka",
+      "goal": "Uczeń oblicza wartości wyrażenia, robi tabelę i rysuje oraz odczytuje wykres liniowy.",
+      "note": "Podstawa programowa nie wprowadza w szkole podstawowej pojęcia funkcji. Lekcja mówi o maszynie i wzorze.",
+      "curriculum": [
+        { "point": "III.2", "text": "oblicza wartości liczbowe wyrażeń algebraicznych", "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/996/text.pdf" },
+        { "point": "III.3", "text": "zapisuje zależności w postaci wyrażeń algebraicznych", "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/996/text.pdf" },
+        { "point": "X.3", "text": "rysuje w układzie współrzędnych punkty kratowe", "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/996/text.pdf" },
+        { "point": "XIII.1", "text": "interpretuje dane z tabel i wykresów, także w układzie współrzędnych", "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/996/text.pdf" },
+        { "point": "XIII.2", "text": "tworzy wykresy liniowe", "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/996/text.pdf" }
+      ],
+      "prep": [
+        "Przygotuj kartki w kratkę.",
+        "W grze otwórz zakładkę Własny wzór i kliknij Wykres."
+      ],
+      "teams": [
+        { "name": "Drużyny 1–5", "task": "każda wymyśla regułę y = a × x + b, z a i b od −3 do 3" },
+        { "name": "Wymiana", "task": "drużyna 1 oddaje tabelę drużynie 2, i tak dalej; piąta oddaje pierwszej" }
+      ],
+      "steps": [
+        { "minutes": 5, "what": "Maszyna na tablicy: 3 daje 7, a 5 daje 11. Każdy sam zgaduje regułę i sprawdza ją na liczbie 10." },
+        { "minutes": 7, "what": "Rzutnik, wykres: wpisz a*x+b, ustaw a = 2 i b = 1. Wspólnie odczytajcie kilka punktów z kratek." },
+        { "minutes": 10, "what": "Drużyny wymyślają tajną regułę, liczą tabelę dla x równego −2, 0 i 2 i rysują wykres." },
+        { "minutes": 15, "what": "Wymiana tabel. Drużyna zgaduje a i b, a potem sprawdza na rzutniku, czy wykres przechodzi przez jej punkty." },
+        { "minutes": 8, "what": "Pytania na koniec. Każdy odpowiada sam, potem rzecznicy porównują odpowiedzi." }
+      ],
+      "exit": [
+        "Co robi liczba b z wykresem? Co robi liczba a?",
+        "Maszyna daje y = 3 × x − 2. Jaki jest wynik dla x = −1?",
+        "Czy z jednego punktu da się odgadnąć regułę? Dlaczego?"
+      ],
+      "no_phone": "Lekcja działa z jednym komputerem i rzutnikiem. Tabele i wykresy powstają na papierze.",
+      "tab": "/gra/#law",
+      "extra": { "text": "Dla chętnych: zakładka Wyzwania. Gra sama dobiera zadanie i jego poziom.", "href": "/gra/#challenge" }
+    },
+    {
+      "id": "spectrum",
+      "title": "Orbity i czerwona linia wodoru",
+      "grade": "liceum",
+      "subject": "fizyka",
+      "goal": "Uczeń łączy prawo powszechnego ciążenia z ruchem po orbicie i oblicza długość fali linii wodoru.",
+      "note": "Gra liczy czerwoną linię wodoru (656 nm) modelem Bohra. Lampa w grze świeci więc jak wodór, a nie jak neon.",
+      "curriculum": [
+        { "point": "III.1", "text": "posługuje się prawem powszechnego ciążenia (zakres podstawowy)", "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1019/text.pdf" },
+        { "point": "III.2", "text": "wskazuje siłę grawitacji jako siłę dośrodkową (zakres podstawowy)", "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1019/text.pdf" },
+        { "point": "X.4", "text": "interpretuje linie widmowe jako przejścia między poziomami energii (zakres podstawowy)", "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1019/text.pdf" },
+        { "point": "IV.4 (rozszerzony)", "text": "oblicza prędkość na orbicie kołowej", "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1019/text.pdf" }
+      ],
+      "prep": [
+        "Wydrukuj karty drużyn i trzy wzory. Siła: F = G × M × m / r². Energia: E = −13,6 eV / n². Fala: λ = 1240 eV × nm / ΔE.",
+        "Sprawdź przed lekcją: prędkość 1,3 daje już napis o ucieczce, bo planeta wylatuje daleko. Prawdziwa ucieczka zaczyna się od około 1,41 (pierwiastek z 2)."
+      ],
+      "teams": [
+        { "name": "Drużyna 1", "task": "orbita: prędkość na starcie 0,8; elektron × 0,79" },
+        { "name": "Drużyna 2", "task": "orbita: prędkość 1; elektron × 1" },
+        { "name": "Drużyna 3", "task": "orbita: prędkość 1,5; elektron × 1,2" },
+        { "name": "Drużyna 4", "task": "orbita: masa planety m = 3; elektron × 1,4" },
+        { "name": "Drużyna 5", "task": "siła k * r zamiast grawitacji; elektron × 2" }
+      ],
+      "steps": [
+        { "minutes": 5, "what": "Pytanie: dlaczego Księżyc nie spada na Ziemię? Każdy zapisuje krótką odpowiedź." },
+        { "minutes": 5, "what": "Przykład: siła grawitacji jest siłą dośrodkową, więc v = pierwiastek z (G × M / r)." },
+        { "minutes": 12, "what": "Drużyny przewidują kształt drogi. Potem na rzutniku, w zakładce Własny wzór, wpisują G*M*m/r^2 albo k*r i ustawiają swoje wartości." },
+        { "minutes": 10, "what": "Każda drużyna liczy λ dla przejścia 3 → 2. Energia rośnie tyle razy, ile masa elektronu. Sprawdzenie w zakładce Pokrętła." },
+        { "minutes": 5, "what": "Wspólna tabela: które światło widzi oko, a które nie (od 380 do 750 nm)." },
+        { "minutes": 8, "what": "Pytania na koniec. Każdy odpowiada sam, potem rzecznicy opowiadają." }
+      ],
+      "exit": [
+        "Dlaczego masa planety nie zmienia jej orbity wokół dużej gwiazdy?",
+        "Masa elektronu rośnie dwa razy. Jak zmienia się długość fali linii wodoru?",
+        "Co mówi linia widmowa o poziomach energii w atomie?"
+      ],
+      "no_phone": "Wystarczy komputer nauczyciela z rzutnikiem. Obliczenia drużyny robią na kartkach.",
+      "tab": "/gra/#law",
+      "extra": { "text": "Dla chętnych: zakładka Światło i czas. Jak daleko można polecieć i wrócić w czasie T?", "href": "/gra/#cone/trip" }
+    },
+    {
+      "id": "cipher",
+      "title": "Klucz, szyfr i liczby pierwsze",
+      "grade": "liceum",
+      "subject": "informatyka",
+      "goal": "Uczeń szyfruje metodą Cezara, zapisuje liczby dwójkowo, sprawdza pierwszość i wyjaśnia rolę klucza.",
+      "curriculum": [
+        { "point": "I.2a (podstawowy)", "text": "bada pierwszość liczby i zamienia zapis między systemami pozycyjnymi", "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1019/text.pdf" },
+        { "point": "I.2b (podstawowy)", "text": "szyfruje tekst metodą Cezara", "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1019/text.pdf" },
+        { "point": "V.3 (podstawowy)", "text": "objaśnia rolę szyfrowania informacji", "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1019/text.pdf" },
+        { "point": "I+II.3f (rozszerzony)", "text": "zna szyfrowanie z kluczem publicznym", "url": "https://api.sejm.gov.pl/eli/acts/DU/2024/1019/text.pdf" }
+      ],
+      "prep": [
+        "Wydrukuj pięć kart z zadaniem, szyfrem i alfabetem od A do Z (26 liter).",
+        "Na tablicy napisz zaszyfrowane słowo FDHVDU (przesunięcie 3, hasło CAESAR)."
+      ],
+      "alphabet": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "cards": [
+        { "team": 1, "task": "Klucz: ile jedynek ma liczba 13 zapisana dwójkowo?", "cipher": "UDCHP", "key": 3, "answer": "RAZEM" },
+        { "team": 2, "task": "Klucz: najmniejszy dzielnik pierwszy liczby 91.", "cipher": "JGFAHTF", "key": 7, "answer": "CZYTAMY" },
+        { "team": 3, "task": "Klucz: liczba 1010 zapisana w systemie dwójkowym.", "cipher": "DY", "key": 10, "answer": "TO" },
+        { "team": 4, "task": "Klucz: ile jest liczb pierwszych od 1 do 20?", "cipher": "KW", "key": 8, "answer": "CO" },
+        { "team": 5, "task": "Klucz: mniejszy z dwóch czynników pierwszych liczby 143.", "cipher": "FVCJEP", "key": 11, "answer": "UKRYTE" }
+      ],
+      "teams": [
+        { "name": "Drużyny 1–5", "task": "każda oblicza swój klucz i odszyfrowuje jedno słowo z karty" },
+        { "name": "Cała klasa", "task": "z pięciu słów składa zdanie" }
+      ],
+      "steps": [
+        { "minutes": 5, "what": "Słowo FDHVDU na tablicy. Każdy sam próbuje je odczytać, potem klasa zdradza pomysły." },
+        { "minutes": 5, "what": "Przykład: przesunięcie o 3, alfabet w kółko, liczba 5 to dwójkowo 101." },
+        { "minutes": 14, "what": "Drużyny obliczają klucz i odszyfrowują swoje słowo. Rachmistrz tłumaczy obliczenie reszcie." },
+        { "minutes": 6, "what": "Rzecznicy czytają słowa. Klasa układa zdanie. Dlaczego Cezara łamie się w kilka minut?" },
+        { "minutes": 7, "what": "Rzutnik, zakładka Szyfry: wszechświat jest kluczem. Zaszyfrujcie hasło, zmieńcie pokrętło i spróbujcie odszyfrować." },
+        { "minutes": 8, "what": "Pytania na koniec. Każdy odpowiada sam na kartce." }
+      ],
+      "exit": [
+        "Ile kluczy ma szyfr Cezara z alfabetem 26 liter?",
+        "Dlaczego łatwo pomnożyć 53 × 61, a trudniej rozłożyć 3233?",
+        "Po co w szyfrze klucz, którego nie zna obcy?"
+      ],
+      "no_phone": "Wystarczą karty i jeden komputer z rzutnikiem. Szyfr z gry służy do zabawy, nie do prawdziwych haseł.",
+      "tab": "/gra/#secret",
+      "extra": { "text": "Dla chętnych: zakładka Wyzwania, zadania o liczbach i szyfrach.", "href": "/gra/#challenge" }
+    }
+  ]
+}

@@ -24,10 +24,12 @@ from PIL import Image  # noqa: E402
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from engine import ROOT, WORDS, kid, plate_cards, plates, slug  # noqa: E402
 
+EXTRA = (("play/", "Wydrukuj i baw się"), ("ages/", "Jak uczyć w jakim wieku"), ("school/", "Dla szkół"))  # pages in Polish only
 READY = [p for p in plates() if len([*(ROOT / f"media/{p}").glob("[0-9]*.webp")]) >= 2 * len(plate_cards(p))]  # the plates whose pictures are drawn
 SITE = ROOT / "site"
 MSC = json.loads((SITE / "msc.json").read_text("utf-8"))  # code: [English name, Polish name]
 REPO = "https://github.com/maciejszulia/math"
+WALLETS = "https://maciejszulia.github.io/wallets/"
 AUTHOR = "https://github.com/maciejszulia"
 CSP = ("default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; media-src 'self'; "
        "form-action 'self'; base-uri 'none'")
@@ -53,7 +55,7 @@ TEXT = {
         how=("Dotknij obrazka", "Zobacz i posłuchaj", "Zagraj i zapal lampkę"), film="Pokaż i opowiedz", repeat="Kaganek, powtórz",
         real="Zobacz to naprawdę", next="Co dalej?", formula="Dla dorosłych: wzór i źródła", field="Dział matematyki", source="Źródło",
         code="Kod gry", card="Karta ze wzorem", missing="Dla dorosłych: napisz na GitHubie, jakiego hasła brakuje",
-        foot=f'Autor: <a href="{AUTHOR}">Maciej Szulia</a>. <a href="{REPO}">Kod, plakaty i książka na GitHubie</a>. '
+        foot=f'Autor: <a href="{AUTHOR}">Maciej Szulia</a>. <a href="{REPO}">Kod, plakaty i książka na GitHubie</a>. Wsparcie projektu: <a href="{WALLETS}">adresy autora</a>. '
              f'<a href="{REPO}/blob/main/LICENSE">Licencja MIT</a>: każdy może kopiować, drukować i zmieniać te materiały.',
         foot2="To jest prywatna strona edukacyjna. Nie prowadzi jej żaden urząd. Strona nie ma reklam ani ciasteczek. "
               "Lampki z mapy pamięta tylko Twoja przeglądarka. Zdania czyta głos komputera.",
@@ -73,7 +75,7 @@ TEXT = {
         how=("Touch a picture", "Watch and listen", "Play and light a lamp"), film="Show and tell", repeat="Kaganek, say it again",
         real="See it for real", next="What next?", formula="For adults: the formula and the sources", field="Field of mathematics", source="Source",
         code="Code of the game", card="Card with the formula", missing="For adults: tell us on GitHub which question is missing",
-        foot=f'Author: <a href="{AUTHOR}">Maciej Szulia</a>. <a href="{REPO}">Code, posters and book on GitHub</a>. '
+        foot=f'Author: <a href="{AUTHOR}">Maciej Szulia</a>. <a href="{REPO}">Code, posters and book on GitHub</a>. Support the project: <a href="{WALLETS}">addresses of the author</a>. '
              f'<a href="{REPO}/blob/main/LICENSE">MIT licence</a>: everybody may copy, print and change these materials.',
         foot2="This is a private educational site. No government office runs it. The site has no advertisements and no cookies. "
               "Only your browser remembers the lamps on the map. A computer voice reads the sentences.",
@@ -95,7 +97,6 @@ COINS = {  # the public addresses of the author, https://maciejszulia.github.io/
     "Monero": "493H2Xxdv19KEGHGnQbzoUZQhEeN7hjsG1RzcwchP1BJd9DBEFeirNwEv1XdPyVDWcisQbrAWaGmwR5xWXtE2TvgCJNYT1K",
     "Bitcoin Cash": "qrsq4tt70qgepeej5yuut49uk04ljqptqsa8da9w4c",
 }
-WALLETS = "https://maciejszulia.github.io/wallets/"
 PLATE_NAMES = {"ai": ("Matematyka, na której stoi AI", "The mathematics AI stands on"),
                "toe": ("Teoria wszystkiego", "The theory of everything"), "transformer": ("Transformer", "The transformer")}
 esc = html.escape
@@ -156,16 +157,17 @@ class Site:
         return (f'<div class="bubble"><button class="lamp" aria-label="{self.t["repeat"]}"><img src="{self.to("icons/lamp.svg")}" '
                 f'alt="Kaganek"></button><p role="status">{text}</p></div>')
 
-    def write(self, path, title, description, body):
+    def write(self, path, title, description, body, polish_only=False):
         """body is a function that returns the content of <main>; it runs when the address of the page is known."""
         self.path, t, lang = path, self.t, self.lang
         other, flip = ("en", "en/") if lang == "pl" else ("pl", "")
         menu = [("", t["home"]), ("gra/", t["knobs"]), *((f"#{k}", v[1 + self.i]) for k, v in LANDS.items()), None, ("map/", t["map"]),
-                *((f"posters/{p}/", f'{t["posters"]}: {PLATE_NAMES[p][self.i]}') for p in READY), ("adults/", t["adults"])]
+                *((f"posters/{p}/", f'{t["posters"]}: {PLATE_NAMES[p][self.i]}') for p in READY), *(EXTRA if lang == "pl" else ()), ("adults/", t["adults"])]
         side = "".join("<hr>" if m is None else f'<a href="{self.link(m[0])}"{" aria-current=page" if m[0] == path else ""}>{esc(m[1])}</a>' for m in menu)
         full, address = title if path else f"Kaganek: {title}", self.url + self.start + path
         search_engines = (f'<link rel="canonical" href="{address}">\n<link rel="alternate" hreflang="{lang}" href="{address}">\n'
-                          f'<link rel="alternate" hreflang="{other}" href="{self.url + flip + path}">\n<meta property="og:url" content="{address}">\n') if self.url else ""
+                          + ("" if polish_only else f'<link rel="alternate" hreflang="{other}" href="{self.url + flip + path}">\n')
+                          + f'<meta property="og:url" content="{address}">\n') if self.url else ""
         target = self.out / self.start / path / "index.html"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(f"""<!DOCTYPE html>
@@ -190,7 +192,7 @@ class Site:
 <p>{t['slogan']}</p>
 {self.search('push') if path else '<span class="push"></span>'}
 <button class="box" id="voice" aria-pressed="true"><img src="{self.to('icons/speaker.svg')}" alt="">{t['voice']}</button>
-<a class="box" href="{self.to(flip + path) or './'}" hreflang="{other}" lang="{other}">{t['other']}</a>
+<a class="box" href="{self.to(flip + ("" if polish_only else path)) or './'}" hreflang="{other}" lang="{other}">{t['other']}</a>
 </header>
 <div class="frame">
 <nav class="side" aria-label="Menu">{side}<hr><a href="{REPO}">{t['book']}</a></nav>
@@ -327,6 +329,52 @@ class Site:
 <table><thead><tr><th>Code</th><th>Field</th><th>Entries</th></tr></thead><tbody>{rows}</tbody></table>
 {self.oil()}"""
 
+    def site_link(self, item, key="text"):
+        address = item.get("href") or item.get("url") or item["file"]
+        return f'<a href="{address if address.startswith("http") else self.to(address.lstrip("/"))}">{esc(item[key])}</a>'
+
+    def school(self):
+        """Lessons and materials for a class. ponytail: Polish only, add school.en.json when the English page comes."""
+        s, items = json.loads((SITE / "school.json").read_text("utf-8")), lambda tag, rows: f'<{tag} class="plain">' + "".join(f"<li>{r}</li>" for r in rows) + f"</{tag}>"
+        before = items("ul", [f'<b>{esc(b["title"])}.</b> {esc(b["text"])}' + (f' {self.site_link(b["source"])}' if "source" in b else "") for b in s["before"]])
+        lessons = ""
+        for lesson in s["lessons"]:
+            steps = "".join(f'<tr><td>{x["minutes"]} min</td><td>{esc(x["what"])}</td></tr>' for x in lesson["steps"])
+            cards = "".join(f'<tr><td>Drużyna {c["team"]}</td><td>{esc(c["task"])}</td><td>{c["cipher"]}</td></tr>' for c in lesson.get("cards", []))
+            answers = ", ".join(f'{c["team"]}: klucz {c["key"]}, {c["answer"]}' for c in lesson.get("cards", []))
+            lessons += f"""<details class="adults" id="{lesson['id']}"><summary>{esc(lesson['title'])} ({esc(lesson['subject'])}, {esc(lesson['grade'])})</summary>
+<p><b>Cel:</b> {esc(lesson['goal'])}</p>{f"<p>{esc(lesson['note'])}</p>" if "note" in lesson else ""}
+<h3>Przed lekcją</h3>{items("ul", map(esc, lesson["prep"]))}<h3>Drużyny</h3>{items("ul", [f"<b>{esc(x['name'])}:</b> {esc(x['task'])}" for x in lesson["teams"]])}
+{f"<table><thead><tr><th>Karta</th><th>Zadanie</th><th>Szyfr</th></tr></thead><tbody>{cards}</tbody></table><p>Dla nauczyciela: {answers}.</p>" if cards else ""}
+<h3>45 minut</h3><table><tbody>{steps}</tbody></table><h3>Pytania na koniec</h3>{items("ol", map(esc, lesson["exit"]))}
+<p>{esc(lesson['no_phone'])} <a href="{self.to(lesson['tab'].lstrip('/'))}">Otwórz tę zakładkę gry</a>.</p><p>{self.site_link(lesson['extra'])}</p>
+<h3>Podstawa programowa</h3>{items("ul", [f'<a href="{x["url"]}">{esc(x["point"])}</a>: {esc(x["text"])}' for x in lesson["curriculum"]])}</details>"""
+        proofs = "".join(f"""<details class="adults"><summary>{esc(e['title'])}</summary><p>{esc(e['idea'])}</p><p><b>W grze:</b> {esc(e['in_game'])}</p><p><b>Ograniczenia:</b> {esc(e['limits'])}</p>"""
+                         + items("ul", [f'{self.site_link(x, "cite")} (czytane: {esc(x["read"])})' for x in e["sources"]]) + "</details>" for e in s["evidence"])
+        game = s["class_game"]
+        return f"""<h1>{esc(s['title'])}</h1><p class="ask">{esc(s['lead'])}</p>
+<p class="links">{self.site_link(s['game'])}{"".join(self.site_link(m, "title") for m in s['materials'])}</p>
+<h2>{esc(game['title'])}</h2><p>{esc(game['text'])} {self.site_link({"href": game["href"], "text": "Otwórz zakładkę"})}.</p>{items("ol", map(esc, game["steps"]))}
+<h2>Cztery lekcje po 45 minut</h2>{lessons}
+<h2>Role w drużynie</h2>{items("ul", [f"<b>{esc(r['name'])}</b> {esc(r['job'])}" for r in s["roles"]])}<p>{esc(s['roles_note'])}</p>
+<h2>Zanim zaczniesz</h2>{before}
+<h2>Na jakich badaniach się opieramy</h2><p>{esc(s['evidence_note'])}</p>{proofs}
+<p>Sprawdzone {s['checked']}.</p>"""
+
+    def ages(self):
+        """What a child learns at which age, and what the way in which a network learns tells us. Polish only, as the page above."""
+        a, items = json.loads((SITE / "ages.json").read_text("utf-8")), lambda rows: '<ul class="plain">' + "".join(f"<li>{esc(r)}</li>" for r in rows) + "</ul>"
+        links = lambda urls: " ".join(f'<a href="{u}">[{i}]</a>' for i, u in enumerate([urls] if isinstance(urls, str) else urls, 1))
+        stages = "".join(f"""<section id="age-{s['id']}"><h2>{esc(s['pl']['name'])}</h2><p>{esc(s['pl']['learns'])}</p>{items(s['pl']['helps'])}
+<p><b>Ekran:</b> {esc(s['pl']['screen'])}</p><p><b>U nas:</b> {esc(s['pl']['here'])}</p><p>Źródła: {links(s['sources'])}</p></section>""" for s in a["stages"])
+        rows = "".join(f"<tr><td><b>{esc(x['pl']['name'])}</b></td><td>{esc(x['pl']['ai'])}</td><td>{esc(x['pl']['child'])}</td><td>{esc(x['pl']['limit'])} {links(x['source'])}</td></tr>" for x in a["lessons"])
+        c = a["carers"]["pl"]
+        places = "".join(f"<h3>{esc(c[k + 'Name'])}</h3>{items(c[k])}" for k in ("club", "school", "home"))
+        return f"""<h1>Jak uczyć w jakim wieku</h1><p>{esc(a['note']['pl'])}</p>{stages}
+<h2>Czego uczy nas to, jak uczy się AI</h2><table><thead><tr><th>Zasada</th><th>Sieć</th><th>Dziecko</th><th>Gdzie porównanie się kończy</th></tr></thead><tbody>{rows}</tbody></table>
+<h2>{esc(c['name'])}</h2>{items(c['gives'])}{places}<p>Źródła: {links(a['carers']['sources'])}</p>
+<p><a href="{self.to('play/')}">Wydrukuj i baw się</a>. <a href="{self.to('school/')}">Dla szkół: cztery lekcje</a>.</p>"""
+
     def posters(self, plate):
         """Every card of a plate as a question for a child, with its moving picture."""
         words = WORDS[self.lang]
@@ -362,6 +410,12 @@ class Site:
         self.write("gra/", t["knobs"], t["knobs_lead"], self.knobs)
         self.write("map/", t["map"], t["lead"], self.map)
         self.write("adults/", t["adults"], t["lead"], self.adults)
+        if self.lang == "pl":
+            pages = (lambda: f"<h1>Wydrukuj i baw się</h1>{self.bubble('Kolorowanki, puzzle, memory i karty dla niemowląt.')}<div id=\"play\"></div>", self.ages, self.school)
+            leads = ("Kolorowanki, puzzle, memory i karty dla niemowląt do druku. Za darmo, bez reklam.", "Co pomaga dziecku w wieku od 0 do 15 lat, ze źródłami.",
+                     "Cztery lekcje po 45 minut, gra dla pięciu drużyn, plakat, ulotka i prezentacja. Za darmo.")
+            for (path, title), body, lead in zip(EXTRA, pages, leads):
+                self.write(path, title, lead, body, polish_only=True)
         for plate in READY:
             self.write(f"posters/{plate}/", PLATE_NAMES[plate][self.i], t["lead"], lambda plate=plate: self.posters(plate))
         (self.out / f"search.{self.lang}.json").write_text(json.dumps(
@@ -376,9 +430,9 @@ def main():
     parser.add_argument("--url", default="")
     args = parser.parse_args()
     (args.out / "formulas").mkdir(parents=True, exist_ok=True)
-    for name in ("kit.js", "page.js", "search.js", "style.css"):
+    for name in ("kit.js", "page.js", "search.js", "style.css", "print.js", "print.css"):
         shutil.copyfile(SITE / name, args.out / name)
-    for name in ("games", "icons", "knobs", "thumbs", "voice"):
+    for name in ("games", "icons", "knobs", "promo", "thumbs", "voice"):
         shutil.copytree(SITE / name, args.out / name, dirs_exist_ok=True)
     for name, e in entries().items():
         formula(e["tex"], args.out / f"formulas/{name}.svg")

@@ -1,0 +1,239 @@
+{
+  "note": {
+    "pl": "Dzieci rozwijają się w różnym tempie. Etapy to orientacja, a nie norma ani diagnoza. Gdy coś niepokoi, porozmawiaj z lekarzem."
+  },
+  "stages": [
+    {
+      "id": "0-1",
+      "from": 0,
+      "to": 1,
+      "pl": {
+        "name": "0–1 rok",
+        "learns": "Dziecko uczy się patrzeć z bliska, sięgać i badać to, co je otacza. Uczy się w wymianie: wydaje dźwięk, a dorosły odpowiada.",
+        "helps": [
+          "Mów do dziecka i odpowiadaj na jego dźwięki oraz miny.",
+          "Czytaj i śpiewaj, nawet gdy dziecko nie rozumie jeszcze słów.",
+          "Przytulaj i baw się, gdy dziecko jest wypoczęte. Gdy się męczy, zrób przerwę."
+        ],
+        "screen": "Światowa Organizacja Zdrowia (WHO) nie zaleca ekranu dzieciom poniżej 1 roku.",
+        "here": "Karty dla niemowląt, które trzyma dorosły. Bez ekranu."
+      },
+      "sources": [
+        "https://www.cdc.gov/child-development/positive-parenting-tips/infants.html",
+        "https://developingchild.harvard.edu/key-concept/serve-and-return/",
+        "https://www.healthychildren.org/English/ages-stages/baby/Pages/Babys-Vision-Development.aspx",
+        "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more"
+      ]
+    },
+    {
+      "id": "1-3",
+      "from": 1,
+      "to": 3,
+      "pl": {
+        "name": "1–3 lata",
+        "learns": "Dziecko dużo się rusza i chce badać nowe rzeczy oraz ludzi. Naśladuje dorosłych i starsze dzieci. Coraz lepiej rozumie proste prośby.",
+        "helps": [
+          "Czytaj codziennie.",
+          "Proś o pokazanie przedmiotów i części ciała, a potem dopowiadaj słowa.",
+          "Bawcie się w dopasowywanie kształtów i w proste puzzle."
+        ],
+        "screen": "WHO nie zaleca ekranu rocznemu dziecku. Dla 2-latka i 3-latka to najwyżej 1 godzina dziennie; im mniej, tym lepiej.",
+        "here": "Wydrukowane puzzle z 4 dużych kawałków na sztywnym kartonie. Dorosły jest obok i pilnuje, żeby nic nie trafiło do buzi."
+      },
+      "sources": [
+        "https://stacks.cdc.gov/view/cdc/155272/cdc_155272_DS1.pdf",
+        "https://www.cdc.gov/child-development/positive-parenting-tips/toddlers-2-3-years.html",
+        "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more"
+      ]
+    },
+    {
+      "id": "3-6",
+      "from": 3,
+      "to": 6,
+      "pl": {
+        "name": "3–6 lat",
+        "learns": "Świat dziecka się poszerza: bada go i pyta o to, co widzi. Dużo uczy się w zabawie na niby i z innymi dziećmi.",
+        "helps": [
+          "Dalej czytaj dziecku i zabieraj je do biblioteki.",
+          "Zachęcaj do zabawy z innymi dziećmi i do dzielenia się.",
+          "Dołącz do zabawy na niby."
+        ],
+        "screen": "WHO dla 3–4 lat i amerykańskie CDC dla 3–5 lat: najwyżej 1 godzina dziennie. CDC radzi też, żeby telewizor nie stał w sypialni.",
+        "here": "Kolorowanki, puzzle z 4 albo 9 kawałków i memory. Gry na ekranie razem z dorosłym, krótko."
+      },
+      "sources": [
+        "https://www.cdc.gov/child-development/positive-parenting-tips/preschooler-3-5-years.html",
+        "https://www.cdc.gov/child-development/positive-parenting-tips/toddlers-2-3-years.html",
+        "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more"
+      ]
+    },
+    {
+      "id": "7-9",
+      "from": 7,
+      "to": 9,
+      "pl": {
+        "name": "7–9 lat",
+        "learns": "Umiejętności myślenia szybko się rozwijają. Dziecko coraz lepiej opisuje, co myśli i czuje. Ważne stają się przyjaźnie i praca w grupie.",
+        "helps": [
+          "Chwal to, co dziecko zrobiło, a nie to, jakie jest. Na przykład: „długo próbowałeś i wyszło”.",
+          "Czytajcie na zmianę: raz ty, raz dziecko.",
+          "Daj nowe wyzwania i pozwól szukać własnego rozwiązania."
+        ],
+        "screen": "Arkusz CDC z 2015 roku: najwyżej 1–2 godziny dziennie dobrych programów. Akademia Pediatrii (AAP) radzi chronić przed ekranem sen i posiłki.",
+        "here": "Gry z filmem i głosem, puzzle z 16 kawałków, doświadczenia z ramki „Zobacz to naprawdę”."
+      },
+      "sources": [
+        "https://stacks.cdc.gov/view/cdc/155268/cdc_155268_DS1.pdf",
+        "https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-policy-explained.aspx"
+      ]
+    },
+    {
+      "id": "9-12",
+      "from": 9,
+      "to": 12,
+      "pl": {
+        "name": "9–12 lat",
+        "learns": "Dziecko potrafi dłużej się skupić i lepiej widzi, jak myślą inni. Mocniej liczą się koledzy i koleżanki, rośnie też samodzielność.",
+        "helps": [
+          "Pomóż dziecku wyznaczyć własny cel i zaplanować drogę do niego.",
+          "Zachęcaj do codziennego czytania i rozmawiaj o tym, co przeczytało.",
+          "Zachęcaj do drużyny, koła zainteresowań albo wolontariatu."
+        ],
+        "screen": "Arkusz CDC z 2015 roku: najwyżej 1–2 godziny dziennie, bez telewizora w sypialni. AAP radzi ustalić wspólny plan korzystania z ekranów.",
+        "here": "Pokrętła Wszechświata, puzzle z 25 kawałków, misje i szyfry, pytania „co się stanie, jeśli”."
+      },
+      "sources": [
+        "https://stacks.cdc.gov/view/cdc/155269/cdc_155269_DS1.pdf",
+        "https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-policy-explained.aspx"
+      ]
+    },
+    {
+      "id": "12-15",
+      "from": 12,
+      "to": 15,
+      "pl": {
+        "name": "12–15 lat",
+        "learns": "Rośnie zdolność do złożonego myślenia i do mówienia o uczuciach. Nastolatek sam wybiera więcej: przyjaciół, zajęcia i sposób nauki.",
+        "helps": [
+          "Rozmawiaj szczerze i wprost, także o trudnych sprawach.",
+          "Słuchaj opinii nastolatka i pozwól mu wybrać, jak dojść do celu.",
+          "Interesuj się szkołą i tym, co go ciekawi."
+        ],
+        "screen": "Arkusz CDC z 2015 roku: najwyżej 1–2 godziny dziennie dobrych programów. Według AAP badania nie wskazują bezpiecznego wieku na własny smartfon.",
+        "here": "Własny wzór w Pokrętłach Wszechświata, plakaty ze wzorami, w tym o tym, jak uczy się AI."
+      },
+      "sources": [
+        "https://stacks.cdc.gov/view/cdc/155274/cdc_155274_DS1.pdf",
+        "https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-policy-explained.aspx"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "predict",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/25838378/",
+      "pl": {
+        "name": "Najpierw zgadnij, potem sprawdź",
+        "ai": "Model zgaduje odpowiedź i porównuje ją z właściwą. Potem trochę zmienia swoje liczby, żeby różnica była mniejsza.",
+        "child": "Niemowlęta w wieku 11 miesięcy dłużej badały przedmiot, który je zaskoczył, i lepiej się o nim uczyły. Pytaj: „jak myślisz, co się stanie?”.",
+        "limit": "To badanie laboratoryjne. Dziecko nie liczy różnicy jak komputer i uczy się także przez dotyk i ruch."
+      }
+    },
+    {
+      "id": "spacing",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+      "limitSource": "https://pubmed.ncbi.nlm.nih.gov/25583469/",
+      "pl": {
+        "name": "Po trochu, z przerwami",
+        "ai": "Sieć przegląda te same przykłady wiele razy, małymi porcjami.",
+        "child": "Nauka rozłożona w czasie zwykle zostaje w pamięci lepiej niż wszystko naraz. Badano to głównie na zapamiętywaniu słów.",
+        "limit": "Dziecko potrzebuje snu. Niemowlęta w wieku 6 i 12 miesięcy, które pospały po zabawie, lepiej pamiętały nowe czynności."
+      }
+    },
+    {
+      "id": "easy-first",
+      "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0036399",
+      "limitSource": "https://arxiv.org/abs/2101.10382",
+      "pl": {
+        "name": "Nie za łatwo i nie za trudno",
+        "ai": "Czasem inżynierowie podają przykłady od łatwych do trudnych. To może poprawić wynik nauki.",
+        "child": "Niemowlęta w wieku 7–8 miesięcy częściej odwracały wzrok od zdarzeń bardzo przewidywalnych i bardzo zaskakujących. Dawaj zadania trochę trudniejsze niż znane.",
+        "limit": "U modelu kolejność ustala człowiek albo program. Dziecko samo wybiera, na co patrzy, i może po prostu mieć dość."
+      }
+    },
+    {
+      "id": "variety",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/35577719/",
+      "pl": {
+        "name": "Różne przykłady",
+        "ai": "Model, który widział różne przykłady, zwykle lepiej radzi sobie z nowymi.",
+        "child": "Różnorodność utrudnia początek, ale pomaga potem w nowych sytuacjach. Pokaż psa dużego, małego, na żywo i na rysunku.",
+        "limit": "Model potrzebuje ogromnej liczby przykładów. Dziecko często uczy się z kilku."
+      }
+    },
+    {
+      "id": "check-new",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/26173288/",
+      "pl": {
+        "name": "Przypomnij z pamięci i spróbuj na nowym",
+        "ai": "Model sprawdza się na przykładach, których nie widział w czasie nauki.",
+        "child": "Odpowiadanie z pamięci pomaga uczniom bardziej niż samo czytanie od nowa. Zapytaj po zabawie: „pamiętasz, jak to działało?”.",
+        "limit": "Przegląd dotyczy głównie uczniów i studentów. To zabawa w pytania, a nie egzamin ani ocena dziecka."
+      }
+    },
+    {
+      "id": "attention",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/27133869/",
+      "pl": {
+        "name": "Patrzcie na to samo",
+        "ai": "Transformer liczy dla każdego słowa, na które inne słowa zwrócić więcej uwagi.",
+        "child": "Roczne dzieci dłużej skupiały się na zabawce, gdy opiekun też na nią patrzył. Odłóż telefon i oglądajcie to samo.",
+        "limit": "Uwaga w modelu to obliczenie na liczbach. Dziecku uwagę pomaga utrzymać bliski człowiek."
+      }
+    },
+    {
+      "id": "person",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/12861072/",
+      "pl": {
+        "name": "Żywy człowiek obok",
+        "ai": "Model językowy uczy się głównie z zapisanych tekstów.",
+        "child": "Dziewięciomiesięczne dzieci uczyły się dźwięków obcego języka od żywej osoby. Z samych nagrań, w tym wideo, się ich nie nauczyły.",
+        "limit": "Tu porównanie się kończy: dziecko potrzebuje bliskości, ruchu i snu, a model nie."
+      }
+    }
+  ],
+  "carers": {
+    "sources": [
+      "https://developingchild.harvard.edu/wp-content/uploads/2024/10/InBrief-The-Science-of-Resilience.pdf",
+      "https://developingchild.harvard.edu/key-concept/serve-and-return/",
+      "https://developingchild.harvard.edu/resources/report/three-principles-to-improve-outcomes-for-children-and-families/"
+    ],
+    "pl": {
+      "name": "Jeden stały, życzliwy dorosły",
+      "gives": [
+        "Dzieci, które dobrze sobie radzą mimo trudności, najczęściej mają przynajmniej jedną stałą, wspierającą relację z dorosłym.",
+        "Tym dorosłym nie musi być ktoś z rodziny. Może to być opiekun, wychowawca, nauczyciel albo inna bliska osoba.",
+        "Taka relacja daje odpowiedź na potrzeby dziecka, pomoc w trudnym zadaniu i ochronę.",
+        "Odpowiadanie na gesty i dźwięki dziecka, na zmianę, wzmacnia połączenia w jego mózgu."
+      ],
+      "clubName": "Świetlica",
+      "club": [
+        "Ten sam opiekun wita te same dzieci i pamięta, czym się zajmują.",
+        "Stały plan popołudnia i spokojne miejsce na naukę.",
+        "Wspólne gry, w których dziecko planuje i próbuje samo."
+      ],
+      "schoolName": "Szkoła",
+      "school": [
+        "Małe grupy i czas na rozmowę sam na sam.",
+        "Duże zadanie podzielone na małe kroki, z częstą informacją, co już wychodzi.",
+        "Wsparcie dla nauczycieli, żeby sami nie byli przeciążeni."
+      ],
+      "homeName": "Dom dziecka",
+      "home": [
+        "Stały wychowawca dla każdego dziecka i jak najmniej zmian opiekunów.",
+        "Przewidywalny dzień: pory posiłków, snu i zabawy.",
+        "Codzienny czas z jednym dorosłym: czytanie, rozmowa albo wspólna czynność."
+      ]
+    }
+  }
+}

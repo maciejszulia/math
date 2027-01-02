@@ -1,0 +1,56 @@
+/* Print styles for the poster, the leaflet and the slides. Colours follow site/style.css. */
+@font-face { font-family: Noto; src: url(../fonts/NotoSans-Regular.ttf); }
+@font-face { font-family: Noto; font-weight: 700; src: url(../fonts/NotoSans-Bold.ttf); }
+:root { --blue: #0052a5; --dark: #003d7a; --red: #d4213d; --ink: #1b2430; --gray: #556070; --line: #d3dae3; --paper: #f3f5f8; --yellow: #ffc933; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Noto, "Fira Sans", "Noto Sans", sans-serif; color: var(--ink); background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+a { color: var(--blue); text-decoration: none; }
+h1, h2, h3 { color: var(--dark); line-height: 1.08; }
+img { display: block; width: 100%; height: auto; }
+.page { width: var(--w); height: var(--h); overflow: hidden; break-after: page; display: flex; flex-direction: column; position: relative; }
+.page:last-child { break-after: auto; }
+.bar { background: var(--blue); color: #fff; font-weight: 700; border-bottom: 2mm solid var(--red); }
+.bar a { color: #fff; }
+.red { color: var(--red); }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+figcaption { font-weight: 700; text-align: center; background: var(--paper); border: 1px solid var(--line); }
+.foot { margin-top: auto; display: flex; gap: 6mm; align-items: center; }
+.foot img.qr { flex: none; }
+.small { color: var(--gray); }
+ol, ul { padding-left: 1.3em; }
+li { margin-bottom: 0.35em; }
+
+/* poster, A3 */
+.poster { --w: 297mm; --h: 420mm; }
+.poster .bar { font-size: 26pt; padding: 7mm 16mm; }
+.poster main { flex: 1; display: flex; flex-direction: column; padding: 9mm 16mm 10mm; gap: 6mm; }
+.poster h1 { font-size: 92pt; line-height: 1.04; }
+.poster figcaption { font-size: 26pt; padding: 2mm; }
+.poster .lead { font-size: 30pt; line-height: 1.3; }
+.poster .foot img.qr { width: 62mm; }
+.poster .url { font-size: 31pt; font-weight: 700; }
+.poster .small { font-size: 15pt; margin-top: 3mm; }
+
+/* leaflet, A5, two sides */
+.leaflet { --w: 148mm; --h: 210mm; font-size: 10.5pt; line-height: 1.38; }
+.leaflet .bar { font-size: 11pt; padding: 3mm 9mm; }
+.leaflet main { flex: 1; display: flex; flex-direction: column; padding: 6mm 9mm 7mm; gap: 3.5mm; }
+.leaflet h1 { font-size: 27pt; }
+.leaflet h2 { font-size: 13pt; }
+.leaflet figcaption { font-size: 10pt; padding: 1mm; }
+.leaflet .foot img.qr { width: 34mm; }
+.leaflet .url { font-size: 13pt; font-weight: 700; }
+.leaflet .small { font-size: 8pt; line-height: 1.35; }
+
+/* slides, 16:9 */
+.slide { --w: 297mm; --h: 167mm; font-size: 20pt; line-height: 1.35; }
+.slide .bar { font-size: 13pt; padding: 3mm 14mm; display: flex; justify-content: space-between; }
+.slide main { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10mm; padding: 9mm 14mm; align-items: center; }
+.slide main.wide { grid-template-columns: 1fr; align-content: center; }
+.slide h1 { font-size: 44pt; }
+.slide h2 { font-size: 34pt; margin-bottom: 6mm; }
+.slide .pic { max-height: 103mm; width: auto; max-width: 100%; margin: 0 auto; }
+.slide .pair img { max-height: 95mm; object-fit: contain; }
+.slide figcaption { font-size: 16pt; padding: 1.5mm; }
+.slide .small { font-size: 12pt; margin-top: 5mm; }
+.slide img.qr { width: 80mm; margin: 0 auto; }

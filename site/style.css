@@ -105,6 +105,9 @@ main > h2 { margin-top: 28px; }
 .real p { margin: 0; }
 .adults { padding: 12px 16px; background: var(--paper); font-size: 17px; }
 .adults summary { min-height: 32px; font-weight: 600; cursor: pointer; }
+.plain { margin: 8px 0; padding-left: 28px; list-style: revert; }
+.adults + .adults { margin-top: 8px; }
+.adults table { background: #fff; }
 .adults img { display: block; max-width: 100%; height: auto; margin: 16px 0; }
 
 .map { margin-top: 16px; overflow-x: auto; background: #0b2447; }
@@ -170,8 +173,14 @@ footer p { margin: 4px 0; }
 a.chip { display: inline-flex; align-items: center; text-decoration: none; }
 .album a { display: block; background: #fff; border: 2px solid var(--line); text-decoration: none; }
 .album a:hover { border-color: var(--blue); }
+.bars { display: flex; align-items: end; gap: 4px; height: 96px; } .bars i { flex: 0 1 14px; background: var(--blue); }
+.formula { margin: 14px 0 4px; font-size: 32px; font-weight: 700; overflow-wrap: anywhere; }
+.deeper { margin: 14px 0; padding: 4px 14px; border-left: 4px solid var(--blue); background: #f3f6fc; }
+.ages { align-items: center; } .ages .chip[aria-pressed=true] { background: var(--blue); color: #fff; }
+.books { margin: 6px 0; padding-left: 20px; } .books li { margin: 4px 0; }
 .letters, .lamps { margin: 8px 0; padding: 0; list-style: none; }
-.letters b { display: inline-block; min-width: 84px; font-size: 26px; }
+.letters li { display: grid; grid-template-columns: minmax(84px, max-content) minmax(0, 1fr); align-items: baseline; }
+.letters b { padding-right: 8px; font-size: 26px; }
 .lamps li { margin: 6px 0; padding: 8px 12px; background: #fff; border-left: 14px solid var(--line); }
 .lamps li.on { border-color: var(--yellow); background: #fff3c4; font-weight: 700; }
 .check { display: flex; align-items: center; gap: 10px; min-height: 44px; }
@@ -244,6 +253,9 @@ a.chip { display: inline-flex; align-items: center; text-decoration: none; }
 .maker legend { font-weight: 700; }
 .chain li { padding: 10px 0; border-bottom: 1px solid var(--line); }
 .fields { display: flex; flex-wrap: wrap; gap: 8px; }
+.strip { flex-wrap: nowrap; overflow-x: auto; margin-bottom: 8px; padding-bottom: 6px; scrollbar-width: thin; scroll-snap-type: x proximity; } /* one row, so the picture stays on the screen */
+.strip .chip { flex: none; scroll-snap-align: start; max-width: 84%; }
+.verdict .ages { margin-bottom: 8px; }
 .chip { min-height: 44px; padding: 4px 14px; background: #fff; border: 2px solid var(--blue); border-radius: 22px; color: var(--blue); font-weight: 600; }
 .chip.full { background: var(--blue); color: #fff; }
 .quantum { max-width: 900px; padding: 16px 20px; border: 3px solid var(--ink); font-size: 20px; }
@@ -256,7 +268,8 @@ a.chip { display: inline-flex; align-items: center; text-decoration: none; }
   .banner { flex-direction: column; align-items: stretch; gap: 0; }
   .banner img { width: 100%; max-height: 220px; object-fit: cover; }
   .banner span { padding: 12px; }
-  .tabs button { flex: 1 1 auto; padding: 6px 10px; font-size: 16px; }
+  .tabs { flex-wrap: nowrap; overflow-x: auto; }
+  .tabs button { flex: none; padding: 6px 10px; font-size: 16px; }
   .dial { grid-template-columns: 48px minmax(0, 1fr) 48px; grid-template-areas: "name name out" "less bar more"; }
   .dial .name { grid-area: name; }
   .dial output { grid-area: out; white-space: nowrap; }

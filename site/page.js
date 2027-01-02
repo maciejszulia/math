@@ -112,7 +112,8 @@ function open(film) {
   button();
   lamps();
   const cover = $(".cover");
-  const lab = $("#lab");
+  const lab = $("#lab"), paper = $("#play");
+  if (paper) import(new URL("print.js", base)).then(m => { if (paper.isConnected) game = m.start(paper, { lang: lang() }); });
   if (lab) import(new URL("knobs/lab.js", base)).then(m => { if (lab.isConnected) game = m.start(lab, { lang: lang(), memory, speak, sound: name => { if (loud) play(name); } }); });
   if (cover) { cover.onclick = () => begin(cover.parentElement); if (film) cover.onclick(); }
 }

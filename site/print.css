@@ -1,0 +1,41 @@
+/* Print and play. print.js links this file; style.css gives the buttons. */
+.kg-print .tool[aria-pressed=true] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.kg-print select { min-height: 40px; font: inherit; border: 2px solid var(--gray); background: #fff; }
+.kg-notes { margin: 12px 0; padding: 12px 16px; background: var(--paper); font-size: 17px; }
+.kg-notes li { padding: 2px 0; }
+.kg-goal { font-size: 21px; }
+.kg-status { min-height: 32px; margin: 8px 0; font-size: 22px; font-weight: 600; }
+.kg-sheets { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px; margin-top: 16px; }
+.kg-sheet { display: flex; flex-direction: column; gap: 6px; margin: 0; padding: 10px; border: 1px solid var(--line); background: #fff; text-align: center; }
+.kg-sheet h2, .kg-sheet figcaption p { margin: 0; }
+.kg-sheet canvas { display: block; width: 100%; height: auto; }
+.kg-sheet figcaption { margin-top: auto; }
+.kg-sheet figcaption a { color: var(--gray); font-size: 14px; }
+.kg-board { display: block; width: 100%; max-width: 620px; height: auto; border: 2px solid var(--line); touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; }
+.kg-board.kg-wide { max-width: calc((100vh - 60px) * 2.15); }
+.kg-memory { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; max-width: 760px; }
+.kg-card { display: grid; place-items: center; aspect-ratio: 15 / 13; padding: 4px; background: var(--yellow); border: 3px solid var(--ink); font-size: 40px; font-weight: 700; }
+.kg-card.kg-open { background: #fff; border-color: var(--blue); }
+.kg-card b { font-size: 24px; overflow-wrap: anywhere; }
+.kg-card canvas { width: 100%; height: auto; }
+.kg-cut { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.kg-cut > div { display: grid; place-items: center; aspect-ratio: 1; padding: 6px; border: 1px dashed var(--ink); }
+.kg-cut b { font-size: 18px; }
+
+@page { size: A4 portrait; margin: 10mm; }
+@media print {
+  /* Only the sheets go to paper: everything else of the site is hidden, and the boxes around them become plain. */
+  body :not(.kg-print, .kg-print *, :has(.kg-print)), .kg-print .kg-screen, .kg-print .kg-status { display: none !important; }
+  body, body :has(.kg-print), .kg-print, .kg-body { display: block !important; width: auto !important; max-width: none !important; margin: 0 !important; padding: 0 !important; background: #fff !important; }
+  .kg-sheets { display: block; margin: 0; }
+  .kg-sheet { justify-content: center; gap: 8mm; box-sizing: border-box; width: 190mm; height: 272mm; margin: 0 auto; padding: 0; border: 0; overflow: hidden; break-inside: avoid; break-after: page; }
+  .kg-sheet:last-child { break-after: auto; }
+  .kg-sheet h2 { font-size: 30pt; }
+  .kg-sheet figcaption { margin: 0; font-size: 16pt; }
+  .kg-sheet figcaption a { color: #555; font-size: 10pt; text-decoration: none; }
+  .kg-sheet canvas { width: 190mm; height: auto; }
+  .kg-cut { width: 189mm; }
+  .kg-cut > div { height: 63mm; box-sizing: border-box; }
+  .kg-cut canvas { width: 55mm; }
+  .kg-cut b { font-size: 24pt; }
+}
