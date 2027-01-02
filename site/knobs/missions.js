@@ -43,6 +43,6 @@ export const THINGS = ["jump", "star", "planet", "neon", "bricks"];
 const seenLine = w => !w.relativistic && w.line >= 380 && w.line <= 750;
 const SAME = {
   jump: (a, b) => Math.abs(Math.log(a.jump / b.jump)) < 0.1, star: (a, b) => a.star === b.star, planet: (a, b) => a.planet === b.planet,
-  neon: (a, b) => seenLine(a) === seenLine(b) && (!seenLine(a) || Math.abs(a.line - b.line) <= 12), bricks: (a, b) => a.elements === b.elements,
+  neon: (a, b) => seenLine(a) === seenLine(b) && (!seenLine(a) || Math.abs(a.line - b.line) <= 12), bricks: (a, b) => Math.abs(a.elements - b.elements) <= 4,
 };
 export const agrees = (w, goal, mask) => THINGS.every((name, i) => !(mask >> i & 1) || SAME[name](w, goal));

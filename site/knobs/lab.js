@@ -1,10 +1,11 @@
-// The page /knobs/: the laboratory of universes. page.js calls start(); everything that the child makes stays in the browser.
+// The page /gra/: the laboratory of universes. page.js calls start(); everything that the child makes stays in the browser.
 import { Pen, W, H, WHITE, INK, GRAY, LINE, BLUE, ORANGE, GREEN, PINK, YELLOW, tint, clamp } from "../kit.js";
 import { HOME, KINDS, KNOBS, colour, kind, world } from "./physics.js";
 import { LONGEST, Mistake, parse } from "./formula.js";
 import { ALPHABET, REACH, born, cipher, decode, encode, factors, flight, machine, taps } from "./codes.js";
 import { LAWS, MISSIONS, START, broken, fly } from "./missions.js";
 import { Hero, drawWorld } from "./scene.js";
+import { rooms } from "./rooms.js";
 import { T } from "./texts.js";
 
 const SITE = new URL("../", import.meta.url), TERMS = ["paths", "gravity", "light", "matter", "higgs", "mass", "rest", "missing"];
@@ -31,6 +32,11 @@ export function start(lab, { lang, memory, speak, sound }) {
     album: Object.fromEntries(Object.entries(old.album ?? {}).filter(([k, s]) => KINDS.includes(k) && isSteps(s))),
     thoughts: (Array.isArray(old.thoughts) ? old.thoughts : []).filter(x => x && ["ask", "think", "why", "change"].every(k => typeof x[k] === "string")),
   };
+  const small = x => Number.isInteger(x) && x >= 0 && x < 100 ? x : 0, text = x => typeof x === "string" ? x.slice(0, 120) : "", level = old.skill ?? {};
+  Object.assign(my, {
+    rooms: words(old.rooms), did: words(old.did), designs: (Array.isArray(old.designs) ? old.designs : []).filter(d => d && Array.isArray(d.values) && Array.isArray(d.things)).slice(0, 30).map(d => ({ ...d, name: text(d.name) })), made: words(old.made), joint: words(old.joint), rules: words(old.rules), goal: text(old.goal), own: text(old.own), power: old.power === true, right: Number.isInteger(old.right) ? old.right : 0,
+    look: Object.fromEntries(["skin", "hair", "style", "shirt"].map(k => [k, small(old.look?.[k])])), skill: { level: clamp(small(level.level), 1, 10), tries: small(level.tries), recent: words(level.recent) },
+  });
   const keep = () => memory.set("knobs", my), once = (list, value) => { if (list.includes(value)) return false; list.push(value); keep(); return true; };
 
   // ---------------------------------------------------------------- small pieces of the page
@@ -127,15 +133,19 @@ export function start(lab, { lang, memory, speak, sound }) {
     myth.replaceChildren(...m ? [h("b", {}, `${u.myth} (${m[lang].who}): `), m[lang].myth] : []);
     for (const b of terms.querySelectorAll("button")) b.classList.toggle("now", b.dataset.term === TERM_OF[name]);
   }
+  const rows = w => {
+    const size = w.atom * 0.106;
+    return [
+      [u.jump, `${big(w.jump)} ${u.heights}`], [u.sunlife, w.star === "shines" || w.star === "wild" ? `${big(w.life)} ${u.years}` : u.noSun], [u.bricks, String(w.elements)],
+      [u.lamp, w.relativistic ? "?" : colour(w.line) ? `${Math.round(w.line)} nm` : u.unseenLight], [u.atom, w.relativistic ? "?" : size < 1000 ? `${big(size)} nm` : size < 1e6 ? `${big(size / 1e3)} µm` : `${big(size / 1e6)} mm`],
+    ];
+  };
   function renew() {
     w = world(factors(my.steps));
-    const k = kind(w), size = w.atom * 0.106, text = t.kinds[k];
+    const k = kind(w), text = t.kinds[k];
     title.textContent = text.name;
     if (story.textContent !== text.say) story.textContent = text.say;
-    facts2(facts, [
-      [u.jump, `${big(w.jump)} ${u.heights}`], [u.sunlife, w.star === "shines" || w.star === "wild" ? `${big(w.life)} ${u.years}` : u.noSun], [u.bricks, String(w.elements)],
-      [u.lamp, w.relativistic ? "?" : colour(w.line) ? `${big(w.line)} nm` : u.unseenLight], [u.atom, w.relativistic ? "?" : size < 1000 ? `${big(size)} nm` : size < 1e6 ? `${big(size / 1e3)} µm` : `${big(size / 1e6)} mm`],
-    ]);
+    facts2(facts, rows(w));
     facts2(three, [["α = e² / (4πε₀ħc)", `1 / ${big(1 / w.alpha)}`], ["α_G = G·m_p² / (ħc)".replace("·", " "), big(w.alphaG)], ["β = mₑ / m_p", `1 / ${big(1 / w.beta)}`]]);
     code.textContent = encode("W", my.steps);
     undo.disabled = !history.length;
@@ -362,7 +372,7 @@ export function start(lab, { lang, memory, speak, sound }) {
   function load(text) { // a code from the other person or from the link
     const found = decode(text);
     if (!found) return false;
-    if (found.kind === "W") { missions.choose("mend"); visit(found.values, true); tab("world"); if (broken(w)) speak(u.loaded); } else { target = found.values; solved = 0; setWave([1, 1, 0]); twoSay.textContent = u.waveGuess; speak(u.waveGuess); }
+    if (found.kind === "D") { extra.open(found.values); tab("design"); } else if (found.kind === "M") { extra.give(found.values); tab("power"); speak(u.givenAsk); } else if (found.kind === "W") { missions.choose("mend"); visit(found.values, true); tab("world"); if (broken(w)) speak(u.loaded); } else { target = found.values; solved = 0; setWave([1, 1, 0]); twoSay.textContent = u.waveGuess; speak(u.waveGuess); }
     return true;
   }
   const twoTab = [
@@ -433,7 +443,7 @@ export function start(lab, { lang, memory, speak, sound }) {
   const gardenSay = h("p", { role: "status" }), flowersCount = h("p", { className: "count" });
   const grown = () => [
     ...Object.keys(my.album).map(k => [ORANGE, t.kinds[k].name]), ...my.done.filter(id => t.missions[id]).map(id => [PINK, t.missions[id].ask]), ...my.links.map(i => [BLUE, `${u.riddle} ${+i + 1}`]), ...my.waves.map(() => [GREEN, u.waveName]),
-    ...my.thoughts.map(x => ["#8a63d2", x.think]), ...my.seen.map(id => [YELLOW, quanta.quanta.find(q => q.id === id)?.[lang].fact ?? ""]),
+    ...my.thoughts.map(x => ["#8a63d2", x.think]), ...my.rooms.filter(id => extra.names[id]).map(id => [BLUE, extra.names[id]]), ...my.did.map(() => [GREEN, u.did]), ...my.made.map(code => [PINK, code]), ...my.designs.map(d => [PINK, d.name || t.tabs.design]), ...my.joint.map(code => [ORANGE, code]), ...Array.from({ length: Math.min(my.right, 200) }, () => [GREEN, u.good]), ...my.seen.map(id => [YELLOW, quanta.quanta.find(q => q.id === id)?.[lang].fact ?? ""]),
   ];
   const spot = (i, n) => { const r = Math.sqrt((i + 0.5) / Math.max(n, 24)), a = i * 2.39996; return [300 + 275 * r * Math.cos(a), 400 + 92 * r * Math.sin(a)]; };
   let meadow = [];
@@ -452,29 +462,40 @@ export function start(lab, { lang, memory, speak, sound }) {
       for (let k = 0; k < petals; k++) { const a = k / petals * 2 * Math.PI + i; p.circle(x + sway + size * 0.5 * Math.cos(a), top + size * 0.5 * Math.sin(a), size * 0.34, { fill: color }); }
       p.circle(x + sway, top, size * 0.3, { fill: color === YELLOW ? ORANGE : YELLOW });
     });
-    p.blob(300 + (calm ? 0 : 210 * Math.sin(time * 0.15)), 268, 26, { fill: ORANGE, t: time, mood: "happy" });
+    p.human(300 + (calm ? 0 : 190 * Math.sin(time * 0.15)), 318, 24, { t: time, mood: "happy" });
     p.lamp(70, 300, 70, { t: time });
   }, p => {
     const near = meadow.map((f, i) => { const [x, y] = spot(i, meadow.length); return [Math.hypot(p.x - x, p.y - y + 24), f[1]]; }).sort((a, b) => a[0] - b[0])[0];
     if (near?.[0] < 45 && near[1]) { sound("pop"); gardenSay.textContent = `${u.plant} ${near[1]}`; speak(near[1]); }
   });
   const grow = () => { meadow = grown(); flowersCount.textContent = fill(u.flowers, { n: meadow.length }); gardenSay.textContent = meadow.length > 1 ? u.you : u.empty; };
-  const gardenTab = [h("div", { className: "wide" }, gardenStage), flowersCount, gardenSay];
+  const extra = rooms({ h, t, u, lang, my, keep, once, button, listen, dial, stage, rows, sig, fill, calm, speak, sound, win, site: SITE });
+  const gardenTab = [h("div", { className: "wide" }, gardenStage), flowersCount, gardenSay, extra.paradise];
 
   // ---------------------------------------------------------------- the tabs
-  const panels = { world: worldTab, law: lawTab, secret: secretTab, two: twoTab, quanta: quantaTab, mind: mindTab, garden: gardenTab }, names = Object.keys(panels);
-  const tabs = names.map(id => h("button", { type: "button", role: "tab", id: "tab-" + id, "aria-controls": "panel-" + id, onclick: () => { tab(id); speak(t.hello[id]); } }, t.tabs[id], h("small", {}, t.ages[id])));
+  const all = { ...extra.panels, world: worldTab, law: lawTab, secret: secretTab, two: twoTab, quanta: quantaTab, mind: mindTab, garden: gardenTab };
+  const GROUPS = { start: ["start"], know: ["life", "formulas", "data", "cone", "four", "net", "quanta"], bend: ["design", "world", "law", "power"], play: ["challenge", "secret", "two", "team"], mine: ["mind", "garden"] };
+  for (const g in GROUPS) GROUPS[g] = GROUPS[g].filter(id => id === "start" || all[id]);
+  const names = Object.values(GROUPS).flat(), panels = { ...all, start: extra.start(names.slice(1)) }, last2 = {};
+  const tabs = names.map(id => h("button", { type: "button", role: "tab", id: "tab-" + id, "aria-controls": "panel-" + id, onclick: () => { tab(id); history.replaceState(null, "", "#" + id); speak(t.hello[id]); } }, t.tabs[id], h("small", {}, t.ages[id])));
   const sheets = names.map(id => h("div", { role: "tabpanel", id: "panel-" + id, "aria-labelledby": "tab-" + id, className: "sheet" }, h("p", { className: "hello" }, t.hello[id]), panels[id]));
+  const groups = Object.entries(GROUPS).map(([g, list]) => button(t.groups[g], () => tabs[names.indexOf(last2[g] ?? list[0])].click(), { "data-group": g }));
   function tab(id) {
+    const group = Object.keys(GROUPS).find(g => GROUPS[g].includes(id));
+    last2[group] = id;
+    extra.quiet();
+    groups.forEach(b => b.setAttribute("aria-pressed", String(b.dataset.group === group)));
+    tabs.forEach((b, i) => { b.hidden = !GROUPS[group].includes(names[i]); });
+    bar.hidden = GROUPS[group].length < 2;
     names.forEach((n, i) => { tabs[i].setAttribute("aria-selected", n === id); tabs[i].tabIndex = n === id ? 0 : -1; sheets[i].hidden = n !== id; });
     if (id === "garden") grow();
     if (id === "secret") film = { path: flight(my.steps, 8).path, text: "" };
   }
   const bar = h("div", { className: "tabs", role: "tablist", "aria-label": u.menu, onkeydown: e => {
     const move = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
-    if (move) { const next = tabs[(tabs.indexOf(document.activeElement) + move + tabs.length) % tabs.length]; next.focus(); next.click(); }
+    if (move) { const open = tabs.filter(b => !b.hidden), next = open[(open.indexOf(document.activeElement) + move + open.length) % open.length]; next.focus(); next.click(); }
   } }, tabs);
-  lab.replaceChildren(bar, ...sheets);
+  lab.replaceChildren(h("nav", { className: "groups", "aria-label": u.menu }, groups), bar, ...sheets);
 
   let clock = 0, last = 0, alive = true;
   renew();
@@ -483,11 +504,19 @@ export function start(lab, { lang, memory, speak, sound }) {
   lawSay.append(typed);
   chain();
   thoughts();
-  tab("world");
-  load(location.hash.slice(1));
-  const hash = () => load(location.hash.slice(1));
+  tab("start");
+  extra.paint(Pen);
+  const hash = () => { // #life/cat opens one card, #W... one universe
+    const [id, item] = decodeURIComponent(location.hash.slice(1)).split("/");
+    if (!names.includes(id)) return load(id);
+    tab(id);
+    if (item) extra.show(id, item);
+    if (lab.getBoundingClientRect().top < 0) lab.scrollIntoView();
+  };
+  hash();
   addEventListener("hashchange", hash);
-  fetch(new URL("knobs/quanta.json", SITE)).then(r => r.json()).then(data => {
+  fetch(new URL("knobs/quanta.json", SITE)).then(r => r.ok ? r.json() : quanta).then(data => {
+    if (!data.quanta.length) return;
     quanta = data;
     my.seen = my.seen.filter(id => data.quanta.some(q => q.id === id));
     chips();

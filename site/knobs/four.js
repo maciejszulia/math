@@ -59,7 +59,7 @@ export function timeworm(p, t, v) {
   for (let i = 0; i <= 60; i++) { const [x, y] = at(i / 60); p.at(x, y, { alpha: i / 60 <= v ? 0.75 : 0.18 }, q => q.ellipse(0, 0, 30, 9, { fill: ORANGE })); }
   const [x, y] = at(v);
   p.at(0, 0, { alpha: 0.35 }, q => q.path([[60, y + 26], [180, y - 26], [560, y - 26], [440, y + 26]], { fill: "#7fb2ff" }));
-  p.blob(x, y - 20, 26, { fill: ORANGE, t, mood: "happy" });
+  p.human(x, y + 4, 17, { t, mood: "happy" });
   p.arrow(40, 480, 40, 40, { color: YELLOW, width: 6 });
 }
 export const DRAW = { grow: growing, turn: turning, pass: passing, time: timeworm };

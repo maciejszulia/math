@@ -134,11 +134,39 @@ for (let n = 0; n <= 4; n++) { assert.equal(corners(n).length, 2 ** n); assert.e
 for (const c of corners(4)) close(Math.hypot(...turn(turn(c, 0, 3, rnd() * 6), 1, 2, rnd() * 6)), 2, 1e-12);
 close(slice(0.6), 0.8);
 
+// a designed planet: Earth comes out as Earth, and every slider gives a number
+const { EARTH, LIMITS, WORDS: PLANET, design } = await import("../site/knobs/design.js");
+const earth = design(EARTH);
+close(earth.year, 1, 1e-9); assert.ok(Math.abs(earth.warm - 15) < 1.5); assert.equal(earth.kind, "garden");
+assert.ok(Math.abs(design({ ...EARTH, far: 36, size: 9, air: 0 }).warm + 63) < 12); // about Mars: 1.52 distances, no blanket of air
+const planets = new Set();
+for (let i = 0; i < 4000; i++) {
+  const d = Object.fromEntries(Object.entries(LIMITS).map(([k, [a, b]]) => [k, a + Math.floor(rnd() * (b - a + 1))])), w = design(d);
+  for (const k of ["warm", "year", "jump", "disc", "star"]) assert.ok(Number.isFinite(w[k]), k);
+  assert.deepEqual(decode(encode("D", Object.values(d))), { kind: "D", values: Object.values(d) });
+  planets.add(w.kind);
+}
+assert.deepEqual([...planets].sort(), Object.keys(PLANET.pl.kinds).sort());
+
+// formulas: the picture and a second way of counting agree
+const { FORMULAS, TRIANGLES, WORDS: FORMULA } = await import("../site/knobs/formulas.js");
+for (const f of FORMULAS) { const [a, b] = f.value(); assert.ok(Math.abs(a - b) <= 1e-5 * Math.abs(a), `${f.id}: ${a} and ${b}`); assert.ok(FORMULA[f.id].pl && FORMULA[f.id].en, f.id); }
+const inside = ([x, y], q) => { const s = q.map(([a, b], i) => { const [c, d] = q[(i + 1) % 3]; return Math.sign((c - a) * (y - b) - (d - b) * (x - a)); }); return Math.abs(s[0] + s[1] + s[2]) === 3; };
+for (let i = 0; i < 4000; i++) { // after the slide the triangles do not cover each other, a² or b²
+  const q = [rnd() * 320, rnd() * 320], n = TRIANGLES.filter(({ at, by }) => inside(q, at.map(([x, y]) => [x + by[0], y + by[1]]))).length, free = (q[0] < 130 && q[1] > 190) || (q[0] > 130 && q[1] < 190);
+  assert.equal(n, free ? 0 : 1, `${q}`);
+}
+
+// light cones: a star at 3 light-years needs 6 years, twice the radius gives 4 times the tiles and 8 times the cubes
+const { CONES, WORDS: CONE, bend, cubes, reach, tiles } = await import("../site/knobs/cone.js");
+assert.equal(reach(6), 3); close(tiles(2) / tiles(1), 4); close(cubes(2) / cubes(1), 8); close(bend(2, 1) / bend(1, 2), 4);
+
 // texts: the same keys in both languages, short sentences, nothing that frightens
 const { T } = await import("../site/knobs/texts.js");
 const BANNED = /przegr|błąd|źle|umar|śmier|krew|zabij|\b(?:lose|lost|wrong|dead|death|kill)\b|\u00b7|[\u{1F000}-\u{1FFFF}\u{2600}-\u{27BF}]/iu;
 const leaves = (o, path = "") => typeof o === "string" ? [[path, o]] : Object.entries(o).flatMap(([k, v]) => leaves(v, `${path}.${k}`));
-const [pl, en] = [leaves(T.pl), leaves(T.en)];
+const both = lang => [...leaves(T[lang]), ...leaves(PLANET[lang], ".planet"), ...FORMULAS.flatMap(f => leaves(FORMULA[f.id][lang], `.${f.id}`)), ...CONES.flatMap(c => leaves(CONE[c.id][lang], `.${c.id}`))];
+const [pl, en] = [both("pl"), both("en")];
 assert.deepEqual(pl.map(x => x[0]), en.map(x => x[0]));
 for (const [where, text] of [...pl, ...en]) {
   assert.ok(text.trim() && !BANNED.test(text), `${where}: "${text}"`);

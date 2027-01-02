@@ -163,6 +163,33 @@ footer p { margin: 4px 0; }
 #lab { margin-top: 16px; }
 #lab h3 { margin: 0 0 6px; font-size: 20px; }
 #lab section { margin-top: 28px; }
+.groups { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.groups button { min-height: 52px; padding: 6px 20px; background: #fff; border: 3px solid var(--blue); border-radius: 28px; color: var(--blue); font-size: 20px; font-weight: 700; }
+.groups [aria-pressed=true], .tools [aria-pressed=true], .cards [aria-pressed=true] { background: var(--blue); color: #fff; }
+.chip[aria-current=true] { background: var(--blue); color: #fff; }
+a.chip { display: inline-flex; align-items: center; text-decoration: none; }
+.album a { display: block; background: #fff; border: 2px solid var(--line); text-decoration: none; }
+.album a:hover { border-color: var(--blue); }
+.letters, .lamps { margin: 8px 0; padding: 0; list-style: none; }
+.letters b { display: inline-block; min-width: 84px; font-size: 26px; }
+.lamps li { margin: 6px 0; padding: 8px 12px; background: #fff; border-left: 14px solid var(--line); }
+.lamps li.on { border-color: var(--yellow); background: #fff3c4; font-weight: 700; }
+.check { display: flex; align-items: center; gap: 10px; min-height: 44px; }
+.check input { width: 26px; height: 26px; flex: none; }
+#lab input[type=text] { max-width: 100%; box-sizing: border-box; }
+#lab .tools label { max-width: 100%; }
+.bench > *, .dials, .verdict { min-width: 0; }
+.mirror .stage { max-width: 260px; }
+.points th, .points td { padding: 6px 14px; border: 2px solid var(--line); font-size: 20px; text-align: center; }
+.rules li { margin: 6px 0; font-size: 20px; }
+.print-cards { display: none; }
+@media print {
+  .cards-only body * { visibility: hidden; }
+  .cards-only .print-cards { display: block; position: absolute; inset: 0 auto auto 0; }
+  .cards-only .print-cards, .cards-only .print-cards * { visibility: visible; }
+  .print-cards article { margin: 0 0 12mm; padding: 10mm; border: 2px dashed #000; break-inside: avoid; }
+  .print-cards .big { font-size: 24px; font-weight: 700; }
+}
 .tabs { display: flex; flex-wrap: wrap; gap: 6px; border-bottom: 4px solid var(--blue); }
 .tabs button { min-height: 52px; padding: 6px 14px; background: var(--paper); border: 2px solid var(--line); border-bottom: 0; font-weight: 600; }
 .tabs button small { margin-left: 8px; color: var(--gray); font-weight: 400; }

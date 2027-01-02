@@ -120,8 +120,6 @@ function morph(p, m, a, b, o = {}) {
 const fade = (p, alpha, draw) => alpha > 0.01 && p.at(0, 0, { alpha }, draw);
 const sky = (p, m, night, day) => p.clear(mix(night, day, m));
 const dot = (p, x, y, r, fill, o) => p.circle(x, y, r, { fill, ...o });
-// ponytail: the blob stands in only while kit.js has no human(); then keep just p.human(x, y, r, o).
-const human = (p, x, y, r, o) => p.human ? p.human(x, y, r, o) : p.blob(x, y - 1.3 * r, 1.2 * r, { fill: ORANGE, ...o });
 
 const DRAW = {
   ping(p, t, m) {
@@ -135,7 +133,7 @@ const DRAW = {
     p.face(a.x, a.y, 36, { t }); p.face(b.x, b.y, 36, { t, mood: "wow" });
     const u = (t * 0.45 + 0.3) % 1, back = m < 0.5, x = lerp(190, 410, back ? 1 - Math.abs(2 * u - 1) : u); // online it returns, sunlight goes one way
     dot(p, x, 260, 17, WHITE, { color: YELLOW, width: 5 });
-    human(p, 300, 492, 26, { t, look: { x, y: 260 } });
+    p.human(300, 492, 26, { t, look: { x, y: 260 } });
   },
   viral(p, t, m) {
     sky(p, m, NIGHT, "#fdf3e1");
@@ -148,7 +146,7 @@ const DRAW = {
       morph(p, m, [x, y, w, h, 10, "#8fd0ff"], [x, y, w, h, h / 2, "#7fd39b"], { color: mix(WHITE, GREEN, m), width: 3 });
       p.face(x, y, 19, { t: t + i });
     }
-    human(p, 62, 182, 24, { t, look: { x: 300, y: 250 } });
+    p.human(62, 182, 24, { t, look: { x: 300, y: 250 } });
   },
   links(p, t, m) {
     sky(p, m, NIGHT, "#ffe9f0");
@@ -165,7 +163,7 @@ const DRAW = {
       morph(p, m, [x, y, 82, 64, 8, "#8fa2c9"], [x, y, 76, 76, 38, "#f4a6c0"], { color: mix(WHITE, "#b94f77", m), width: 4 });
       p.face(x, y + 2, 24, { t: t + i });
     });
-    human(p, 52, 306, 22, { t, look: { x: 300, y: 250 } });
+    p.human(52, 306, 22, { t, look: { x: 300, y: 250 } });
   },
   search(p, t, m) {
     sky(p, m, NIGHT, "#dff2d0");
@@ -189,7 +187,7 @@ const DRAW = {
     const h = morph(p, m, [...hub, 150, 170, 10, WHITE], [...hub, 160, 160, 80, "#e0434b"], { color: mix(BLUE, "#8a1f29", m), width: 5 });
     fade(p, m, q => { q.line(300, 180, 310, 145, { color: "#6b4422", width: 9 }); q.ellipse(335, 152, 28, 13, { angle: -0.4, fill: GREEN }); });
     p.face(h.x, h.y + 4, 48, { t, mood: "happy" });
-    human(p, 300, 506, 27, { t, look: h });
+    p.human(300, 506, 27, { t, look: h });
   },
   password(p, t, m) {
     sky(p, m, NIGHT, "#fff8e0");
@@ -205,7 +203,7 @@ const DRAW = {
       q.text("17", 300, 88, 40, { bold: true }); q.text("13", 52, 275, 40, { bold: true }); q.text("13 × 17 = 221", 300, 476, 40, { bold: true });
     });
     else fade(p, 1 - 2 * m, q => q.text("221", 300, 502, 32, { bold: true, color: WHITE }));
-    human(p, 552, 508, 24, { t, look: { x: 300, y: 280 } });
+    p.human(552, 508, 24, { t, look: { x: 300, y: 280 } });
   },
   wifi(p, t, m) {
     sky(p, m, NIGHT, "#33265c");
@@ -218,7 +216,7 @@ const DRAW = {
     const e = morph(p, m, [500, 270, 90, 150, 16, "#8fa2c9"], [505, 270, 150, 104, 52, WHITE]);
     fade(p, m, q => { dot(q, e.x - 8, e.y, 38, BLUE); dot(q, e.x - 12, e.y, 18, INK); dot(q, e.x - 22, e.y - 12, 8, WHITE); });
     fade(p, 1 - m, q => q.face(e.x, e.y, 32, { t }));
-    human(p, 300, 500, 28, { t, look: e });
+    p.human(300, 500, 28, { t, look: e });
   },
   packets(p, t, m) {
     sky(p, m, NIGHT, "#e6f6ef");
@@ -241,7 +239,7 @@ const DRAW = {
       one(i + 1, c, lerp(xa, xb, 0.18));
       fade(p, m, q => { const x = lerp(xa, xb, 0.82); q.circle(x, y1, 22, { fill: colour[pair[c]], color: INK, width: 3 }); q.text(pair[c], x, y1 + 1, 28, { bold: true }); });
     }
-    human(p, lerp(540, 520, m), lerp(168, 500, m), lerp(25, 28, m), { t, look: { x: 300, y: 260 } });
+    p.human(lerp(540, 520, m), lerp(168, 500, m), lerp(25, 28, m), { t, look: { x: 300, y: 260 } });
   },
   zip(p, t, m) {
     sky(p, m, NIGHT, "#1b2452");
@@ -260,7 +258,7 @@ const DRAW = {
     p.rect(190, 396, 220, 100, { r: 18, fill: WHITE, color: YELLOW, width: 6 });
     if (m < 0.5) { p.text("24 ×", 262, 447, 44, { bold: true }); p.rect(330, 420, 24, 54, { r: 5, fill: BLUE }); p.rect(360, 420, 24, 54, { r: 5, fill: PINK }); }
     else p.text("1 / r²", 300, 447, 48, { bold: true });
-    human(p, 92, 508, 27, { t, look: { x: 300, y: 447 } });
+    p.human(92, 508, 27, { t, look: { x: 300, y: 447 } });
   },
   server(p, t, m) {
     sky(p, m, NIGHT, "#dcecff");
@@ -282,7 +280,7 @@ const DRAW = {
     fade(p, m, q => { q.rect(452, 296, 126, 144, { r: 6, fill: "#f0dcc0", color: shade(CLAY, 0.2), width: 4 }); q.face(515, 365, 34, { t }); });
     fade(p, 1 - m, q => { q.line(210, 310, 306, 310, { color: "#6fb6ff", width: 8, dash: [4, 18] }); q.path([[343, 250], [343, 286], [378, 268]], { fill: WHITE }); });
     p.face(360, lerp(340, 370, m), 34, { t });
-    human(p, 254, 442, 23, { t, look: { x: 360, y: 300 } });
+    p.human(254, 442, 23, { t, look: { x: 360, y: 300 } });
   },
   feed(p, t, m) {
     sky(p, m, NIGHT, "#fff0dc");
@@ -300,7 +298,7 @@ const DRAW = {
     p.face(cx, cy + 4, 60, { t, mood: "happy" });
     dot(p, 535, 462, 46, GREEN, { color: WHITE, width: 6 }); // the child's own pause button
     for (const x of [517, 541]) p.rect(x, 440, 13, 44, { r: 4, fill: WHITE });
-    human(p, 458, 512, 23, { t, look: { x: 535, y: 462 } });
+    p.human(458, 512, 23, { t, look: { x: 535, y: 462 } });
   },
   gps(p, t, m) {
     sky(p, m, NIGHT, "#0f1a38");
@@ -321,7 +319,7 @@ const DRAW = {
     }
     const feet = lerp(400, 276, m); // "you are here", first on the map and then on the Earth
     p.ellipse(land.x, feet, 30, 9, { fill: "#e0434b" });
-    human(p, land.x, feet, lerp(24, 19, m), { t, look: { x: 300, y: 75 } });
+    p.human(land.x, feet, lerp(24, 19, m), { t, look: { x: 300, y: 75 } });
     fade(p, m, q => { const y = land.y + 30; q.circle(land.x, y, 40, { fill: WHITE, color: ORANGE, width: 5 }); q.line(land.x, y, land.x + 28 * Math.sin(t), y - 28 * Math.cos(t), { color: INK, width: 5 }); q.circle(land.x, y, 4, { fill: INK }); });
   },
   game(p, t, m) {
@@ -330,7 +328,7 @@ const DRAW = {
     const step = Math.floor(t * 2 + 3) % 8, at = i => [75 + i * 64, 270 - 190 * Math.sin(Math.PI * (i + 0.5) / 8)];
     // in the game the human jumps step by step; in the world a cloud moves step by step and the human crosses the bridge
     const cloud = ([x, y], alpha) => fade(p, alpha * m, q => { q.rect(x - 42, y - 15, 84, 46, { r: 23, fill: WHITE }); q.circle(x - 10, y - 10, 24, { fill: WHITE }); q.circle(x + 16, y - 4, 19, { fill: WHITE }); });
-    for (let i = 0; i < 8; i++) if (i !== step) { cloud(at(i), 0.22); fade(p, 0.22 * (1 - m), q => human(q, at(i)[0], at(i)[1] + 36, 18, { t })); }
+    for (let i = 0; i < 8; i++) if (i !== step) { cloud(at(i), 0.22); fade(p, 0.22 * (1 - m), q => q.human(at(i)[0], at(i)[1] + 36, 18, { t })); }
     cloud(at(step), 1);
     p.rect(0, 470, W, 50, { fill: mix("#28355c", "#5b9bff", m) });
     fade(p, m, q => {
@@ -340,7 +338,7 @@ const DRAW = {
     for (let i = 0; i < 8; i++) morph(p, m, [76 + i * 64, i % 3 === 2 ? 415 : 445, 60, 50, 4, GREEN], [76 + i * 64, 428, 62, 22, 4, "#a8603a"], { color: mix(WHITE, "#5a2f1a", m), width: 3 });
     p.circle(76 + step * 64, lerp(step % 3 === 2 ? 415 : 445, 428, m), 9, { fill: YELLOW, color: INK, width: 2 }); // the piece being worked out now
     const [x, y] = at(step);
-    human(p, lerp(x, 76 + step * 64, m), lerp(y + 36, 418, m), 18, { t, mood: "silly" });
+    p.human(lerp(x, 76 + step * 64, m), lerp(y + 36, 418, m), 18, { t, mood: "silly" });
   },
 };
 

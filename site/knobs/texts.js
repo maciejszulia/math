@@ -1,10 +1,11 @@
 // Every word of the knobs page. A sentence has at most 12 words; tests/test_knobs.mjs counts them and compares the languages.
 export const T = {
   pl: {
-    tabs: { start: "Spacer", four: "Czwarty wymiar", life: "Żywe rzeczy", data: "Świat w liczbach", net: "Internet i świat", challenge: "Wyzwania", power: "Twoja moc", world: "Pokrętła", law: "Własny wzór", secret: "Szyfry", two: "Dwoje graczy", quanta: "Kwanty wiedzy", mind: "Moje myśli", garden: "Raj" },
-    ages: { start: "7+", four: "9+", life: "7+", data: "9+", net: "9+", challenge: "7+", power: "9+", world: "9+", law: "12+", secret: "9+", two: "9+", quanta: "7+", mind: "7+", garden: "7+" },
+    groups: { start: "Spacer", know: "Poznaj", bend: "Naginaj", play: "Zagraj", mine: "Moje" },
+    tabs: { cone: "Światło i czas", design: "Zaprojektuj świat", formulas: "Wzory", team: "Klasa", start: "Spacer", four: "Czwarty wymiar", life: "Żywe rzeczy", data: "Świat w liczbach", net: "Internet i świat", challenge: "Wyzwania", power: "Twoja moc", world: "Pokrętła", law: "Własny wzór", secret: "Szyfry", two: "Dwoje graczy", quanta: "Kwanty wiedzy", mind: "Moje myśli", garden: "Raj" },
+    ages: { cone: "7+", design: "7+", formulas: "7+", team: "9+", start: "7+", four: "9+", life: "7+", data: "9+", net: "9+", challenge: "7+", power: "9+", world: "9+", law: "12+", secret: "9+", two: "9+", quanta: "7+", mind: "7+", garden: "7+" },
     hello: {
-      start: "Dotknij raz, a świat sam ci się opowie.",
+      cone: "Polataj po diamencie ze światła. To prawdziwe 3D.", design: "Zbuduj własną planetę i zamieszkaj na niej.", formulas: "Przesuń suwak, a wzór sam się ułoży.", team: "Każda drużyna zna jedną tajemnicę. Jeden świat musi pasować wszystkim.", start: "Dotknij raz, a świat sam ci się opowie.",
       four: "Cztery obrazki pokażą ci wymiar, którego nie widać.",
       life: "Zobacz, jak działa człowiek, mysz, trawa i studnia.",
       data: "To prawdziwe dane. Wykres opowiada sam, a ty patrzysz.",
@@ -39,17 +40,17 @@ export const T = {
     kinds: {
       home: { name: "Nasz dom", say: "To nasz wszechświat. Wszystko stoi na swoim miejscu." },
       garden: { name: "Inny ogród", say: "Słońce świeci, a planeta jest cała. Kto mógłby tu mieszkać?" },
-      airless: { name: "Świat bez powietrza", say: "Ciążenie jest słabe, więc powietrze ucieka. Bańka chroni ludzika." },
+      airless: { name: "Świat bez powietrza", say: "Ciążenie jest słabe, więc powietrze ucieka. Bańka cię chroni." },
       hasty: { name: "Szybkie Słońce", say: "To Słońce spala się bardzo szybko. Zwolnij je." },
       simple: { name: "Mało klocków", say: "Trzymają się tylko lekkie atomy. Żelaza tu nie ma." },
       wild: { name: "Dzikie Słońce", say: "Słońce świeci tak mocno, że samo się rozdmuchuje." },
       dark: { name: "Śpiące Słońce", say: "To Słońce nie umie się zapalić. Obudzisz je?" },
-      crushed: { name: "Ciasna planeta", say: "Ciążenie ścisnęło atomy planety. Ludzik pływa w bańce." },
+      crushed: { name: "Ciasna planeta", say: "Ciążenie ścisnęło atomy planety. Pływasz bezpiecznie w bańce." },
       noatoms: { name: "Świat bez atomów", say: "Prąd jest tak silny, że atomy się nie trzymają." },
-      hole: { name: "Czarna dziura", say: "Światło stąd nie ucieka. Bańka ludzika krąży bezpiecznie dookoła." },
+      hole: { name: "Czarna dziura", say: "Światło stąd nie ucieka. Twoja bańka krąży bezpiecznie dookoła." },
     },
     missions: {
-      roof: { ask: "Skocz na dach domku.", hint: "Mniej ciążenia to wyższy skok.", done: "Hop! Ludzik jest na dachu. A co robi Słońce?", real: "Ciążenia nie zmienisz. Ale trampolina oddaje energię i lecisz wyżej." },
+      roof: { ask: "Skocz na dach domku.", hint: "Mniej ciążenia to wyższy skok.", done: "Hop! Jesteś na dachu. A co robi Słońce?", real: "Ciążenia nie zmienisz. Ale trampolina oddaje energię i lecisz wyżej." },
       heavy: { ask: "Zrób świat, w którym wszystko waży pięć razy więcej.", hint: "Przekręć ciążenie w górę, ale nie do końca.", done: "Ciężko tu! Drzewa rosną nisko.", real: "Na karuzeli też czujesz większy ciężar. Skąd się bierze?" },
       neon: { ask: "Zrób zielony neon.", hint: "Ruszaj elektronem po troszeczku.", done: "Zielony! Kolor powiedział ci coś o atomie.", real: "Ludzie zmieniają kolor lampy, bo wybierają inny gaz." },
       violet: { ask: "Zrób fioletowy neon.", hint: "Fiolet leży dalej niż zieleń. Idź w tę samą stronę.", done: "Fioletowy! Dalej jest światło, którego oko nie widzi.", real: "Pszczoły widzą światło, którego ty nie widzisz. Kamera też nagina wzrok." },
@@ -57,7 +58,7 @@ export const T = {
       bricks: { ask: "Zostaw od pięciu do dziesięciu rodzajów atomów. Słońce ma świecić.", hint: "Zwolnij światło. Ciężkie atomy wtedy się nie trzymają.", done: "Mało klocków, a świat nadal działa.", real: "Cukier jest z trzech klocków: węgla, wodoru i tlenu." },
       oldsun: { ask: "Zrób Słońce, które świeci tysiąc razy dłużej.", hint: "Przekręć kwanty w górę.", done: "To Słońce nigdzie się nie spieszy.", real: "Ludzie budują baterie. Energia ze Słońca czeka w nich na noc." },
       mend: { ask: "Wylosuj dziwny świat i napraw go.", hint: "Ruszaj jednym pokrętłem naraz. Patrz na Słońce i planetę.", done: "Naprawione! Tak pracują naukowcy i mechanicy.", real: "Napraw z dorosłym jedną małą rzecz w domu." },
-      hide: { ask: "Schowaj planetę w czarnej dziurze.", hint: "Ciążenie mocno w górę, światło mocno w dół.", done: "Gotowe! Ludzik krąży bezpiecznie w bańce.", real: "Ludzie sfotografowali cień czarnej dziury. Połączyli do tego teleskopy z całej Ziemi." },
+      hide: { ask: "Schowaj planetę w czarnej dziurze.", hint: "Ciążenie mocno w górę, światło mocno w dół.", done: "Gotowe! Krążysz bezpiecznie w bańce.", real: "Ludzie sfotografowali cień czarnej dziury. Połączyli do tego teleskopy z całej Ziemi." },
       both: { ask: "Skocz na własny wzrost. Zachowaj Słońce i powietrze.", hint: "Ciążenie w dół tylko trochę. Potem cięższy elektron.", done: "Udało się pogodzić trzy życzenia naraz!", real: "Most ma być lekki i mocny. Inżynier też szuka środka." },
       twins: { ask: "Zmień świat tak, żeby nikt w środku tego nie zauważył.", hint: "Kwanty i ciążenie tyle samo w górę. Prąd o połowę tego.", done: "Wszystko urosło razem. Liczą się tylko porównania!", real: "Zmierz stół dłonią, a potem stopą. Czy stół się zmienił?" },
       ellipse: { ask: "Zrób jajowatą drogę, która wraca do startu.", hint: "Zostaw wzór. Zmień prędkość na starcie.", done: "To elipsa. Tak lata Ziemia wokół Słońca.", real: "Wbij dwie pinezki w karton i rysuj ołówkiem na sznurku." },
@@ -85,6 +86,7 @@ export const T = {
       less: "mniej", more: "więcej", noSun: "nie świeci", addIt: "Dodaj stałą", shuffle: "Losuj stałe", closer: "Bliżej", farther: "Dalej", source: "Źródło", place: "co robi",
       numbers: "Trzy liczby, które rządzą światem", numbersSay: "Gdy te trzy liczby stoją, nikt w środku nie zauważy zmiany.", engineWhy: "Te same liczby zawsze dają ten sam świat. To los na niby.",
       allDone: "Wszystkie misje zrobione! Teraz wymyśl własną.", you: "To jesteś ty: odkrywca wszechświatów.", riddle: "Szyfr", plant: "Kwiat za odkrycie:", walk: "Prowadź mnie", pause: "Zatrzymaj", back: "Wstecz", stay: "Chcę tu pobyć", rooms: "Idź, dokąd chcesz",
+      move: "Przesuń", team: "Drużyna", teamAsk: "Zapalcie wszystkie lampki. Każda drużyna ma swoją.", teamWorld: "Wspólny świat", solved: "Rozwiązane: {n}.", howMany: "Ile jest drużyn?", draw: "Losuj zagadkę", secretIs: "Wasza tajemnica:", teamRule: "Nie pokazujcie kartki. Mówcie o niej własnymi słowami.", print: "Wydrukuj karty", teamSay: "Świat ma spełnić wszystkie tajemnice naraz. Nikt nie poradzi sobie bez innych.", teacher: "Dla prowadzącego", inTeam: "Dla drużyny z telefonem", whoAmI: "Kim jesteś?", guide: "Przewodnik krok po kroku", skin: "Skóra", hair: "Włosy", style: "Fryzura", shirt: "Ubranie", letters: "Co znaczą litery?", because: "Dlaczego to prawda?", life2: "W prawdziwym życiu", build: "Ułóż wzór",
       internet: "W internecie", real2: "W świecie", field: "Nauka", help2: "Komu to pomaga?", play: "Zagraj dalej", fun: "Ciekawostka", goals: "Jaki jest twój cel?", goalSay: "Cel możesz zmienić, kiedy chcesz. Nic nie musisz.", goalOwn: "Mój własny cel", steps: "Pierwsze kroki poza ekranem", did: "Zrobione",
       neurons: "Kto ma ile neuronów?", neuronsSay: "Neuron to komórka, która przesyła wiadomości.", data: "Dane", answer: "Twoja odpowiedź", check: "Sprawdź", good: "Tak!", almost: "Jeszcze nie. Spróbuj inaczej.", why2: "Dlaczego?", daily: "Wyzwanie dnia", another: "Inne wyzwanie", level: "Poziom {n}", setIt: "Ustaw pokrętła tutaj",
       paradise: "Instrukcja raju", paradiseSay: "Tak ludzie robią sobie dobre miejsce. Dopisz swoje reguły.", ownRule: "Moja reguła", addRule: "Dopisz regułę",
@@ -106,12 +108,12 @@ export const T = {
     four: {
       grow: { name: "Jak rośnie wymiar", say: "Punkt rozciągnij, a masz kreskę. Kreska daje kwadrat, kwadrat sześcian. Sześcian daje tesserakt.", more: "Liczba pokazuje rogi. Za każdym razem jest ich dwa razy więcej." },
       turn: { name: "Cień z czwartego wymiaru", say: "Sześcian rzuca płaski cień. Tesserakt rzuca cień, który ma bryłę.", more: "On się nie zmienia. To tylko obrót w stronę, której nie widzimy." },
-      pass: { name: "Kula w płaskim świecie", say: "Płaski ludzik widzi koło. Koło rośnie, maleje i znika.", more: "My widzimy całą kulę, a ludzik tylko jej plasterek. A my?" },
+      pass: { name: "Kula w płaskim świecie", say: "Płaski stworek widzi koło. Koło rośnie, maleje i znika.", more: "My widzimy całą kulę, a stworek tylko jej plasterek. A my?" },
       time: { name: "Czas to czwarty wymiar", say: "Twój dzień to długa droga w przestrzeni i czasie. Teraz to jeden plasterek.", more: "Einstein połączył przestrzeń i czas w jedną całość." },
     },
     walk: {
       home: "Świat działa według reguł. Nie widać ich, ale można je poznać.", jump: "Jedna reguła to ciążenie. Gdy jest słabsze, skaczesz wyżej.", dark: "Ale wtedy gaśnie Słońce. Wszystko jest ze sobą połączone.",
-      pass: "Płaski ludzik widzi koło, a to jest kula.", turn: "My też widzimy tylko kawałek. To cień czwartego wymiaru.", goal: "Możesz coś naprawić, zbudować albo wymyślić. Wybierz swój cel.", power: "Kto wyznaczył reguły tej gry? Zgadnij, a dostaniesz jego moc.", garden: "To twój raj. Rośnie z twoich odkryć.",
+      pass: "Płaski stworek widzi koło, a to jest kula.", turn: "My też widzimy tylko kawałek. To cień czwartego wymiaru.", goal: "Możesz coś naprawić, zbudować albo wymyślić. Wybierz swój cel.", power: "Kto wyznaczył reguły tej gry? Zgadnij, a dostaniesz jego moc.", garden: "To twój raj. Rośnie z twoich odkryć.",
     },
     shapes: {
       circle: "Planeta leci po kole.", ellipse: "Planeta leci po jajku. Gwiazda stoi z boku.", spring: "Planeta leci po jajku. Gwiazda stoi w środku.", flower: "Planeta rysuje kwiat.",
@@ -127,10 +129,11 @@ export const T = {
     },
   },
   en: {
-    tabs: { start: "A walk", four: "Fourth dimension", life: "Living things", data: "World in numbers", net: "Internet and the world", challenge: "Challenges", power: "Your power", world: "Knobs", law: "Your own law", secret: "Ciphers", two: "Two players", quanta: "Quanta of knowledge", mind: "My thoughts", garden: "Paradise" },
-    ages: { start: "7+", four: "9+", life: "7+", data: "9+", net: "9+", challenge: "7+", power: "9+", world: "9+", law: "12+", secret: "9+", two: "9+", quanta: "7+", mind: "7+", garden: "7+" },
+    groups: { start: "Walk", know: "Discover", bend: "Bend", play: "Play", mine: "Mine" },
+    tabs: { cone: "Light and time", design: "Design a world", formulas: "Formulas", team: "Class", start: "A walk", four: "Fourth dimension", life: "Living things", data: "World in numbers", net: "Internet and the world", challenge: "Challenges", power: "Your power", world: "Knobs", law: "Your own law", secret: "Ciphers", two: "Two players", quanta: "Quanta of knowledge", mind: "My thoughts", garden: "Paradise" },
+    ages: { cone: "7+", design: "7+", formulas: "7+", team: "9+", start: "7+", four: "9+", life: "7+", data: "9+", net: "9+", challenge: "7+", power: "9+", world: "9+", law: "12+", secret: "9+", two: "9+", quanta: "7+", mind: "7+", garden: "7+" },
     hello: {
-      start: "Touch once and the world will tell you its story.",
+      cone: "Fly around a diamond made of light. This is real 3D.", design: "Build your own planet and live on it.", formulas: "Move the slider and the formula builds itself.", team: "Each team knows one secret. One world must suit them all.", start: "Touch once and the world will tell you its story.",
       four: "Four pictures show you a dimension that nobody can see.",
       life: "See how a human, a mouse, grass and a well work.",
       data: "This is real data. The chart tells its story and you watch.",
@@ -211,6 +214,7 @@ export const T = {
       less: "less", more: "more", noSun: "does not shine", addIt: "Add the constant", shuffle: "Throw the constants", closer: "Closer", farther: "Farther", source: "Source", place: "what it does",
       numbers: "Three numbers that rule the world", numbersSay: "When these three numbers stay, nobody inside notices a change.", engineWhy: "The same numbers always give the same world. This is make-believe chance.",
       allDone: "All missions are done! Now invent your own.", you: "This is you: a discoverer of universes.", riddle: "Cipher", plant: "A flower for a discovery:", walk: "Show me around", pause: "Pause", back: "Back", stay: "I want to stay here", rooms: "Go where you like",
+      move: "Move", team: "Team", teamAsk: "Light all the lamps. Each team has its own.", teamWorld: "The shared world", solved: "Solved: {n}.", howMany: "How many teams?", draw: "Draw a riddle", secretIs: "Your secret:", teamRule: "Do not show the card. Describe it in your own words.", print: "Print the cards", teamSay: "The world must fit all secrets at once. Nobody can do it alone.", teacher: "For the person who leads", inTeam: "For a team with a phone", whoAmI: "Who are you?", guide: "Step-by-step guide in Polish", skin: "Skin", hair: "Hair colour", style: "Hairstyle", shirt: "Clothes", letters: "What do the letters mean?", because: "Why is it true?", life2: "In real life", build: "Build the formula",
       internet: "On the internet", real2: "In the world", field: "Science", help2: "Whom does it help?", play: "Play on", fun: "Fun fact", goals: "What is your goal?", goalSay: "You can change the goal at any time. It is up to you.", goalOwn: "My own goal", steps: "First steps away from the screen", did: "Done",
       neurons: "Who has how many neurons?", neuronsSay: "A neuron is a cell that passes messages on.", data: "Data", answer: "Your answer", check: "Check", good: "Yes!", almost: "Not yet. Try another way.", why2: "Why?", daily: "Challenge of the day", another: "Another challenge", level: "Level {n}", setIt: "Set the knobs here",
       paradise: "How to make a paradise", paradiseSay: "This is how people make a good place. Add your own rules.", ownRule: "My rule", addRule: "Add the rule",

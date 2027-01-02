@@ -9,6 +9,7 @@ export const factors = steps => Object.fromEntries(KNOBS.map((name, i) => [name,
 const SIGNS = "0123456789ABCDEFGHJKMNPQRSTVWXYZ"; // without I, L, O and U, which look like other signs
 const KINDS = { // W a universe; F a wave a, b, c; M a mission: the universe of its maker and which of the five things must agree
   W: Array(KNOBS.length).fill([-REACH, REACH]), F: [[1, 8], [1, 8], [-4, 4]], M: [...Array(KNOBS.length).fill([-REACH, REACH]), [1, 31]],
+  D: [[0, 40], [0, 60], [0, 40], [0, 30], [0, 20], [0, 4]], // a planet that somebody designed, see design.js
 };
 
 const control = text => SIGNS[[...text].reduce((sum, s, i) => (sum * 7 + s.charCodeAt(0) * (i + 3)) % 31, 5)];

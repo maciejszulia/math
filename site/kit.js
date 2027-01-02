@@ -17,7 +17,7 @@ export const BLUE = "#1f5fd0", ORANGE = "#e06c00", GREEN = "#00805a", PINK = "#b
 const FONT = '"Fira Sans", "Noto Sans", system-ui, sans-serif';
 
 const channels = hex => [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16));
-const mix = (hex, other, share) => "#" + channels(hex).map((v, i) =>
+export const mix = (hex, other, share) => "#" + channels(hex).map((v, i) =>
   Math.round(v + (channels(other)[i] - v) * share).toString(16).padStart(2, "0")).join("");
 export const tint = (hex, share) => mix(hex, WHITE, share); // share 0 keeps the colour, 1 is white
 export const shade = (hex, share) => mix(hex, "#000000", share); // share 0 keeps the colour, 1 is black
@@ -25,6 +25,8 @@ export const clamp = (x, low = 0, high = 1) => Math.max(low, Math.min(high, x));
 export const lerp = (a, b, u) => a + (b - a) * u;
 export const ease = u => { u = clamp(u); return u * u * (3 - 2 * u); };
 export const dist = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
+
+export const ME = { skin: "#eab38a", hair: "#4a2c17", style: "short", shirt: ORANGE }; // the human of this browser
 
 export class Pen {
   constructor(ctx) { this.c = ctx; this.labels = []; this.m = [1, 0, 0, 1, 0, 0]; }
@@ -130,6 +132,30 @@ export class Pen {
       return [x + k * sx * Math.cos(a), y + k * sy * Math.sin(a)];
     }), { fill, color: edge, width: Math.max(1.5, r * 0.06) });
     this.face(x, y - r * 0.08, r * 0.78, { t, ...face });
+  }
+
+  // A human, the main person of every story. The feet stand at y and the whole height is 4 r. ME says what the human looks like; the child may change it.
+  human(x, y, r, { t = 0, squash = 1, up = false, me = ME, look = null, ...face } = {}) {
+    const s = Math.sqrt(squash), { skin, hair, style, shirt } = me, thin = Math.max(1, r * 0.06), sway = 0.12 * r * Math.sin(3 * t), top = -3 * r;
+    this.at(x, y, { sx: s, sy: 1 / s }, q => {
+      if (style === "long") q.ellipse(0, top + 0.4 * r, 1.14 * r, 1.4 * r, { fill: hair });
+      for (const side of [-1, 1]) {
+        q.line(side * 0.3 * r, -1.05 * r, side * 0.34 * r, -0.2 * r, { color: "#33406b", width: 0.44 * r });
+        q.ellipse(side * 0.44 * r, -0.12 * r, 0.32 * r, 0.16 * r, { fill: INK });
+        const hand = up ? [side * 1.12 * r, -2.75 * r + side * sway] : [side * 1.02 * r + sway, -1.2 * r];
+        q.line(side * 0.48 * r, -1.9 * r, ...hand, { color: shade(shirt, 0.2), width: 0.34 * r });
+        q.circle(...hand, 0.21 * r, { fill: skin, color: shade(skin, 0.3), width: thin });
+      }
+      q.rect(-0.6 * r, -2.2 * r, 1.2 * r, 1.32 * r, { r: 0.35 * r, fill: shirt, color: shade(shirt, 0.3), width: thin });
+      q.circle(0, top, 0.95 * r, { fill: skin, color: shade(skin, 0.35), width: thin });
+      if (style === "bun") q.circle(0, top - 1.08 * r, 0.36 * r, { fill: hair });
+      const cap = [];
+      for (let a = 0.98; a <= 2.021; a += 0.08) cap.push([r * Math.cos(a * Math.PI), top + r * Math.sin(a * Math.PI)]);
+      for (let u = 1; u >= -1; u -= 0.25) cap.push([0.95 * r * u, top - r * (0.62 - 0.34 * Math.abs(u) ** 3)]);
+      q.path(cap, { fill: hair });
+      if (style === "curly") for (let i = 0; i <= 8; i++) q.circle(0.92 * r * Math.cos((1 + i / 8) * Math.PI), top + 0.92 * r * Math.sin((1 + i / 8) * Math.PI), 0.31 * r, { fill: hair });
+      q.face(0, top + 0.12 * r, 0.74 * r, { t, look: look && { x: (look.x - x) / s, y: (look.y - y) * s }, ...face });
+    });
   }
 
   // Kaganek, the little oil lamp. size is its height in units.

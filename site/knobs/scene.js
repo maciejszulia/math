@@ -2,7 +2,7 @@
 import { W, H, WHITE, INK, GRAY, BLUE, ORANGE, GREEN, PINK, YELLOW, CLAY, tint, shade, clamp, lerp } from "../kit.js";
 import { colour } from "./physics.js";
 
-const GROUND = 430, BODY = 62; // the height of the child's hero in units
+const GROUND = 430, BODY = 84; // the height of the child's human in units
 const star = (p, t, x, y, n, far = 1) => { for (let i = 0; i < n; i++) { const a = i * 2.39996, r = far * Math.sqrt(i + 0.5), s = 1.4 + 1.2 * Math.abs(Math.sin(i * 7.3 + t)); p.circle(x + r * Math.cos(a), y + r * Math.sin(a), s, { fill: "#dfe8ff" }); } };
 
 // The hero jumps again and again. All lengths shrink together when the jump is high, so the house tells how high it is.
@@ -32,16 +32,16 @@ export function drawWorld(p, t, w, hero, { labels = null, still = false } = {}) 
     house(p, 470, y0, body, shines);
     tree(p, 150, y0 + 4, body, w.gravity, air);
   }
-  // the hero: always inside a bubble that keeps it safe
+  // the human: always inside a bubble that keeps it safe
   const afloat = w.planet === "hole" || w.planet === "crushed";
-  const x = afloat ? 300 + 190 * Math.cos(t * 0.5) : 300, up = Math.min(hero.up * body, 1200), y = afloat ? 300 + 60 * Math.sin(t * 0.5) : y0 - body * 0.5 - up, r = afloat ? 24 : body / 2;
+  const x = afloat ? 300 + 190 * Math.cos(t * 0.5) : 300, up = Math.min(hero.up * body, 1200), y = afloat ? 300 + 60 * Math.sin(t * 0.5) : y0 - body * 0.5 - up, r = afloat ? 32 : body / 2;
   const mood = afloat ? "wow" : w.star === "dark" || w.star === "none" ? "wow" : w.jump > 1 && !hero.rest ? "silly" : w.gravity > 4 ? "sleepy" : "happy";
   if (y > -40) {
     p.at(x, y, {}, q => {
-      q.at(0, 0, { alpha: 0.3 }, s => s.circle(0, 0, r * 1.75, { fill: WHITE }));
-      q.circle(0, 0, r * 1.75, { color: tint(BLUE, 0.35), width: 3 });
-      q.arc(0, 0, r * 1.45, -2.4, -1.8, { color: WHITE, width: 4 });
-      q.blob(0, 0, r * 0.95, { fill: ORANGE, t, mood, squash: afloat ? 1 : clamp(1 + 0.12 * Math.log2(Math.max(w.gravity, 1e-3)) * (hero.rest ? 1 : 0.5), 0.8, 1.9) });
+      q.at(0, 0, { alpha: 0.3 }, s => s.circle(0, 0, r * 1.3, { fill: WHITE }));
+      q.circle(0, 0, r * 1.3, { color: tint(BLUE, 0.35), width: 3 });
+      q.arc(0, 0, r * 1.15, -2.4, -1.8, { color: WHITE, width: 4 });
+      q.human(0, r, r / 2, { t, mood, up: !hero.rest || afloat, squash: afloat ? 1 : clamp(1 + 0.12 * Math.log2(Math.max(w.gravity, 1e-3)) * (hero.rest ? 1 : 0.5), 0.8, 1.9) });
     });
   } else p.arrow(x, 74, x, 26, { color: ORANGE, width: 8 });
   atomWindow(p, t, w, labels);
