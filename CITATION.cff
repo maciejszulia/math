@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Kaganek: mathematics you can see"
+message: "If you use this work, please cite it."
+type: software
+authors:
+  - family-names: Szulia
+    given-names: Maciej
+license: MIT
+repository-code: "https://github.com/maciejszulia/math"
+url: "https://allensteincomputing.eu/"

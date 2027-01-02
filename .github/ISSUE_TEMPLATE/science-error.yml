@@ -1,0 +1,39 @@
+name: "Błąd w matematyce albo fizyce / A mistake in mathematics or physics"
+description: "Wzór, liczba albo zdanie, które się nie zgadza. / A formula, a number or a sentence that is not right."
+title: "Błąd / Mistake: "
+labels: ["math or physics"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Nie podawaj imienia, zdjęcia ani danych dziecka. To zgłoszenie widzi każdy.
+
+        Do not give the name, a photo or any data of a child. Everybody can see this issue.
+  - type: input
+    id: place
+    attributes:
+      label: "Gdzie / Where"
+      description: "Adres strony albo plik. / The address of the page or the file."
+      placeholder: "https://allensteincomputing.eu/how/swing/"
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: "Co tam jest / What it says now"
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: "Co powinno być i skąd to wiadomo / What it should say and how we know"
+      description: "Rachunek albo źródło. / A computation or a source."
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "Prywatność / Privacy"
+      options:
+        - label: "Nie ma tu imienia, zdjęcia ani danych dziecka. / There is no name, photo or data of a child here."
+          required: true

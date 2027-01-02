@@ -1,0 +1,9 @@
+{
+  "name": "Kaganek",
+  "image": "mcr.microsoft.com/devcontainers/python:3.14",
+  "features": { "ghcr.io/devcontainers/features/node:1": { "version": "22" } },
+  "postCreateCommand": "pip install -r requirements.txt",
+  "postAttachCommand": "python tools/build_site.py out/site && python -m http.server 8000 --directory out/site",
+  "forwardPorts": [8000],
+  "portsAttributes": { "8000": { "label": "Kaganek", "onAutoForward": "openPreview" } }
+}

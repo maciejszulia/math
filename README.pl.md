@@ -2,7 +2,7 @@
 
 [English version](README.md)
 
-Kaganek tworzy ruchome obrazy matematyki dla osoby, która zaczyna od zera. Program liczy każdy obraz z wzoru. Symbol ma ten sam kolor we wzorze, na rysunku i w objaśnieniu.
+[Kaganek](https://allensteincomputing.eu/) tworzy ruchome obrazy matematyki dla osoby, która zaczyna od zera. Program liczy każdy obraz z wzoru. Symbol ma ten sam kolor we wzorze, na rysunku i w objaśnieniu.
 
 Kaganek oznacza lampkę oliwną. Zwrot „nieść kaganek oświaty” oznacza uczenie ludzi.
 
@@ -32,6 +32,59 @@ Kliknij obraz. Strona karty zaczyna się od pytania dla dziecka. Dalej strona po
 | [<img src="media/ai/07-gradient-descent.pl.webp" alt="Spadek gradientu" width="280">](book/pl/ai/07-gradient-descent.md)<br>**7. Spadek gradientu**<br>Tak uczy się AI: schodzi po zboczu błędu.<br>*Jak zejść w dolinę bez latarki?* | [<img src="media/ai/08-neural-network.pl.webp" alt="Sieć neuronowa" width="280">](book/pl/ai/08-neural-network.md)<br>**8. Sieć neuronowa**<br>Uczy się wyginać granicę między grupami.<br>*Jak komputer uczy się na błędach?* | [<img src="media/ai/09-attention.pl.webp" alt="Uwaga (attention)" width="280">](book/pl/ai/09-attention.md)<br>**9. Uwaga (attention)**<br>Każde słowo pyta: kto do mnie pasuje?<br>*Na które słowo patrzy komputer?* |
 | [<img src="media/ai/10-softmax.pl.webp" alt="Softmax" width="280">](book/pl/ai/10-softmax.md)<br>**10. Softmax**<br>Zamienia liczby na szanse.<br>*Kto dostanie najwięcej tortu?* | [<img src="media/ai/11-bayes.pl.webp" alt="Twierdzenie Bayesa" width="280">](book/pl/ai/11-bayes.md)<br>**11. Twierdzenie Bayesa**<br>Dodatni wynik testu to jeszcze nie choroba.<br>*Wykrywacz pika. Czy to potwór?* | [<img src="media/ai/12-entropy.pl.webp" alt="Entropia" width="280">](book/pl/ai/12-entropy.md)<br>**12. Entropia**<br>Liczy pytania „tak albo nie”.<br>*Po ilu pytaniach znajdziesz potwora?* |
 <!-- /cards:ai -->
+
+## Pokrętła Wszechświata
+
+[![Obrazek gry: ludzik, Słońce i planeta](site/thumbs/pl/universe.webp)](https://allensteincomputing.eu/gra/)
+
+[Pokrętła Wszechświata](https://allensteincomputing.eu/gra/) to gra w przeglądarce o stałych natury. Pierwszym odbiorcą gry są polskie szkoły i licea. Gra ma trzy poziomy wieku:
+
+- Od 7 lat do 9 lat włącznie: [zwykła gra o ciążeniu](https://allensteincomputing.eu/how/universe/) ma trzy pokrętła i trzy życzenia.
+- Od 9 lat: gracz obraca pięć pokręteł, czyli stałe $G$, $c$, $h$, $e$ i $m_e$.
+- Od 12 lat: gracz wpisuje własny wzór siły, a planeta leci według tego wzoru.
+
+W grze są:
+
+- Misje: każda misja prosi o świat, który ma podaną cechę.
+- Album światów: album zapamiętuje każdy nowy rodzaj wszechświata.
+- Szyfry: pokrętła są kluczem. Szyfr służy do zabawy i nie chroni haseł.
+- Gra dla dwojga: jedna osoba przekazuje drugiej kod zagadki.
+- Kwanty wiedzy: każdy kwant to jedna wiadomość ze źródłem. Obok stoją mity i wyjaśnienia nauki.
+- Pytania filozoficzne: dziecko zapisuje własne myśli, które zostają w przeglądarce.
+- Wyzwania bez końca: program liczy każde zadanie, a harness sprawdza odpowiedzi.
+- Internet przełożony na nauki ścisłe: sygnał, sieć albo hasło z internetu prowadzi do zjawiska ze świata.
+- Ogród odkryć: każde odkrycie to jeden kwiat.
+
+Zakładki gry:
+
+- Spacer prowadzi dziecko krok po kroku przez świat gry.
+- Czwarty wymiar pokazuje na obrazkach, jak rośnie i obraca się tesserakt.
+- Wzory układają się z klocków, a każda litera ma znaczenie i kolor.
+- Światło i czas pokazuje w 3D stożek światła i diament z pracy [arXiv:2611.34924](https://arxiv.org/abs/2611.34924).
+- Zaprojektuj świat liczy pogodę, rok i skok na planecie, którą dziecko wymyśli.
+- Internet i świat łączy rzeczy z internetu z nauką.
+- Wyzwania dopasowują poziom zadania do gracza.
+- Twoja moc pozwala dziecku wyznaczyć własną misję.
+- Tryb klasy pomaga nauczycielowi prowadzić lekcję z grą w szkole.
+
+Nowe hasła na stronie:
+
+- szyfry: [słowo w ruchu wahadła](https://allensteincomputing.eu/how/cipher/),
+- kostka: [własna kostka](https://allensteincomputing.eu/how/dice/),
+- piec: [kiedy piec przestaje grzać](https://allensteincomputing.eu/how/stove/),
+- rury: [woda w wąskiej rurze](https://allensteincomputing.eu/how/pipes/),
+- splątanie: [dwa zgrane pudełka](https://allensteincomputing.eu/how/entangled/),
+- odtwarzanie: [strzałka w innym miejscu](https://allensteincomputing.eu/how/teleport/).
+
+### Co jest prawdą, a co zabawą
+
+Gotowej teorii wszystkiego nikt nie ma. Gra pokazuje tak zwaną Core Theory, czyli grawitację Einsteina razem z Modelem Standardowym. Wzór pochodzi z pracy [S. Carrolla, równanie 7](https://arxiv.org/abs/2101.07884):
+
+$$
+W = \int_{k<\Lambda} [Dg][DA][D\psi][D\Phi] \exp i \int d^4x \sqrt{-g} \Big[ \frac{1}{16\pi G}R - \frac{1}{4}F_{\mu\nu}F^{\mu\nu} + i\bar{\psi}\gamma^\mu D_\mu\psi + |D_\mu\Phi|^2 - V(\Phi) + (\bar{\psi}^i_L Y_{ij}\Phi\psi^j_R + \mathrm{h.c.}) + \sum_a \mathcal{O}^{(a)}(\Lambda) \Big]
+$$
+
+Skutki zmiany stałych to oszacowania rzędu wielkości z [przeglądu F. C. Adamsa](https://arxiv.org/abs/1902.03928).
 
 ## Szybki start
 
@@ -65,6 +118,16 @@ Aby dodać kartę, wykonaj każdy krok w tej kolejności:
 3. Wpisz pytanie dla dziecka do pliku `cards/kids.py`.
 4. Obejrzyj wynik komendy `python engine.py sheet ai/<nazwa> out/sheet.png`.
 
+![Schemat: cards/ zasila engine.py i pages.py, a site/ i media/ trafiają do tools/build_site.py](docs/diagrams/architecture.svg)
+
+Źródło schematu: [docs/diagrams/architecture.d2](docs/diagrams/architecture.d2). Jak dodać hasło, grę, kwant wiedzy albo wyzwanie, opisuje [CONTRIBUTING.pl.md](CONTRIBUTING.pl.md).
+
+## Plany
+
+- [Roblox](https://www.roblox.com/): przepisać [physics.js](site/knobs/physics.js) na Luau. Wersja w Luau ma dać te same liczby co [testy](tests/test_knobs.mjs).
+- Telefony: najpierw strona, którą można zainstalować z przeglądarki, potem sklepy z aplikacjami.
+- [TikTok](https://www.tiktok.com/): rolki z filmów gry, które zrobi [tools/make_reel.py](tools/make_reel.py). Teraz narzędzie robi rolki z kart.
+
 ## Źródła
 
 - Wektory słów pochodzą z modelu mowy Whisper medium firmy OpenAI ([kod i wagi na licencji MIT](https://github.com/openai/whisper)). Skrypt [tools/extract_word_vectors.py](tools/extract_word_vectors.py) kopiuje 36 słów, 1024 liczby na słowo, z [konwersji faster-whisper](https://huggingface.co/Systran/faster-whisper-medium) (MIT). Słowa są angielskie, a polskie podpisy to tłumaczenia.
@@ -76,4 +139,6 @@ Aby dodać kartę, wykonaj każdy krok w tej kolejności:
 
 Licencja [MIT](LICENSE) obejmuje kod, obrazy i teksty. Nauczyciel MOŻE wydrukować plakat, pokazać filmy na lekcji i przetłumaczyć teksty.
 
-Maciej Szulia, [github.com/maciejszulia](https://github.com/maciejszulia)
+Wsparcie projektu: [adresy portfeli](https://maciejszulia.github.io/wallets/)
+
+Autor: [Maciej Szulia](https://github.com/maciejszulia)

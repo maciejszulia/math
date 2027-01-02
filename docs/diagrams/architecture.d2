@@ -1,0 +1,26 @@
+# Render: d2 --layout elk docs/diagrams/architecture.d2 docs/diagrams/architecture.svg
+direction: down
+*.style.font-size: 24
+*.style.border-radius: 0
+(** -> **)[*].style.border-radius: 0
+
+cards: "cards/\none file for one card"
+site: "site/\nentries, games, knobs"
+engine: "engine.py\ndraws and checks"
+pages: "pages.py"
+media: "media/\nposters and films"
+book: "book/\nand the tables in README"
+build: "tools/build_site.py"
+tests: "tests/\nand challenge harness"
+web: "allensteincomputing.eu"
+copy: "GitHub Pages\nspare copy"
+
+cards -> engine
+cards -> pages
+engine -> media
+pages -> book
+media -> build
+site -> build
+site -> tests
+build -> web
+build -> copy

@@ -2,7 +2,7 @@
 
 [Po polsku](README.pl.md)
 
-Kaganek makes moving pictures of mathematics for people who start from zero. Every picture is computed from its formula. A symbol keeps one colour: in the formula, in the picture and in the legend.
+[Kaganek](https://allensteincomputing.eu/) makes moving pictures of mathematics for people who start from zero. Every picture is computed from its formula. A symbol keeps one colour: in the formula, in the picture and in the legend.
 
 A *kaganek* is a small oil lamp. In Polish, to carry the *kaganek* means to bring learning to people.
 
@@ -33,6 +33,59 @@ Click a picture to open its page. A page goes from easy to hard: the question fo
 | [<img src="media/ai/10-softmax.en.webp" alt="Softmax" width="280">](book/en/ai/10-softmax.md)<br>**10. Softmax**<br>It turns any numbers into chances.<br>*Who gets the biggest piece of cake?* | [<img src="media/ai/11-bayes.en.webp" alt="Bayes' rule" width="280">](book/en/ai/11-bayes.md)<br>**11. Bayes' rule**<br>A positive test is not yet an illness.<br>*The detector beeps. Is it a monster?* | [<img src="media/ai/12-entropy.en.webp" alt="Entropy" width="280">](book/en/ai/12-entropy.md)<br>**12. Entropy**<br>It counts yes-or-no questions.<br>*How many questions find the monster?* |
 <!-- /cards:ai -->
 
+## Universe Knobs
+
+[![Picture of the game: a small hero, the Sun and a planet](site/thumbs/en/universe.webp)](https://allensteincomputing.eu/en/gra/)
+
+[Universe Knobs](https://allensteincomputing.eu/en/gra/) is a game in the browser about the constants of nature. Polish primary and secondary schools are its first audience. It has three age levels:
+
+- Ages 7 to 9: the [simple game about gravity](https://allensteincomputing.eu/en/how/universe/) has three knobs and three wishes.
+- From 9: the player turns five knobs, the constants $G$, $c$, $h$, $e$ and $m_e$.
+- From 12: the player types an own law of force, and the planet flies by it.
+
+Inside the game:
+
+- Missions: each one asks for a world with a given property.
+- Album of worlds: it remembers every new kind of universe.
+- Ciphers: the knobs are the key. The cipher is a toy and does not protect passwords.
+- Two players: one person hands the code of a puzzle to the other.
+- Quanta of knowledge: each quantum is one fact with a source. Myths stand next to what science says about them.
+- Questions of philosophy: the child writes down own thoughts, which stay in the browser.
+- Endless challenges: the program computes every task, and a harness checks the answers.
+- The internet translated into science: a signal, a network or a password leads to something in nature.
+- Garden of discoveries: each discovery is a flower.
+
+Tabs of the game:
+
+- A walk leads the child step by step through the world of the game.
+- Fourth dimension shows in pictures how a tesseract grows and turns.
+- Formulas build themselves from blocks, and each letter has a meaning and a colour.
+- Light and time shows in 3D the light cone and the diamond from [arXiv:2611.34924](https://arxiv.org/abs/2611.34924).
+- Design a world computes the warmth, the year and the jump on a planet that the child invents.
+- Internet and the world joins things from the internet with science.
+- Challenges fit the level of a task to the player.
+- Your power lets the child set an own mission.
+- Class mode helps a teacher run a lesson with the game at school.
+
+New questions on the site:
+
+- ciphers: [a word in a pendulum](https://allensteincomputing.eu/en/how/cipher/),
+- dice: [an own die](https://allensteincomputing.eu/en/how/dice/),
+- stove: [when a stove stops heating](https://allensteincomputing.eu/en/how/stove/),
+- pipes: [water in a narrow pipe](https://allensteincomputing.eu/en/how/pipes/),
+- entanglement: [two boxes that agree](https://allensteincomputing.eu/en/how/entangled/),
+- rebuilding: [an arrow in another place](https://allensteincomputing.eu/en/how/teleport/).
+
+### What is true and what is play
+
+Nobody has a finished theory of everything. The game shows the so-called Core Theory, the gravity of Einstein together with the Standard Model. The formula comes from [S. Carroll, equation 7](https://arxiv.org/abs/2101.07884):
+
+$$
+W = \int_{k<\Lambda} [Dg][DA][D\psi][D\Phi] \exp i \int d^4x \sqrt{-g} \Big[ \frac{1}{16\pi G}R - \frac{1}{4}F_{\mu\nu}F^{\mu\nu} + i\bar{\psi}\gamma^\mu D_\mu\psi + |D_\mu\Phi|^2 - V(\Phi) + (\bar{\psi}^i_L Y_{ij}\Phi\psi^j_R + \mathrm{h.c.}) + \sum_a \mathcal{O}^{(a)}(\Lambda) \Big]
+$$
+
+The effects of other constants are estimates of the order of magnitude from the [review of F. C. Adams](https://arxiv.org/abs/1902.03928).
+
 ## Quick start
 
 You need Python 3.14 and ffmpeg.
@@ -60,6 +113,16 @@ Add `--kid` to the last command to get the film for a child.
 
 To add a card, copy `cards/ai/dot_product.py`, add its name to `PLATES` in `engine.py` and its question to `cards/kids.py`, and look at the result with `python engine.py sheet ai/<name> out/sheet.png`.
 
+![Diagram: cards/ feeds engine.py and pages.py, while site/ and media/ go into tools/build_site.py](docs/diagrams/architecture.svg)
+
+Source of the diagram: [docs/diagrams/architecture.d2](docs/diagrams/architecture.d2). [CONTRIBUTING.md](CONTRIBUTING.md) tells how to add a question, a game, a quantum of knowledge or a challenge.
+
+## Plans
+
+- [Roblox](https://www.roblox.com/): rewrite [physics.js](site/knobs/physics.js) in Luau. The Luau version must give the same numbers as the [tests](tests/test_knobs.mjs).
+- Phones: first a site that installs from the browser, then the application stores.
+- [TikTok](https://www.tiktok.com/): reels from the films of the game, made with [tools/make_reel.py](tools/make_reel.py). Today the tool makes reels from cards.
+
 ## Sources
 
 - The word vectors come from the speech model Whisper medium by OpenAI ([code and weights under MIT](https://github.com/openai/whisper)). [tools/extract_word_vectors.py](tools/extract_word_vectors.py) copies 36 words, 1024 numbers each, from the [faster-whisper conversion](https://huggingface.co/Systran/faster-whisper-medium) (MIT). The words are English. The Polish captions are translations.
@@ -71,4 +134,6 @@ To add a card, copy `cards/ai/dot_product.py`, add its name to `PLATES` in `engi
 
 [MIT](LICENSE). It covers the code, the pictures and the texts: print them, show them in class, translate them.
 
-Maciej Szulia, [github.com/maciejszulia](https://github.com/maciejszulia)
+Support the project: [wallet addresses](https://maciejszulia.github.io/wallets/)
+
+Author: [Maciej Szulia](https://github.com/maciejszulia)

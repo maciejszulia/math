@@ -1,0 +1,35 @@
+name: "Nowe pytanie dziecka / A new question of a child"
+description: "O co pyta dziecko, a strona nie odpowiada? / What does a child ask that the site does not answer?"
+title: "Pytanie / Question: "
+labels: ["child question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Formularz wypełnia dorosły. Nie podawaj imienia, zdjęcia ani danych dziecka. To zgłoszenie widzi każdy.
+
+        An adult fills in this form. Do not give the name, a photo or any data of a child. Everybody can see this issue.
+  - type: input
+    id: question
+    attributes:
+      label: "Pytanie słowami dziecka / The question in the words of the child"
+      placeholder: "Skąd w gniazdku jest prąd? / Where does the electricity in a socket come from?"
+    validations:
+      required: true
+  - type: dropdown
+    id: age
+    attributes:
+      label: "Wiek (przedział) / Age (range)"
+      options: ["7-9", "10-11", "12+"]
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Co już pomogło wyjaśnić / What has already helped to explain it"
+      description: "Doświadczenie, rysunek, źródło. / An experiment, a picture, a source."
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "Prywatność / Privacy"
+      options:
+        - label: "Nie ma tu imienia, zdjęcia ani danych dziecka. / There is no name, photo or data of a child here."
+          required: true
