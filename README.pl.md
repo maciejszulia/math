@@ -37,7 +37,7 @@ Kliknij obraz. Strona karty zaczyna się od pytania dla dziecka. Dalej strona po
 
 [![Obrazek gry: ludzik, Słońce i planeta](site/thumbs/pl/universe.webp)](https://allensteincomputing.eu/gra/)
 
-[Pokrętła Wszechświata](https://allensteincomputing.eu/gra/) to gra w przeglądarce o stałych natury. Pierwszym odbiorcą gry są polskie szkoły i licea. Gra ma trzy poziomy wieku:
+[Pokrętła Wszechświata](https://allensteincomputing.eu/gra/) to gra w przeglądarce o stałych natury. Pierwszym odbiorcą gry są polskie szkoły i licea. Gra ma trzy sposoby zabawy:
 
 - Od 7 lat do 9 lat włącznie: [zwykła gra o ciążeniu](https://allensteincomputing.eu/how/universe/) ma trzy pokrętła i trzy życzenia.
 - Od 9 lat: gracz obraca pięć pokręteł, czyli stałe $G$, $c$, $h$, $e$ i $m_e$.
@@ -63,9 +63,25 @@ Zakładki gry:
 - Światło i czas pokazuje w 3D stożek światła i diament z pracy [arXiv:2611.34924](https://arxiv.org/abs/2611.34924).
 - Zaprojektuj świat liczy pogodę, rok i skok na planecie, którą dziecko wymyśli.
 - Internet i świat łączy rzeczy z internetu z nauką.
+- Ruch, siły i ciepło ma dwanaście kart w 3D: rzut, rakieta, wahadło, kolejka, piec z rurami i inne.
+- Fale, prąd i kwanty ma dwanaście kart w 3D: karetka, tęcza, obwód, neon, tunelowanie i inne.
+- Żywe rzeczy pokazuje człowieka, kota, mysz, trawę, studnię, kaszalota i rekina.
+- Świat w liczbach rysuje czternaście wykresów z prawdziwych danych. Każdy wykres podaje źródło.
+- Nowości nauki opowiada osiem prac z arXiv z grudnia 2026 r. Recenzenci jeszcze nie ocenili tych prac.
+- Przewiduj pokazuje początek zjawiska i pyta, co będzie dalej.
 - Wyzwania dopasowują poziom zadania do gracza.
 - Twoja moc pozwala dziecku wyznaczyć własną misję.
 - Tryb klasy pomaga nauczycielowi prowadzić lekcję z grą w szkole.
+
+Każda karta w dziewięciu zakładkach ma wzór, objaśnienie liter i od dwóch do pięciu źródeł. Gracz wybiera poziom: 7–9, 9–12, 12–15 albo dorosły. Karta tłumaczy to samo zjawisko coraz dokładniej.
+
+![Dwanaście kart w 3D o ruchu, siłach i cieple](media/knobs/motion.webp)
+
+Strony dla dorosłych, którzy uczą dzieci:
+
+- [Wydrukuj i baw się](https://allensteincomputing.eu/play/): kolorowanki, puzzle i kontrastowe obrazki dla niemowląt.
+- [Jak uczyć w jakim wieku](https://allensteincomputing.eu/ages/): sześć etapów i siedem krótkich lekcji ze źródłami naukowymi.
+- [Dla szkół](https://allensteincomputing.eu/school/): cztery scenariusze lekcji, punkty podstawy programowej, plakat, ulotka i prezentacja.
 
 Nowe hasła na stronie:
 

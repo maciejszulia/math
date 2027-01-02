@@ -37,7 +37,7 @@ Click a picture to open its page. A page goes from easy to hard: the question fo
 
 [![Picture of the game: a small hero, the Sun and a planet](site/thumbs/en/universe.webp)](https://allensteincomputing.eu/en/gra/)
 
-[Universe Knobs](https://allensteincomputing.eu/en/gra/) is a game in the browser about the constants of nature. Polish primary and secondary schools are its first audience. It has three age levels:
+[Universe Knobs](https://allensteincomputing.eu/en/gra/) is a game in the browser about the constants of nature. Polish primary and secondary schools are its first audience. It has three ways to play:
 
 - Ages 7 to 9: the [simple game about gravity](https://allensteincomputing.eu/en/how/universe/) has three knobs and three wishes.
 - From 9: the player turns five knobs, the constants $G$, $c$, $h$, $e$ and $m_e$.
@@ -63,9 +63,25 @@ Tabs of the game:
 - Light and time shows in 3D the light cone and the diamond from [arXiv:2611.34924](https://arxiv.org/abs/2611.34924).
 - Design a world computes the warmth, the year and the jump on a planet that the child invents.
 - Internet and the world joins things from the internet with science.
+- Motion, forces and heat has twelve 3D cards: a throw, a rocket, a pendulum, a coaster, a boiler with pipes and more.
+- Waves, current and quanta has twelve 3D cards: a siren, a rainbow, a circuit, a neon sign, tunnelling and more.
+- Living things shows a human, a cat, a mouse, grass, a well, a sperm whale and a shark.
+- World in numbers draws fourteen charts from real data. Each chart names its source.
+- News from science tells eight arXiv papers from December 2026. Reviewers have not judged these papers yet.
+- Predict shows the start of something and asks what comes next.
 - Challenges fit the level of a task to the player.
 - Your power lets the child set an own mission.
 - Class mode helps a teacher run a lesson with the game at school.
+
+Each card in nine of the tabs has a formula, the meaning of its letters and two to five sources. The player picks a level: 7–9, 9–12, 12–15 or adult. The card then explains the same thing in more depth.
+
+![Twelve 3D cards about waves, current and quanta](media/knobs/light.webp)
+
+Pages for adults who teach children (in Polish):
+
+- [Print and play](https://allensteincomputing.eu/play/): colouring pages, puzzles and high-contrast pictures for babies.
+- [How to teach at which age](https://allensteincomputing.eu/ages/): six stages and seven short lessons with scientific sources.
+- [For schools](https://allensteincomputing.eu/school/): four lesson plans, points of the Polish curriculum, a poster, a leaflet and slides.
 
 New questions on the site:
 
