@@ -1,0 +1,42 @@
+{
+  "land": "chance",
+  "msc": ["65", "60", "37"],
+  "level": 2,
+  "game": "dice",
+  "still": 0.9,
+  "next": ["cipher", "mouse"],
+  "tex": "x_{n+1} = (a\\,x_n + c)\\,\\mathrm{mod}\\,m",
+  "source": "https://en.wikipedia.org/wiki/Linear_congruential_generator",
+  "pl": {
+    "ask": "Czy umiesz wymyślić własną kostkę?",
+    "find": "kostka losowanie przypadek losowe liczby gra planeta komputer maszynka",
+    "story": [
+      "Komputer nie ma rąk. Jak rzuca kostką?",
+      "Liczba skacze po kole: mnożysz i dodajesz.",
+      "Zła maszynka szybko wraca i tańczy w kółko.",
+      "Dobra maszynka odwiedza wszystkie pola koła.",
+      "Komputer tylko udaje przypadek.",
+      "Ta sama liczba na start daje te same rzuty.",
+      "Twoja kostka losuje teraz planetę z ludzikiem.",
+      "Prawdziwe komputery mają o wiele większe maszynki."
+    ],
+    "real": "Rzuć prawdziwą kostką trzydzieści razy. Stawiaj kreskę przy każdym oku. Które wypadło najczęściej?",
+    "adults": "Liniowy generator kongruencyjny. Okres jest pełny, czyli równy m, gdy c i m są względnie pierwsze, a − 1 dzieli się przez każdy dzielnik pierwszy m oraz przez 4, jeśli m dzieli się przez 4 (twierdzenie Hulla i Dobella). Pełny okres to za mało, by liczby były dobrze losowe."
+  },
+  "en": {
+    "ask": "Can you invent your own die?",
+    "find": "die dice random chance numbers game planet computer machine",
+    "story": [
+      "A computer has no hands. How does it roll dice?",
+      "A number jumps round a circle: multiply and add.",
+      "A bad machine soon returns and dances in circles.",
+      "A good machine visits every place of the circle.",
+      "A computer only pretends to be random.",
+      "The same starting number gives the same rolls.",
+      "Now your die rolls a planet with a little person.",
+      "Real computers have much bigger machines."
+    ],
+    "real": "Roll a real die thirty times. Draw a stroke for each face. Which face came most often?",
+    "adults": "A linear congruential generator. The period is full, equal to m, when c and m are coprime, a − 1 is divisible by every prime factor of m, and by 4 if m is divisible by 4 (the Hull–Dobell theorem). A full period alone does not make the numbers well random."
+  }
+}

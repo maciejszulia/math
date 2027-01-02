@@ -1,0 +1,38 @@
+{
+  "land": "machines",
+  "msc": ["94"],
+  "level": 1,
+  "game": "mouse",
+  "still": 0.72,
+  "next": ["sneak", "swing"],
+  "tex": "(\\Delta x, \\Delta y) = \\arg\\max_{(u, v)} \\sum_{x, y} A(x, y)\\, B(x + u, y + v)",
+  "source": "https://en.wikipedia.org/wiki/Optical_mouse",
+  "pl": {
+    "ask": "Jak działa myszka komputerowa?",
+    "find": "myszka mysz myszki kursor strzałka komputer aparat okruszki klikanie",
+    "story": [
+      "Pod brzuchem myszki świeci mała lampka.",
+      "Mały aparat robi zdjęcia biurka: ponad tysiąc na sekundę.",
+      "Na zdjęciach widać okruszki i małe rysy.",
+      "Myszka szuka, gdzie pasuje nowe zdjęcie.",
+      "Tu pasuje! Myszka wie, dokąd pojechała.",
+      "Strzałka na ekranie jedzie tak samo."
+    ],
+    "real": "Obróć myszkę i poszukaj światełka, ale nie patrz prosto w nie. Potem postaw myszkę na lusterku. Czy strzałka nadal słucha?",
+    "adults": "Dopasowanie obrazów (korelacja). Układ w myszce szuka przesunięcia, przy którym zdjęcie A najlepiej zgadza się ze zdjęciem B."
+  },
+  "en": {
+    "ask": "How does a computer mouse work?",
+    "find": "mouse cursor arrow pointer computer camera crumbs click",
+    "story": [
+      "A small lamp shines under the belly of the mouse.",
+      "A tiny camera photographs the desk: over a thousand times a second.",
+      "The photos show crumbs and small scratches.",
+      "The mouse looks for the place where the new photo fits.",
+      "It fits here! The mouse knows where it has gone.",
+      "The arrow on the screen moves the same way."
+    ],
+    "real": "Turn a mouse over and find the light. Do not stare into it. Then put the mouse on a mirror. Does the arrow still listen?",
+    "adults": "Image matching (correlation). The chip in the mouse looks for the shift at which photo A agrees best with photo B."
+  }
+}

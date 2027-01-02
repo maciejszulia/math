@@ -1,0 +1,42 @@
+{
+  "land": "world",
+  "msc": ["83", "85"],
+  "level": 1,
+  "game": "universe",
+  "still": 0.3,
+  "next": ["entangled", "stove"],
+  "tex": "S=\\int d^4x\\,\\sqrt{-g}\\,\\left[\\frac{R}{16\\pi G}-\\frac{1}{4}F_{\\mu\\nu}F^{\\mu\\nu}+i\\bar{\\psi}\\gamma^\\mu D_\\mu\\psi+|D_\\mu\\Phi|^2-V(\\Phi)+(\\bar{\\psi}^i_L Y_{ij}\\Phi\\psi^j_R+h.c.)\\right]",
+  "source": "https://arxiv.org/abs/2101.07884",
+  "pl": {
+    "ask": "Co by było, gdyby ciążenie było słabsze?",
+    "find": "wszechświat ciążenie grawitacja stałe pokrętła teoria wszystkiego słońce gwiazda skok planeta atom świat",
+    "story": [
+      "Świat ma ukryte pokrętła. Jedno to ciążenie.",
+      "Mniej ciążenia, więc skok jest wyższy!",
+      "Ale Słońce też potrzebuje ciążenia. Bez niego gaśnie.",
+      "Cięższy elektron pomaga. Słońce znów się zapala.",
+      "Jedno pokrętło psuje, a drugie naprawia.",
+      "Pokrętło kwantów zmienia kolor światła.",
+      "Prawdziwych pokręteł nikt nie umie przekręcić.",
+      "Ale znasz reguły, więc wymyślisz samolot!"
+    ],
+    "real": "Podskocz w basenie i na podłodze. Gdzie lecisz wolniej? Woda pomaga nagiąć świat. Zabierz dorosłego.",
+    "adults": "To działanie tak zwanej Core Theory: grawitacja Einsteina razem z Modelem Standardowym. Opisuje codzienny świat, ale nie jest teorią wszystkiego, bo nie działa na przykład wewnątrz czarnych dziur. Skutki zmiany stałych to oszacowania rzędu wielkości z przeglądu F. C. Adamsa, arXiv 1902.03928."
+  },
+  "en": {
+    "ask": "What if gravity were weaker?",
+    "find": "universe gravity constants knobs theory of everything sun star jump planet atom world",
+    "story": [
+      "The world has hidden knobs. One of them is gravity.",
+      "Less gravity, so the jump is higher!",
+      "But the Sun needs gravity too. Without it, the Sun goes out.",
+      "A heavier electron helps. The Sun lights up again.",
+      "One knob breaks the world and another one mends it.",
+      "The quantum knob changes the colour of light.",
+      "Nobody can turn the real knobs.",
+      "But you know the rules, so you can invent an aeroplane!"
+    ],
+    "real": "Jump in a pool and on the floor. Where do you fall slower? Water helps you bend the world. Take an adult with you.",
+    "adults": "This is the action of the so-called Core Theory: the gravity of Einstein together with the Standard Model. It describes the everyday world, but it is not a theory of everything: it fails, for example, inside black holes. The effects of other constants are estimates of the order of magnitude from the review of F. C. Adams, arXiv 1902.03928."
+  }
+}

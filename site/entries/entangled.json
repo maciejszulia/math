@@ -1,0 +1,42 @@
+{
+  "land": "chance",
+  "msc": ["81", "91"],
+  "level": 2,
+  "game": "entangled",
+  "still": 0.9,
+  "next": ["teleport", "sneak"],
+  "tex": "P_{\\mathrm{win}} = \\cos^2\\frac{\\pi}{8} \\approx 0.854 > \\frac{3}{4}",
+  "source": "https://en.wikipedia.org/wiki/CHSH_inequality",
+  "pl": {
+    "ask": "Czy dwa pudełka mogą być zgrane bez rozmowy?",
+    "find": "splątanie kwantowe pudełka para zgrane bez rozmowy cząstki Bell gra przypadek",
+    "story": [
+      "Dwa ludziki siedzą daleko i nie mogą rozmawiać.",
+      "Wygrywają, gdy mówią to samo. Przy dwóch czerwonych różnie.",
+      "Zwykły plan wygrywa najwyżej trzy razy na cztery.",
+      "Splątane pudełka potrafią wygrać około 85 razy na 100.",
+      "Pudełka nie wysyłają sobie żadnych wiadomości.",
+      "Każde pudełko osobno daje zwykły przypadek: pół na pół.",
+      "Zgranie widać dopiero, gdy porównasz wyniki obu stron.",
+      "W prawdziwym świecie takie pudełka to pary cząstek."
+    ],
+    "real": "Włóżcie do dwóch kopert kartki z planem: tak albo nie. Każdy bierze swoją kopertę i siada w innym pokoju. Rzućcie monetami: orzeł to niebieska karta, reszka czerwona. Zagrajcie 20 razy i policzcie wygrane. Krótka gra czasem da szczęście. W długiej grze koperty nie przebiją 3 na 4. W kopertach odpowiedzi są zapisane z góry. Splątanych cząstek nie da się tak opisać.",
+    "adults": "Gra CHSH i nierówność Bella. Para dzieli stan (|00⟩+|11⟩)/√2 i mierzy pod wybranymi kątami. Zwykłe strategie wygrywają najwyżej 3/4 rund, a kwantowe do cos²(π/8). Splątanie nie pozwala przesyłać wiadomości, bo każda strona osobno widzi czysty przypadek."
+  },
+  "en": {
+    "ask": "Can two boxes agree without talking?",
+    "find": "quantum entanglement boxes pair agree without talking particles Bell game chance",
+    "story": [
+      "Two friends sit far apart and cannot talk.",
+      "They win by saying the same. Two red cards: say different.",
+      "An ordinary plan wins at most three times in four.",
+      "Entangled boxes can win about 85 times in 100.",
+      "The boxes do not send each other any messages.",
+      "Each box alone gives plain chance: half and half.",
+      "You see the match only after comparing both sides.",
+      "In the real world, such boxes are pairs of particles."
+    ],
+    "real": "Put cards with a plan into two envelopes: yes or no. Each player takes an envelope and sits in another room. Toss coins: heads is the blue card, tails the red one. Play 20 times and count the wins. A short game may bring luck. In a long game envelopes do not beat 3 in 4. Envelopes hold answers written down in advance. Entangled particles cannot be described that way.",
+    "adults": "The CHSH game and Bell's inequality. The pair shares the state (|00⟩+|11⟩)/√2 and measures at chosen angles. Ordinary strategies win at most 3/4 of the rounds, quantum ones up to cos²(π/8). Entanglement cannot send messages, because each side alone sees pure chance."
+  }
+}

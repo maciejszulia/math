@@ -1,0 +1,42 @@
+{
+  "land": "world",
+  "msc": ["81", "94"],
+  "level": 3,
+  "game": "teleport",
+  "still": 0.39,
+  "next": ["entangled", "swing"],
+  "tex": "|\\psi\\rangle \\, |\\Phi^{+}\\rangle = \\frac{1}{2} \\sum_{a,b} |\\beta_{ab}\\rangle \\, X^b Z^a |\\psi\\rangle",
+  "source": "https://en.wikipedia.org/wiki/Quantum_teleportation",
+  "pl": {
+    "ask": "Jak odtworzyć strzałkę w innym miejscu?",
+    "find": "teleportacja kwantowa strzałka przenieść odtworzyć splątanie cząstki wiadomość qubit",
+    "story": [
+      "Ludzik ma na kartce strzałkę, której nikt nie zna.",
+      "Para splątanych cząstek rozdziela się na dwa miejsca.",
+      "Pomiar po lewej ściera strzałkę z kartki.",
+      "Bez wiadomości prawa strona jest całkiem pomieszana.",
+      "Dwa małe sygnały mówią, jaki ruch zrobić.",
+      "Strzałka wraca. Wiadomość nie leci szybciej niż światło.",
+      "To działa dla cząstek, a nie dla ludzi ani zwierząt.",
+      "Domek na kartce to tylko rysunek strzałki."
+    ],
+    "real": "Narysuj strzałkę w górę, w prawo, w dół albo w lewo. Wylosuj z kolegą tajny obrót. Zapiszcie go na dwóch kartkach w kopertach. Idźcie z kopertami do dwóch pokoi. Obróć strzałkę o tajny obrót i powiedz wynik. Kolega cofa obrót i rysuje twoją strzałkę. Sam wynik bez koperty nic nie zdradza. W kopertach musisz obejrzeć strzałkę. Przy cząstkach nikt na nią nie patrzy.",
+    "adults": "Teleportacja stanu jednego qubitu. Alicja mierzy swój qubit i połowę pary w bazie Bella, a potem wysyła dwa bity. Bob stosuje X i Z według tych bitów. Przenosi się stan, nie materia, a oryginał znika, bo stanu nie da się skopiować."
+  },
+  "en": {
+    "ask": "How do you rebuild an arrow in another place?",
+    "find": "quantum teleportation arrow move rebuild entanglement particles message qubit",
+    "story": [
+      "A friend has an arrow on a card that nobody knows.",
+      "A pair of entangled particles splits into two places.",
+      "A measurement on the left wipes the arrow off the card.",
+      "Without the message, the right side is completely jumbled.",
+      "Two small signals say which move to make.",
+      "The arrow is back. The message is not faster than light.",
+      "This works for particles, not for people or animals.",
+      "The house on the card only draws the arrow."
+    ],
+    "real": "Draw an arrow up, right, down or left. Pick a secret turn with a friend. Write it on two cards in envelopes. Take the envelopes into two rooms. Turn your arrow by the secret turn and say the result. Your friend turns it back and draws your arrow. The result without the envelope tells nothing. With envelopes you must look at the arrow. With particles nobody looks at it.",
+    "adults": "Teleportation of the state of one qubit. Alice measures her qubit and half of a pair in the Bell basis, then sends two bits. Bob applies X and Z as the bits say. The state moves, not matter, and the original is gone because a state cannot be copied."
+  }
+}

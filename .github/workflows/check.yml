@@ -15,3 +15,12 @@ jobs:
       - run: python engine.py check ai
       - run: python pages.py --check
       - run: python tests/test_readme.py
+      - run: python tools/build_site.py "$RUNNER_TEMP/site" --url https://allensteincomputing.eu/
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: for test in tests/test_*.mjs; do node "$test"; done

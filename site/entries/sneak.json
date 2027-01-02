@@ -1,0 +1,37 @@
+{
+  "land": "shapes",
+  "msc": ["15"],
+  "level": 2,
+  "game": "sneak",
+  "still": 0.8,
+  "next": ["swing", "mouse"],
+  "card": "ai/dot_product",
+  "tex": "\\cos\\theta = \\frac{a \\cdot b}{|a|\\,|b|} = \\frac{a_x b_x + a_y b_y}{|a|\\,|b|}",
+  "source": "https://en.wikipedia.org/wiki/Dot_product",
+  "pl": {
+    "ask": "Skąd potwór w grze wie, że mnie widzi?",
+    "find": "potwór gra komputerowa widzi skradanie chowanie kąt patrzy strzałka iloczyn skalarny",
+    "story": [
+      "Ten potwór patrzy tam, gdzie świeci żółte światło.",
+      "Gra liczy jedną liczbę. Widzisz ją na górze.",
+      "Liczba mówi, czy potwór patrzy na ciebie.",
+      "Największa liczba to jeden. Potwór patrzy prosto na ciebie!",
+      "Za jego plecami liczba jest najmniejsza. Tam idź po ciastka!"
+    ],
+    "real": "Stań za plecami kolegi, potem z boku, potem przed nim. Kiedy kolega cię widzi bez obracania głowy?",
+    "adults": "Iloczyn skalarny dwóch strzałek o długości jeden. Strzałka a pokazuje, dokąd patrzy potwór, a strzałka b prowadzi od potwora do ciebie."
+  },
+  "en": {
+    "ask": "How does a monster in a game know that it sees me?",
+    "find": "monster computer game sees sneaking hiding angle looks arrow dot product",
+    "story": [
+      "This monster looks where the yellow light shines.",
+      "The game works out one number. You see it at the top.",
+      "The number tells whether the monster looks at you.",
+      "The biggest number is one. The monster looks straight at you!",
+      "Behind its back the number is smallest. Get the cookies there!"
+    ],
+    "real": "Stand behind a friend, then beside, then in front. When does your friend see you without turning the head?",
+    "adults": "The dot product of two arrows of length one. Arrow a shows where the monster looks, and arrow b leads from the monster to you."
+  }
+}

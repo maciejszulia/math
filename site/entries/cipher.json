@@ -1,0 +1,42 @@
+{
+  "land": "puzzles",
+  "msc": ["94", "11"],
+  "level": 2,
+  "game": "cipher",
+  "still": 0.5,
+  "next": ["dice", "sneak"],
+  "tex": "N = \\frac{\\tau}{2\\pi\\sqrt{L/g}},\\qquad k_i = (p_i + N)\\,\\mathrm{mod}\\,n",
+  "source": "https://en.wikipedia.org/wiki/Pendulum",
+  "pl": {
+    "ask": "Jak schować słowo w ruchu wahadła?",
+    "find": "szyfr tajne słowo kod wahadło sprężyna światło szpieg alfabet zagadka",
+    "story": [
+      "Ktoś przesunął litery. Słowo wygląda jak bełkot.",
+      "Klucz chowa się w ruchu. Policz wahnięcia.",
+      "Długie wahadło buja wolno, a krótkie szybko.",
+      "Ustaw koło na tę liczbę i czytaj.",
+      "Odczytane słowo mówi, gdzie jest następny klucz.",
+      "Światło drga ogromnie szybko, więc gra je zwalnia.",
+      "To szyfr do zabawy. Łatwo go złamać!",
+      "Prawdziwych haseł nim nie chowaj."
+    ],
+    "real": "Zawieś piłeczkę w skarpetce na sznurku. Policz wahnięcia w dziesięć sekund. Skróć sznurek i policz znowu.",
+    "adults": "Szyfr Cezara z kluczem z fizyki. Okres małych wahań to T = 2π√(L/g), a ciężarka na sprężynie T = 2π√(m/k). Klucz N to liczba wahnięć w czasie τ, n to długość alfabetu. Taki szyfr łamie się, sprawdzając wszystkie przesunięcia."
+  },
+  "en": {
+    "ask": "How do you hide a word in a pendulum?",
+    "find": "cipher secret word code pendulum spring light spy alphabet puzzle",
+    "story": [
+      "Someone has moved the letters. The word looks like gibberish.",
+      "The key hides in a motion. Count the swings.",
+      "A long pendulum swings slowly, and a short one fast.",
+      "Set the wheel to that number and read.",
+      "The word you read tells you where the next key is.",
+      "Light shakes enormously fast, so the game slows it down.",
+      "This cipher is for fun. It is easy to break!",
+      "Do not hide real passwords with it."
+    ],
+    "real": "Hang a ball in a sock on a string. Count its swings in ten seconds. Make the string shorter and count again.",
+    "adults": "A Caesar cipher with a key from physics. A small swing has the period T = 2π√(L/g), a mass on a spring T = 2π√(m/k). The key N is the number of swings in the time τ, n is the length of the alphabet. Trying all shifts breaks the cipher."
+  }
+}

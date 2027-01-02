@@ -1,0 +1,36 @@
+{
+  "land": "change",
+  "msc": ["34", "70"],
+  "level": 1,
+  "game": "swing",
+  "still": 0.85,
+  "next": ["mouse", "sneak"],
+  "tex": "\\ddot\\theta = -\\frac{g}{L}\\sin\\theta - c\\,\\dot\\theta",
+  "source": "https://en.wikipedia.org/wiki/Pendulum_(mechanics)",
+  "pl": {
+    "ask": "Jak wysoko rozbujać huśtawkę?",
+    "find": "huśtawka huśtanie bujanie pchnięcie rytm wahadło plac zabaw rezonans",
+    "story": [
+      "Huśtawka lata w swoim rytmie: tam i z powrotem.",
+      "Pchnij wtedy, gdy huśtawka rusza do przodu.",
+      "Małe pchnięcie w dobrej chwili daje plus.",
+      "Plusy dodają się. Huśtawka leci coraz wyżej.",
+      "Dlatego mały braciszek rozbuja dużego potwora!"
+    ],
+    "real": "Na placu zabaw pchaj huśtawkę jednym palcem, zawsze w tej samej chwili. Jak wysoko poleci?",
+    "adults": "Równanie wahadła i rezonans. Kąt θ zmienia się pod wpływem ciężaru g na linie o długości L, a c opisuje opór powietrza."
+  },
+  "en": {
+    "ask": "How do you make a swing fly high?",
+    "find": "swing swinging push rhythm pendulum playground resonance",
+    "story": [
+      "A swing flies in its own rhythm: there and back.",
+      "Push when the swing starts to fly forward.",
+      "A small push at the right moment gives a plus.",
+      "The pluses add up. The swing flies higher and higher.",
+      "That is how a small brother swings a big monster!"
+    ],
+    "real": "Push a swing with one finger, always at the same moment. How high will it fly?",
+    "adults": "The pendulum equation and resonance. The angle θ changes under gravity g on a rope of length L, and c describes the drag of the air."
+  }
+}

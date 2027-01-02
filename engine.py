@@ -414,6 +414,7 @@ class Sheet:
     """A static page in pixels, origin top left, rendered at `scale`."""
 
     def __init__(self, width, height, scale=1, paper=PAPER):
+        self.width = width
         self.fig = Figure(figsize=(width / 72, height / 72), dpi=72 * scale, facecolor=paper)
         self.canvas = FigureCanvasAgg(self.fig)
         self.ax = self.fig.add_axes((0, 0, 1, 1))
@@ -504,27 +505,34 @@ def scaled(slots, scale):
     return [(card, *(round(v * scale) for v in place)) for card, *place in slots]
 
 
+def wall(cards, scale):
+    """An empty wall poster, 2560 x 1440 for twelve cards, and the places of its panels in rows of four."""
+    columns, rows = min(4, len(cards)), -(-len(cards) // 4)
+    places = [(12 + i % 4 * 636.6, 62 + i // 4 * 458, i + 1, card) for i, card in enumerate(cards)]
+    return Sheet(round(14 + 636.6 * columns), 66 + 458 * rows, scale), places
+
+
 def poster(cards, lang, scale=1, plate=None):
-    """2560 x 1440 wall poster of twelve cards, or the panel of a single card."""
+    """Wall poster of a plate, or the panel of a single card."""
     if plate is None:
         sheet = Sheet(PANEL[0] + 16, PANEL[1] + 16, scale)
         slots = [panel(sheet, 8, 8, 1, cards[0], lang)]
     else:
-        sheet = Sheet(2560, 1440, scale)
+        sheet, places = wall(cards, scale)
         sheet.text(16, 43, PLATES[plate][lang], 34, bold=True)
-        sheet.text(2544, 30, WORDS[lang]["key"], 15.5, ha="right")
-        sheet.text(2544, 50, "github.com/maciejszulia/math", 15, GRAY, ha="right")
-        slots = [panel(sheet, 12 + i % 4 * 636.6, 62 + i // 4 * 458, i + 1, card, lang) for i, card in enumerate(cards)]
+        sheet.text(sheet.width - 16, 30, WORDS[lang]["key"], 15.5, ha="right")
+        sheet.text(sheet.width - 16, 50, "github.com/maciejszulia/math", 15, GRAY, ha="right")
+        slots = [panel(sheet, *place, lang) for place in places]
     return sheet.pixels(), scaled(slots, scale)
 
 
 def feed(cards, lang, scale=1, plate=None):
-    """1080 x 1350 feed picture of twelve cards, or the tile of a single card."""
+    """Feed picture of a plate, 1080 x 1350 for twelve cards, or the tile of a single card."""
     if plate is None:
         sheet = Sheet(TILE[0] + 16, TILE[1] + 16, scale)
         slots = [tile(sheet, 8, 8, cards[0], lang)]
     else:
-        sheet = Sheet(1080, 1350, scale)
+        sheet = Sheet(1080, (75 + 319 * -(-len(cards) // 3)) // 2 * 2, scale)  # films need an even height
         sheet.text(540, 48, PLATES[plate][lang], 40, bold=True, ha="center")
         slots = [tile(sheet, 12 + i % 3 * 356, 68 + i // 3 * 319, card, lang) for i, card in enumerate(cards)]
     return sheet.pixels(), scaled(slots, scale)
@@ -561,15 +569,15 @@ def kid_panel(sheet, x, y, number, card, lang):
 
 
 def kids(cards, lang, scale=1, plate=None):
-    """2560 x 1440 poster of twelve questions for children, or a single question."""
+    """Wall poster of questions for children, or a single question."""
     if plate is None:
         sheet = Sheet(PANEL[0] + 16, PANEL[1] + 16, scale)
         slots = [kid_panel(sheet, 8, 8, 1, cards[0], lang)]
     else:
-        sheet = Sheet(2560, 1440, scale)
+        sheet, places = wall(cards, scale)
         sheet.text(16, 43, PLATES[plate]["kids"][lang], 34, bold=True)
-        sheet.text(2544, 43, "github.com/maciejszulia/math", 15, GRAY, ha="right")
-        slots = [kid_panel(sheet, 12 + i % 4 * 636.6, 62 + i // 4 * 458, i + 1, card, lang) for i, card in enumerate(cards)]
+        sheet.text(sheet.width - 16, 43, "github.com/maciejszulia/math", 15, GRAY, ha="right")
+        slots = [kid_panel(sheet, *place, lang) for place in places]
     return sheet.pixels(), scaled(slots, scale)
 
 

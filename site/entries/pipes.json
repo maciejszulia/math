@@ -1,0 +1,38 @@
+{
+  "land": "machines",
+  "msc": ["76"],
+  "level": 2,
+  "game": "pipes",
+  "still": 0.3,
+  "next": ["stove", "mouse"],
+  "tex": "v = \\frac{Q}{A}, \\qquad Q_i = Q\\,\\frac{g_i}{g_1 + g_2 + g_3}",
+  "source": "https://en.wikipedia.org/wiki/Volumetric_flow_rate",
+  "pl": {
+    "ask": "Dlaczego w wąskiej rurze woda pędzi?",
+    "find": "rura rury woda hydraulika pompa zawór kran przepływ wąż kaloryfer łazienka",
+    "story": [
+      "Pompa pcha wodę. W grze zawsze tyle samo.",
+      "Tyle samo wody musi przejść przez każdy kawałek rury.",
+      "W wąskiej rurze jest mało miejsca. Dlatego woda pędzi.",
+      "Na rozwidleniu woda dzieli się na trzy drogi.",
+      "Bardziej otwarty zawór dostaje większą część wody.",
+      "Trzy strumienie razem to dokładnie woda z pompy."
+    ],
+    "real": "Weź wąż ogrodowy z zimną wodą. Zakryj palcem pół końca. Jak daleko teraz leci woda?",
+    "adults": "Równanie ciągłości i rozpływ równoległy. Prędkość v to przepływ Q przez przekrój A, a droga o przewodności gᵢ bierze swoją część Q. Liczby na scenie to litry na minutę, zaokrąglone do jednej dziesiątej. Prawdziwa pompa i wąż nie dają dokładnie stałego przepływu."
+  },
+  "en": {
+    "ask": "Why does water rush in a narrow pipe?",
+    "find": "pipe pipes water plumbing pump valve tap flow hose radiator bathroom",
+    "story": [
+      "The pump pushes water. In the game, always the same amount.",
+      "The same water must pass through every piece of pipe.",
+      "A narrow pipe has little room. So the water rushes.",
+      "At the fork the water splits into three ways.",
+      "A more open valve gets a bigger share of the water.",
+      "The three streams together are exactly the water from the pump."
+    ],
+    "real": "Take a garden hose with cold water. Cover half the end with your finger. How far does the water fly now?",
+    "adults": "The continuity equation and parallel flow. The speed v is the flow Q through the cross-section A, and a way with conductance gᵢ takes its share of Q. The numbers on the stage are litres a minute, rounded to one decimal. A real pump and hose do not give an exactly constant flow."
+  }
+}

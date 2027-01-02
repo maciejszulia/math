@@ -1,0 +1,38 @@
+{
+  "land": "machines",
+  "msc": ["93", "80"],
+  "level": 1,
+  "game": "stove",
+  "still": 0.82,
+  "next": ["pipes", "swing"],
+  "tex": "\\dot T = -\\frac{T - T_\\infty}{\\tau}, \\qquad T(t) = T_\\infty + (T_0 - T_\\infty)\\, e^{-t/\\tau}",
+  "source": "https://en.wikipedia.org/wiki/Newton%27s_law_of_cooling",
+  "pl": {
+    "ask": "Skąd piec wie, kiedy przestać grzać?",
+    "find": "piec kocioł kotłownia termostat ciepło zimno temperatura ogień grzejnik kaloryfer lodówka",
+    "story": [
+      "Ogień grzeje wodę, a zimno ciągle ją studzi.",
+      "Sam dokładasz i gasisz. Temperatura skacze w górę i dół.",
+      "Termostat patrzy na wodę i pilnuje dwóch kresek.",
+      "Poniżej dolnej kreski włącza ogień. Powyżej górnej wyłącza.",
+      "Piec sprawdza, co sam zrobił. To sprzężenie zwrotne.",
+      "W grze to chwila. Prawdziwy piec obsługuje tylko dorosły."
+    ],
+    "real": "Posłuchaj lodówki. Kiedy sama zaczyna buczeć? Kiedy milknie?",
+    "adults": "Prawo stygnięcia Newtona i termostat z histerezą. Przy włączonym ogniu woda dąży do T∞ = 90°, przy wyłączonym do 10°, a τ mówi, jak szybko."
+  },
+  "en": {
+    "ask": "How does a stove know when to stop heating?",
+    "find": "stove boiler thermostat heat cold temperature fire radiator fridge feedback",
+    "story": [
+      "The fire warms the water, and the cold keeps cooling it.",
+      "You add wood and you stop. The temperature jumps up and down.",
+      "A thermostat looks at the water and watches two lines.",
+      "Below the low line it starts the fire. Above the high one it stops.",
+      "The stove checks what it has done. This is feedback.",
+      "In the game it is quick. Only a grown-up works a real stove."
+    ],
+    "real": "Listen to the fridge. When does it start to hum? When does it go quiet?",
+    "adults": "Newton's law of cooling and a thermostat with hysteresis. With the fire on the water tends to T∞ = 90°, with the fire off to 10°, and τ says how fast."
+  }
+}
