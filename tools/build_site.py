@@ -27,6 +27,7 @@ from engine import ROOT, WORDS, kid, plate_cards, plates, slug  # noqa: E402
 EXTRA = (("play/", "Wydrukuj i baw się"), ("ages/", "Jak uczyć w jakim wieku"), ("school/", "Dla szkół"))  # pages in Polish only
 READY = [p for p in plates() if len([*(ROOT / f"media/{p}").glob("[0-9]*.webp")]) >= 2 * len(plate_cards(p))]  # the plates whose pictures are drawn
 SITE = ROOT / "site"
+BOOKS = json.loads((SITE / "books.json").read_text("utf-8"))  # entry or plate/card: [[who, title, year, address]]; a plus stands for more authors
 MSC = json.loads((SITE / "msc.json").read_text("utf-8"))  # code: [English name, Polish name]
 REPO = "https://github.com/maciejszulia/math"
 WALLETS = "https://maciejszulia.github.io/wallets/"
@@ -50,7 +51,7 @@ TEXT = {
         oil_say="Strona jest darmowa i taka zostanie. Dorosły, który chce pomóc autorowi, może wysłać kryptowalutę. Wpłata jest dobrowolna i niczego na stronie nie zmienia. "
                 "Przed wysłaniem porównaj adres z listą autora. Wysłanej kryptowaluty nikt nie cofnie.",
         slogan="Jak działa świat? Zobacz, posłuchaj, zagraj.", home="Strona główna", map="Mapa matematyki", skip="Przejdź do treści",
-        adults="Dla rodziców i nauczycieli", posters="Plakaty", book="Książka i kod na GitHubie", voice="Głos", other="English",
+        adults="Dla rodziców i nauczycieli", library="Biblioteka", library_lead="Skąd to wiemy? Tu są książki, prace i strony, z których korzystamy.", read="Poczytaj więcej", sources="Liczba źródeł", others="i inni", posters="Plakaty", book="Książka i kod na GitHubie", voice="Głos", other="English",
         search="Szukaj", placeholder="jak działa myszka", ask="Zapytaj Kaganka: jak to działa?", listen="Przeczytaj na głos",
         how=("Dotknij obrazka", "Zobacz i posłuchaj", "Zagraj i zapal lampkę"), film="Pokaż i opowiedz", repeat="Kaganek, powtórz",
         real="Zobacz to naprawdę", next="Co dalej?", formula="Dla dorosłych: wzór i źródła", field="Dział matematyki", source="Źródło",
@@ -70,7 +71,7 @@ TEXT = {
         oil_say="The site is free and stays free. An adult who wants to help the author can send a cryptocurrency. A gift is voluntary and changes nothing on the site. "
                 "Compare the address with the list of the author before you send. Nobody can take back a cryptocurrency that was sent.",
         slogan="How does the world work? Watch, listen, play.", home="Home", map="Map of mathematics", skip="Go to the content",
-        adults="For parents and teachers", posters="Posters", book="Book and code on GitHub", voice="Voice", other="Polski",
+        adults="For parents and teachers", library="Library", library_lead="How do we know? Here are the books, papers and pages that we use.", read="Read more", sources="Number of sources", others="and others", posters="Posters", book="Book and code on GitHub", voice="Voice", other="Polski",
         search="Search", placeholder="how does a mouse work", ask="Ask Kaganek: how does it work?", listen="Read aloud",
         how=("Touch a picture", "Watch and listen", "Play and light a lamp"), film="Show and tell", repeat="Kaganek, say it again",
         real="See it for real", next="What next?", formula="For adults: the formula and the sources", field="Field of mathematics", source="Source",
@@ -139,6 +140,27 @@ class Site:
         return (f'<button class="say" data-say="{esc(text)}" aria-label="{self.t["listen"]}: {esc(text)}">'
                 f'<img src="{self.to("icons/speaker.svg")}" alt=""></button>')
 
+    def books(self, rows):
+        others = " " + self.t["others"]
+        return '<ul class="books">' + "".join(f'<li>{esc(who.replace(" +", others))}, <a href="{esc(url)}">{esc(title)}</a>, {year}</li>' for who, title, year, url in rows) + "</ul>"
+
+    def library(self):
+        """Every source of the site, below the room, the poster or the entry that uses it."""
+        tabs = [dict(re.findall(r'(\w+): "([^"]*)"', part)) for part in re.findall(r"tabs: \{([^}]*)\}", (SITE / "knobs" / "texts.js").read_text("utf-8"))][self.i]
+        game = {tab: re.findall(r'\["([^"]+)", "([^"]+)", (\d{4}), "(https?://[^"]+)"\]', rows) for tab, rows in
+                re.findall(r"^  (\w+): \[(.*)\],?$", (SITE / "knobs" / "books.js").read_text("utf-8"), re.M)}
+        for file in (SITE / "knobs" / "notes").glob("*.json"):
+            game[file.stem] = [row for card in json.loads(file.read_text("utf-8")).values() for row in card["books"]]
+        rooms = [(f'{self.t["knobs"]}: {tabs[tab]}', f"gra/#{tab}", rows) for tab, rows in game.items()]
+        rooms += [(f'{self.t["posters"]}: {PLATE_NAMES[p][self.i]}', f"posters/{p}/", [row for key, rows in BOOKS.items() if key.startswith(p + "/") for row in rows]) for p in READY]
+        rooms += [(e[self.lang]["ask"], f"how/{name}/", BOOKS[name]) for name, e in self.all.items()] + [(self.t["map"], "map/", BOOKS["map"])]
+        parts, every = [], set()
+        for name, path, rows in sorted(rooms, key=lambda room: room[1].split("/")[0] != "gra"):
+            own = {row[3]: row for row in rows}  # one line for one address
+            every |= own.keys()
+            parts.append(f'<section><h2><a href="{self.link(path)}">{esc(name)}</a></h2>{self.books(sorted(own.values(), key=lambda row: str(row[0])))}</section>')
+        return f'<h1>{self.t["library"]}</h1>{self.bubble(self.t["library_lead"])}<p>{self.t["sources"]}: {len(every)}.</p>{"".join(parts)}'
+
     def thumb(self, name):
         return self.to(f"thumbs/{self.lang}/{name}.webp")
 
@@ -162,7 +184,7 @@ class Site:
         self.path, t, lang = path, self.t, self.lang
         other, flip = ("en", "en/") if lang == "pl" else ("pl", "")
         menu = [("", t["home"]), ("gra/", t["knobs"]), *((f"#{k}", v[1 + self.i]) for k, v in LANDS.items()), None, ("map/", t["map"]),
-                *((f"posters/{p}/", f'{t["posters"]}: {PLATE_NAMES[p][self.i]}') for p in READY), *(EXTRA if lang == "pl" else ()), ("adults/", t["adults"])]
+                *((f"posters/{p}/", f'{t["posters"]}: {PLATE_NAMES[p][self.i]}') for p in READY), *(EXTRA if lang == "pl" else ()), ("library/", t["library"]), ("adults/", t["adults"])]
         side = "".join("<hr>" if m is None else f'<a href="{self.link(m[0])}"{" aria-current=page" if m[0] == path else ""}>{esc(m[1])}</a>' for m in menu)
         full, address = title if path else f"Kaganek: {title}", self.url + self.start + path
         search_engines = (f'<link rel="canonical" href="{address}">\n<link rel="alternate" hreflang="{lang}" href="{address}">\n'
@@ -200,7 +222,7 @@ class Site:
 {body()}
 </main>
 </div>
-<footer><p>{t['foot']} <a href="{self.link('adults/')}#oil">{t['oil']}</a>.</p><p>{t['foot2']}</p></footer>
+<footer><p>{t['foot']} <a href="{self.link('adults/')}#oil">{t['oil']}</a>. <a href="{self.link('library/')}">{t['library']}: {t['library_lead'].split("?")[0]}?</a></p><p>{t['foot2']}</p></footer>
 <script type="application/json" id="words">{json.dumps(t['js'], ensure_ascii=False)}</script>
 </body>
 </html>
@@ -243,6 +265,7 @@ class Site:
 <img src="{self.to(f'formulas/{name}.svg')}" {size_of(self.out / f'formulas/{name}.svg')} alt="{esc(e['tex'])}">
 <p>{esc(words['adults'])}</p>
 <p>{t['field']}: {fields}. {t['source']}: <a href="{esc(e['source'])}">{esc(re.sub("^https://(www.)?", "", e['source']))}</a>. {t['code']}: <a href="{REPO}/blob/main/site/games/{e['game']}.js">{e['game']}.js</a>.{card}</p>
+<h3>{t['read']}</h3>{self.books(BOOKS[name])}
 </details>"""
 
     def map(self):
@@ -273,7 +296,8 @@ class Site:
 {self.bubble(self.t['js']['hello'])}
 <p class="count"></p>
 <div class="map"><svg viewBox="0 0 1680 1180" font-family="Fira Sans, Noto Sans, sans-serif"><rect width="1680" height="1180" fill="#0b2447"/>
-{"".join(islands)}<g stroke="#ffe7a0" stroke-width="4" stroke-dasharray="1 12" stroke-linecap="round" opacity=".8">{roads}</g>{points}</svg></div>"""
+{"".join(islands)}<g stroke="#ffe7a0" stroke-width="4" stroke-dasharray="1 12" stroke-linecap="round" opacity=".8">{roads}</g>{points}</svg></div>
+<section><h2>{self.t['read']}</h2>{self.books(BOOKS['map'])}</section>"""
 
     def knobs(self):
         t = self.t
@@ -397,7 +421,7 @@ class Site:
             cards.append(f"""<article class="card"><picture><source media="(prefers-reduced-motion: reduce)" srcset="{self.to(name)}.still.webp"><img src="{self.to(name)}.webp" width="{width}" height="{height}" loading="lazy" alt="{esc(card.TEXT[self.lang]["see"])}"></picture>
 <h2>{text['hook']} {self.say(child.TEXT[self.lang]['hook'])}</h2><p>{text['kid']} {self.say(child.TEXT[self.lang]['kid'])}</p>
 <p class="real"><b>{words['real']}</b> {text['real']}</p>
-<p class="more">{words['adults']} <a href="{REPO}/blob/main/book/{self.lang}/{plate}/{slug(plate, i)}.md">{text['title']}</a>. {text['claim']}</p></article>""")
+<p class="more">{words['adults']} <a href="{REPO}/blob/main/book/{self.lang}/{plate}/{slug(plate, i)}.md">{text['title']}</a>. {text['claim']}</p>{self.books(BOOKS[f"{plate}/{card.__name__.split(".")[-1]}"])}</article>""")
         links = "".join(f'<a href="{self.to(p)}">{n}</a>' for p, n in zip(posters, names))
         return f'<h1>{PLATE_NAMES[plate][self.i]}</h1><p class="links">{links}</p><div class="cards">{"".join(cards)}</div>'
 
@@ -409,6 +433,7 @@ class Site:
             self.write(f"how/{name}/", words["ask"], " ".join(words["story"][:3]), lambda name=name: self.entry(name))
         self.write("gra/", t["knobs"], t["knobs_lead"], self.knobs)
         self.write("map/", t["map"], t["lead"], self.map)
+        self.write("library/", t["library"], t["library_lead"], self.library)
         self.write("adults/", t["adults"], t["lead"], self.adults)
         if self.lang == "pl":
             pages = (lambda: f"<h1>Wydrukuj i baw się</h1>{self.bubble('Kolorowanki, puzzle, memory i karty dla niemowląt.')}<div id=\"play\"></div>", self.ages, self.school)

@@ -1,0 +1,132 @@
+{
+ "ai/vector": [
+  ["Tomas Mikolov +", "Efficient Estimation of Word Representations in Vector Space", 2013, "https://arxiv.org/abs/1301.3781"],
+  ["Grant Sanderson", "Vectors, what even are they?", 2016, "https://www.3blue1brown.com/lessons/vectors"]
+ ],
+ "ai/dot_product": [
+  ["OpenStax", "Calculus, Volume 3: The Dot Product", 2016, "https://openstax.org/books/calculus-volume-3/pages/2-3-the-dot-product"],
+  ["Grant Sanderson", "Dot products and duality", 2016, "https://www.3blue1brown.com/lessons/dot-products"]
+ ],
+ "ai/matrix": [
+  ["Gilbert Strang", "Linear Algebra", 2010, "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/"],
+  ["Grant Sanderson", "Linear transformations and matrices", 2016, "https://www.3blue1brown.com/lessons/linear-transformations"]
+ ],
+ "ai/svd": [
+  ["Carl Eckart, Gale Young", "The approximation of one matrix by another of lower rank", 1936, "https://doi.org/10.1007/BF02288367"]
+ ],
+ "ai/derivative": [
+  ["OpenStax", "Calculus, Volume 1: Defining the Derivative", 2016, "https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative"]
+ ],
+ "ai/chain_rule": [
+  ["OpenStax", "Calculus, Volume 1: The Chain Rule", 2016, "https://openstax.org/books/calculus-volume-1/pages/3-6-the-chain-rule"]
+ ],
+ "ai/gradient_descent": [
+  ["Ian Goodfellow, Yoshua Bengio, Aaron Courville", "Deep Learning: Numerical Computation", 2016, "https://www.deeplearningbook.org/contents/numerical.html"]
+ ],
+ "ai/neural_network": [
+  ["David E. Rumelhart, Geoffrey E. Hinton, Ronald J. Williams", "Learning representations by back-propagating errors", 1986, "https://doi.org/10.1038/323533a0"],
+  ["Michael Nielsen", "Neural Networks and Deep Learning", 2015, "http://neuralnetworksanddeeplearning.com/chap1.html"]
+ ],
+ "ai/attention": [
+  ["Dzmitry Bahdanau +", "Neural Machine Translation by Jointly Learning to Align and Translate", 2014, "https://arxiv.org/abs/1409.0473"],
+  ["Ashish Vaswani +", "Attention Is All You Need", 2017, "https://arxiv.org/abs/1706.03762"]
+ ],
+ "ai/softmax": [
+  ["John S. Bridle", "Probabilistic Interpretation of Feedforward Classification Network Outputs, with Relationships to Statistical Pattern Recognition", 1990, "https://doi.org/10.1007/978-3-642-76153-9_28"]
+ ],
+ "ai/bayes": [
+  ["Thomas Bayes, Richard Price", "An essay towards solving a problem in the doctrine of chances", 1763, "https://doi.org/10.1098/rstl.1763.0053"]
+ ],
+ "ai/entropy": [
+  ["Claude E. Shannon", "A Mathematical Theory of Communication", 1948, "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"]
+ ],
+ "toe/spacetime": [
+  ["Frank W. Dyson, Arthur S. Eddington, Charles Davidson", "A determination of the deflection of light by the sun's gravitational field, from observations made at the total eclipse of May 29, 1919", 1920, "https://doi.org/10.1098/rsta.1920.0009"]
+ ],
+ "toe/black_hole": [
+  ["Roger Penrose", "Gravitational Collapse and Space-Time Singularities", 1965, "https://doi.org/10.1103/PhysRevLett.14.57"],
+  ["Event Horizon Telescope Collaboration", "First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole", 2019, "https://doi.org/10.3847/2041-8213/ab0ec7"]
+ ],
+ "toe/magnetic_field": [
+  ["Michael Faraday", "Experimental researches in electricity", 1832, "https://doi.org/10.1098/rstl.1832.0006"],
+  ["Paul A. M. Dirac", "Quantised singularities in the electromagnetic field", 1931, "https://doi.org/10.1098/rspa.1931.0130"]
+ ],
+ "toe/weak_force": [
+  ["Chien-Shiung Wu +", "Experimental Test of Parity Conservation in Beta Decay", 1957, "https://doi.org/10.1103/PhysRev.105.1413"]
+ ],
+ "toe/strong_force": [
+  ["David J. Gross, Frank Wilczek", "Ultraviolet Behavior of Non-Abelian Gauge Theories", 1973, "https://doi.org/10.1103/PhysRevLett.30.1343"],
+  ["Kenneth G. Wilson", "Confinement of quarks", 1974, "https://doi.org/10.1103/PhysRevD.10.2445"]
+ ],
+ "toe/schrodinger": [
+  ["Erwin Schrödinger", "An Undulatory Theory of the Mechanics of Atoms and Molecules", 1926, "https://doi.org/10.1103/PhysRev.28.1049"]
+ ],
+ "toe/antimatter": [
+  ["Paul A. M. Dirac", "The quantum theory of the electron", 1928, "https://doi.org/10.1098/rspa.1928.0023"],
+  ["Carl D. Anderson", "The Positive Electron", 1933, "https://doi.org/10.1103/PhysRev.43.491"]
+ ],
+ "toe/higgs": [
+  ["Peter W. Higgs", "Broken Symmetries and the Masses of Gauge Bosons", 1964, "https://doi.org/10.1103/PhysRevLett.13.508"],
+  ["ATLAS Collaboration", "Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC", 2012, "https://doi.org/10.1016/j.physletb.2012.08.020"]
+ ],
+ "toe/standard_model": [
+  ["Steven Weinberg", "A Model of Leptons", 1967, "https://doi.org/10.1103/PhysRevLett.19.1264"],
+  ["Particle Data Group", "Review of Particle Physics", 2024, "https://doi.org/10.1103/PhysRevD.110.030001"]
+ ],
+ "toe/grand_unification": [
+  ["Howard Georgi, Sheldon L. Glashow", "Unity of All Elementary-Particle Forces", 1974, "https://doi.org/10.1103/PhysRevLett.32.438"]
+ ],
+ "toe/planck_scale": [
+  ["C. Alden Mead", "Possible Connection Between Gravitation and Fundamental Length", 1964, "https://doi.org/10.1103/PhysRev.135.B849"]
+ ],
+ "toe/theory_of_everything": [
+  ["James Clerk Maxwell", "A dynamical theory of the electromagnetic field", 1865, "https://doi.org/10.1098/rstl.1865.0008"],
+  ["Sean M. Carroll", "The Quantum Field Theory on Which the Everyday World Supervenes", 2021, "https://arxiv.org/abs/2101.07884"]
+ ],
+ "transformer/multi_head": [
+  ["Ashish Vaswani +", "Attention Is All You Need", 2017, "https://arxiv.org/abs/1706.03762"],
+  ["Paul Michel +", "Are Sixteen Heads Really Better than One?", 2019, "https://arxiv.org/abs/1905.10650"]
+ ],
+ "transformer/positional_encoding": [
+  ["Peter Shaw +", "Self-Attention with Relative Position Representations", 2018, "https://arxiv.org/abs/1803.02155"]
+ ],
+ "transformer/transformer": [
+  ["Ashish Vaswani +", "Attention Is All You Need", 2017, "https://arxiv.org/abs/1706.03762"],
+  ["Tom B. Brown +", "Language Models are Few-Shot Learners", 2020, "https://arxiv.org/abs/2005.14165"]
+ ],
+ "swing": [
+  ["OpenStax", "University Physics, Volume 1: Pendulums", 2016, "https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums"]
+ ],
+ "mouse": [
+  ["Richard F. Lyon", "The Optical Mouse, and an Architectural Methodology for Smart Digital Sensors", 1981, "https://doi.org/10.1007/978-3-642-68402-9_1"]
+ ],
+ "sneak": [
+  ["OpenStax", "Calculus, Volume 3: The Dot Product", 2016, "https://openstax.org/books/calculus-volume-3/pages/2-3-the-dot-product"]
+ ],
+ "stove": [
+  ["Karl J. Åström, Richard M. Murray", "Feedback Systems: An Introduction for Scientists and Engineers", 2008, "https://fbswiki.org/wiki/index.php/Main_Page"]
+ ],
+ "pipes": [
+  ["OpenStax", "University Physics, Volume 1: Fluid Dynamics", 2016, "https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics"]
+ ],
+ "cipher": [
+  ["Claude E. Shannon", "Communication Theory of Secrecy Systems", 1949, "https://doi.org/10.1002/j.1538-7305.1949.tb00928.x"]
+ ],
+ "dice": [
+  ["Stephen K. Park, Keith W. Miller", "Random number generators: good ones are hard to find", 1988, "https://doi.org/10.1145/63039.63042"]
+ ],
+ "entangled": [
+  ["John S. Bell", "On the Einstein Podolsky Rosen paradox", 1964, "https://doi.org/10.1103/PhysicsPhysiqueFizika.1.195"],
+  ["John F. Clauser +", "Proposed Experiment to Test Local Hidden-Variable Theories", 1969, "https://doi.org/10.1103/PhysRevLett.23.880"]
+ ],
+ "teleport": [
+  ["Charles H. Bennett +", "Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels", 1993, "https://doi.org/10.1103/PhysRevLett.70.1895"]
+ ],
+ "universe": [
+  ["Fred C. Adams", "The Degree of Fine-Tuning in our Universe - and Others", 2019, "https://arxiv.org/abs/1902.03928"]
+ ],
+ "map": [
+  ["David Hilbert", "Mathematical problems", 1902, "https://doi.org/10.1090/S0002-9904-1902-00923-3"],
+  ["Paul R. Halmos", "The Heart of Mathematics", 1980, "https://doi.org/10.2307/2321415"]
+ ]
+}
