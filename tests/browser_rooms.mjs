@@ -1,5 +1,5 @@
 // Run: node tests/browser_rooms.mjs SITE      SITE is the folder that tools/build_site.py wrote; CHROME names the browser.
-// A child opens every room of the game by its tab alone. Each room must show its books, and nothing may break.
+// A child opens every room of the game by its tab alone. Each room must show its books, a phone can install the game, and nothing may break.
 import { spawn } from "node:child_process";
 import { mkdtemp, readFile, rm } from "node:fs/promises";
 import { createServer } from "node:http";
@@ -34,6 +34,8 @@ for (const address of ["gra/", "en/gra/"]) {
     const books = await run(`document.querySelector("#tab-${room}").click(); const p = document.querySelector("#panel-${room}"), n = () => p.querySelectorAll(".books a").length; for (let i = 0; i < 30 && !n(); i++) await new Promise(f => setTimeout(f, 100)); return n()`);
     if (!books) bad.push(`${address}#${room}: no books`);
   }
+  const app = (await send("Page.getAppManifest")).result, no = (await send("Page.getInstallabilityErrors")).result.installabilityErrors;
+  if (!app.url || app.errors.length || no.length) bad.push(`${address}: a phone cannot install the game ${JSON.stringify([app.errors, no])}`);
   console.log(`ok   ${address} ${rooms.length} rooms opened`);
 }
 sock.close(); chrome.kill(); server.close();

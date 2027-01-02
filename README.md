@@ -142,7 +142,7 @@ Source of the diagram: [docs/diagrams/architecture.d2](docs/diagrams/architectur
 ## Plans
 
 - [Roblox](https://www.roblox.com/): rewrite [physics.js](site/knobs/physics.js) in Luau. The Luau version must give the same numbers as the [tests](tests/test_knobs.mjs).
-- Phones: first a site that installs from the browser, then the application stores.
+- Phones: the [game](https://allensteincomputing.eu/en/gra/) already installs from the browser: open the menu, then “Add to Home screen”. The next step is play without a network, then the application stores.
 - [TikTok](https://www.tiktok.com/): reels from the films of the game, made with [tools/make_reel.py](tools/make_reel.py). Today the tool makes reels from cards.
 
 ## Sources

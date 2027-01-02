@@ -147,7 +147,7 @@ Aby dodać kartę, wykonaj każdy krok w tej kolejności:
 ## Plany
 
 - [Roblox](https://www.roblox.com/): przepisać [physics.js](site/knobs/physics.js) na Luau. Wersja w Luau ma dać te same liczby co [testy](tests/test_knobs.mjs).
-- Telefony: najpierw strona, którą można zainstalować z przeglądarki, potem sklepy z aplikacjami.
+- Telefony: [grę](https://allensteincomputing.eu/gra/) można już zainstalować z przeglądarki: menu, a potem „Dodaj do ekranu głównego”. Następny krok to gra bez internetu, potem sklepy z aplikacjami.
 - [TikTok](https://www.tiktok.com/): rolki z filmów gry, które zrobi [tools/make_reel.py](tools/make_reel.py). Teraz narzędzie robi rolki z kart.
 
 ## Źródła

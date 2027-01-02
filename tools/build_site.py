@@ -31,9 +31,10 @@ BOOKS = json.loads((SITE / "books.json").read_text("utf-8"))  # entry or plate/c
 MSC = json.loads((SITE / "msc.json").read_text("utf-8"))  # code: [English name, Polish name]
 REPO = "https://github.com/maciejszulia/math"
 WALLETS = "https://maciejszulia.github.io/wallets/"
+PHYSICS = "https://allensteincomputing.eu/physics/"  # the physics atlas lives in its own repository, in Polish only
 AUTHOR = "https://github.com/maciejszulia"
 CSP = ("default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; media-src 'self'; "
-       "form-action 'self'; base-uri 'none'")
+       "manifest-src 'self'; form-action 'self'; base-uri 'none'")
 LANDS = {  # the land, its colour on the map, and its name
     "numbers": ("#2f6fd6", "Liczby", "Numbers"),
     "puzzles": ("#a63a8c", "Zagadki i logika", "Puzzles and logic"),
@@ -51,7 +52,7 @@ TEXT = {
         oil_say="Strona jest darmowa i taka zostanie. Dorosły, który chce pomóc autorowi, może wysłać kryptowalutę. Wpłata jest dobrowolna i niczego na stronie nie zmienia. "
                 "Przed wysłaniem porównaj adres z listą autora. Wysłanej kryptowaluty nikt nie cofnie.",
         slogan="Jak działa świat? Zobacz, posłuchaj, zagraj.", home="Strona główna", map="Mapa matematyki", skip="Przejdź do treści",
-        adults="Dla rodziców i nauczycieli", library="Biblioteka", library_lead="Skąd to wiemy? Tu są książki, prace i strony, z których korzystamy.", read="Poczytaj więcej", sources="Liczba źródeł", others="i inni", posters="Plakaty", book="Książka i kod na GitHubie", voice="Głos", other="English",
+        adults="Dla rodziców i nauczycieli", physics="Atlas fizyki", library="Biblioteka", library_lead="Skąd to wiemy? Tu są książki, prace i strony, z których korzystamy.", read="Poczytaj więcej", sources="Liczba źródeł", others="i inni", posters="Plakaty", book="Książka i kod na GitHubie", voice="Głos", other="English",
         search="Szukaj", placeholder="jak działa myszka", ask="Zapytaj Kaganka: jak to działa?", listen="Przeczytaj na głos",
         how=("Dotknij obrazka", "Zobacz i posłuchaj", "Zagraj i zapal lampkę"), film="Pokaż i opowiedz", repeat="Kaganek, powtórz",
         real="Zobacz to naprawdę", next="Co dalej?", formula="Dla dorosłych: wzór i źródła", field="Dział matematyki", source="Źródło",
@@ -71,7 +72,7 @@ TEXT = {
         oil_say="The site is free and stays free. An adult who wants to help the author can send a cryptocurrency. A gift is voluntary and changes nothing on the site. "
                 "Compare the address with the list of the author before you send. Nobody can take back a cryptocurrency that was sent.",
         slogan="How does the world work? Watch, listen, play.", home="Home", map="Map of mathematics", skip="Go to the content",
-        adults="For parents and teachers", library="Library", library_lead="How do we know? Here are the books, papers and pages that we use.", read="Read more", sources="Number of sources", others="and others", posters="Posters", book="Book and code on GitHub", voice="Voice", other="Polski",
+        adults="For parents and teachers", physics="Physics atlas (in Polish)", library="Library", library_lead="How do we know? Here are the books, papers and pages that we use.", read="Read more", sources="Number of sources", others="and others", posters="Posters", book="Book and code on GitHub", voice="Voice", other="Polski",
         search="Search", placeholder="how does a mouse work", ask="Ask Kaganek: how does it work?", listen="Read aloud",
         how=("Touch a picture", "Watch and listen", "Play and light a lamp"), film="Show and tell", repeat="Kaganek, say it again",
         real="See it for real", next="What next?", formula="For adults: the formula and the sources", field="Field of mathematics", source="Source",
@@ -183,9 +184,9 @@ class Site:
         """body is a function that returns the content of <main>; it runs when the address of the page is known."""
         self.path, t, lang = path, self.t, self.lang
         other, flip = ("en", "en/") if lang == "pl" else ("pl", "")
-        menu = [("", t["home"]), ("gra/", t["knobs"]), *((f"#{k}", v[1 + self.i]) for k, v in LANDS.items()), None, ("map/", t["map"]),
+        menu = [("", t["home"]), ("gra/", t["knobs"]), *((f"#{k}", v[1 + self.i]) for k, v in LANDS.items()), None, ("map/", t["map"]), (PHYSICS, t["physics"]),
                 *((f"posters/{p}/", f'{t["posters"]}: {PLATE_NAMES[p][self.i]}') for p in READY), *(EXTRA if lang == "pl" else ()), ("library/", t["library"]), ("adults/", t["adults"])]
-        side = "".join("<hr>" if m is None else f'<a href="{self.link(m[0])}"{" aria-current=page" if m[0] == path else ""}>{esc(m[1])}</a>' for m in menu)
+        side = "".join("<hr>" if m is None else f'<a href="{m[0] if m[0] == PHYSICS else self.link(m[0])}"{" hreflang=pl" if m[0] == PHYSICS else ""}{" aria-current=page" if m[0] == path else ""}>{esc(m[1])}</a>' for m in menu)
         full, address = title if path else f"Kaganek: {title}", self.url + self.start + path
         search_engines = (f'<link rel="canonical" href="{address}">\n<link rel="alternate" hreflang="{lang}" href="{address}">\n'
                           + ("" if polish_only else f'<link rel="alternate" hreflang="{other}" href="{self.url + flip + path}">\n')
@@ -204,6 +205,8 @@ class Site:
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:type" content="website">
 {search_engines}<link rel="icon" href="{self.to('icons/lamp.svg')}" type="image/svg+xml">
+<link rel="manifest" href="{self.link('app.webmanifest')}">
+<link rel="apple-touch-icon" href="{self.to('icons/app-192.png')}">
 <link rel="stylesheet" href="{self.to('style.css')}">
 <script type="module" src="{self.to('page.js')}"></script>
 </head>
@@ -443,6 +446,12 @@ class Site:
                 self.write(path, title, lead, body, polish_only=True)
         for plate in READY:
             self.write(f"posters/{plate}/", PLATE_NAMES[plate][self.i], t["lead"], lambda plate=plate: self.posters(plate))
+        # ponytail: a phone installs the game, but the game still needs the network; a service worker with scope gra/ would add play offline
+        (self.out / self.start / "app.webmanifest").write_text(json.dumps(
+            {"name": self.t["knobs"], "short_name": "Kaganek", "lang": self.lang, "start_url": "gra/", "scope": "./", "display": "standalone",
+             "background_color": "#ffffff", "theme_color": "#0052a5",
+             "icons": [{"src": f"{'../' if self.start else ''}icons/app-{n}.png", "sizes": f"{n}x{n}", "type": "image/png", "purpose": p}
+                       for n in (192, 512) for p in ("any", "maskable")]}, ensure_ascii=False), "utf-8")
         (self.out / f"search.{self.lang}.json").write_text(json.dumps(
             [{"id": n, "ask": e[self.lang]["ask"], "find": e[self.lang]["find"], "story": " ".join(e[self.lang]["story"])} for n, e in self.all.items()],
             ensure_ascii=False), "utf-8")
@@ -470,7 +479,7 @@ def main():
         addresses += site.addresses
     if args.url:
         (args.out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                                              + "".join(f"<url><loc>{a}</loc></url>\n" for a in addresses) + "</urlset>\n", "utf-8")
+                                              + "".join(f"<url><loc>{a}</loc></url>\n" for a in addresses + [PHYSICS] * PHYSICS.startswith(args.url)) + "</urlset>\n", "utf-8")
 
 
 if __name__ == "__main__":
