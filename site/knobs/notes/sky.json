@@ -1,0 +1,182 @@
+{
+ "season": {
+  "pl": {
+   "9": "Ziemia okrąża Słońce przez rok.\nPrzez cały czas jest tak samo pochylona.\nLatem nasza półkula pochyla się w stronę Słońca.",
+   "12": "W Polsce Słońce stoi w południe na około 61 stopniach w czerwcu i 15 w grudniu.\nNiskie światło rozlewa się na duży kawałek ziemi i słabo go grzeje.\nLatem dzień jest też dłuższy, więc ziemia grzeje się dłużej.",
+   "18": "Oś Ziemi jest pochylona o 23,4 stopnia, a jej kierunek w ciągu roku prawie się nie zmienia.\nIlość światła na metr kwadratowy zależy od sinusa wysokości Słońca: E = S × sin h.\nOdległość od Słońca nie tłumaczy pór roku, bo Ziemia jest najbliżej Słońca na początku stycznia.\nRysunek pomija chmury i powietrze, a orbitę traktuje jak koło."
+  },
+  "en": {
+   "9": "The Earth goes round the Sun in a year.\nIt keeps the same tilt all the time.\nIn summer our half leans towards the Sun.",
+   "12": "At noon in Poland the Sun stands about 61 degrees high in June, 15 in December.\nLow light spreads over a large patch of ground and warms it weakly.\nSummer days are longer too, so the ground warms for longer.",
+   "18": "The axis of the Earth is tilted by 23.4 degrees and hardly changes its direction during a year.\nThe light on a square metre depends on the sine of the height of the Sun: E = S × sin h.\nDistance does not explain the seasons, because the Earth is closest to the Sun in early January.\nThe picture leaves out clouds and air and treats the orbit as a circle."
+  },
+  "books": [
+   [
+    "Wikipedia",
+    "Pora roku",
+    2027,
+    "https://pl.wikipedia.org/wiki/Pora_roku"
+   ],
+   [
+    "NASA Space Place",
+    "What Causes the Seasons?",
+    2027,
+    "https://spaceplace.nasa.gov/seasons/en/"
+   ]
+  ]
+ },
+ "moon": {
+  "pl": {
+   "9": "Księżyc sam nie świeci.\nOdbija światło Słońca jak jasny kamień.\nJego noc i dzień zmieniają się powoli.",
+   "12": "Od nowiu do następnego nowiu mija około dwadzieścia dziewięć i pół dnia.\nPrzy pełni Słońce i Księżyc stoją po przeciwnych stronach nieba.\nFazy nie są cieniem Ziemi, a taki cień widać tylko podczas zaćmienia.",
+   "18": "Jasna część tarczy to f = (1 − cos α) : 2, gdzie α to kąt między Słońcem i Księżycem na niebie.\nKsiężyc okrąża Ziemię w 27,3 dnia, ale Ziemia też się przesuwa, więc fazy wracają po 29,5 dnia.\nRysunek pokazuje Księżyc z Polski, a na południowej półkuli jasna jest przeciwna strona."
+  },
+  "en": {
+   "9": "The Moon makes no light of its own.\nIt reflects sunlight like a bright stone.\nIts night and day change slowly.",
+   "12": "From one new moon to the next it takes about twenty-nine and a half days.\nAt full moon the Sun and the Moon stand on opposite sides of the sky.\nPhases are not the shadow of the Earth, which you see only in an eclipse.",
+   "18": "The bright part of the disc is f = (1 − cos α) : 2, where α is the angle between Sun and Moon.\nThe Moon circles the Earth in 27.3 days, but the Earth moves too, so phases return after 29.5 days.\nThe picture shows the Moon from Poland, and in the southern half of the world the other side is bright."
+  },
+  "books": [
+   [
+    "Wikipedia",
+    "Faza Księżyca",
+    2027,
+    "https://pl.wikipedia.org/wiki/Fazy_Ksi%C4%99%C5%BCyca"
+   ],
+   [
+    "NASA",
+    "Moon Phases",
+    2027,
+    "https://science.nasa.gov/moon/moon-phases/"
+   ]
+  ]
+ },
+ "tide": {
+  "pl": {
+   "9": "Nad oceanem morze podnosi się dwa razy na dobę.\nPotem dwa razy odpływa i odsłania plażę.\nW Bałtyku prawie tego nie widać.",
+   "12": "Ziemia obraca się pod dwoma garbami wody.\nJeden garb jest od strony Księżyca, a drugi po przeciwnej stronie.\nGdy Księżyc jest dwa razy bliżej, garby są osiem razy wyższe.",
+   "18": "Wzór opisuje ocean bez brzegów i daje około 0,54 metra różnicy poziomów.\nPrawdziwe pływy zależą od kształtu brzegu i dna, dlatego w niektórych zatokach sięgają kilkunastu metrów.\nSłońce też podnosi wodę, ale ponad dwa razy słabiej niż Księżyc.\nGarby na rysunku są narysowane wiele razy za grube."
+  },
+  "en": {
+   "9": "By the ocean the sea rises twice a day.\nThen it goes out twice and shows the beach.\nIn the Baltic Sea you can hardly see it.",
+   "12": "The Earth turns under two bulges of water.\nOne bulge is on the side of the Moon and one is on the opposite side.\nWith the Moon twice as near, the bulges are eight times higher.",
+   "18": "The formula describes an ocean without shores and gives a difference of about 0.54 metres.\nReal tides depend on the shape of the coast and the sea floor, so some bays see more than ten metres.\nThe Sun lifts water too, but less than half as strongly as the Moon.\nThe bulges in the picture are drawn many times too thick."
+  },
+  "books": [
+   [
+    "OpenStax",
+    "Fizyka dla szkół wyższych, tom 1: Siły pływowe",
+    2017,
+    "https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-1/pages/13-6-sily-plywowe"
+   ],
+   [
+    "Wikipedia",
+    "Pływy morskie",
+    2027,
+    "https://pl.wikipedia.org/wiki/P%C5%82ywy_morskie"
+   ],
+   [
+    "NOAA",
+    "Gravity, Inertia, and the Two Bulges",
+    2027,
+    "https://oceanservice.noaa.gov/education/tutorial_tides/tides03_gravity.html"
+   ]
+  ]
+ },
+ "orbit": {
+  "pl": {
+   "9": "Rzuć piłkę słabo, a spadnie blisko.\nRzuć mocniej, a poleci dalej.\nBardzo szybka piłka okrąży całą Ziemię.",
+   "12": "Ten pomysł narysował Isaac Newton ponad trzysta lat temu.\nNa wysokości 400 kilometrów lot po kole wymaga około 7,7 kilometra na sekundę.\nStacja kosmiczna okrąża tak Ziemię w około półtorej godziny.",
+   "18": "Grawitacja zakręca tor lotu: z równości v² : r = G × M : r² wynika v = √(G × M : r).\nMasa piłki znika z rachunku, więc astronauta i stacja lecą obok siebie tak samo.\nOd 10,9 kilometra na sekundę na tej wysokości tor przestaje się zamykać i piłka nie wraca.\nRachunek pomija powietrze."
+  },
+  "en": {
+   "9": "Throw a ball gently and it lands near you.\nThrow harder and it flies farther.\nA very fast ball goes round the whole Earth.",
+   "12": "Isaac Newton drew this idea more than three hundred years ago.\nAt a height of 400 kilometres a round flight needs about 7.7 kilometres per second.\nThe space station circles the Earth this way in about an hour and a half.",
+   "18": "Gravity bends the path: v² : r = G × M : r² gives v = √(G × M : r).\nThe mass of the ball drops out, so an astronaut and the station fly side by side.\nFrom 10.9 kilometres per second at this height the path no longer closes and the ball never returns.\nThe count leaves out the air."
+  },
+  "books": [
+   [
+    "Isaac Newton",
+    "The Mathematical Principles of Natural Philosophy",
+    1729,
+    "https://en.wikisource.org/wiki/The_Mathematical_Principles_of_Natural_Philosophy_(1729)"
+   ],
+   [
+    "Wikipedia",
+    "Prędkość kosmiczna",
+    2027,
+    "https://pl.wikipedia.org/wiki/Pierwsza_pr%C4%99dko%C5%9B%C4%87_kosmiczna"
+   ],
+   [
+    "NASA",
+    "Spot the Station",
+    2027,
+    "https://spotthestation.nasa.gov/"
+   ]
+  ]
+ },
+ "blue": {
+  "pl": {
+   "9": "Światło Słońca to wszystkie kolory naraz.\nPowietrze odbija niebieski na wszystkie strony.\nDlatego niebieskie światło leci do ciebie z całego nieba.",
+   "12": "Wieczorem światło leci przez dużo dłuższą drogę w powietrzu.\nPo drodze gubi prawie cały niebieski kolor.\nPaski pokazują, jaka część każdego koloru dolatuje prosto do oka.",
+   "18": "Cząsteczki powietrza są dużo mniejsze niż fala światła, więc rozrzucają ją proporcjonalnie do 1 : λ⁴.\nNiebieskie światło o fali 450 nanometrów rozprasza się ponad cztery razy mocniej niż czerwone o fali 650 nanometrów.\nFioletowe rozprasza się jeszcze mocniej, ale Słońce daje go mniej, a oko słabiej go widzi.\nPaski liczą czyste powietrze, bez pyłu i chmur."
+  },
+  "en": {
+   "9": "Sunlight is all colours at once.\nAir bounces blue light in all directions.\nSo blue light comes to you from the whole sky.",
+   "12": "In the evening light travels a much longer way through the air.\nOn the way it loses almost all of its blue.\nThe bars show what part of each colour comes straight to your eye.",
+   "18": "Molecules of air are much smaller than a wave of light, so they scatter it in proportion to 1 : λ⁴.\nBlue light of 450 nanometres scatters over four times more strongly than red light of 650 nanometres.\nViolet scatters even more, but the Sun gives less of it and the eye sees it weakly.\nThe bars count clean air, without dust and clouds."
+  },
+  "books": [
+   [
+    "Wikipedia",
+    "Rozpraszanie Rayleigha",
+    2027,
+    "https://pl.wikipedia.org/wiki/Rozpraszanie_Rayleigha"
+   ],
+   [
+    "NASA Space Place",
+    "Why Is the Sky Blue?",
+    2027,
+    "https://spaceplace.nasa.gov/blue-sky/en/"
+   ],
+   [
+    "Barry A. Bodhaine",
+    "On Rayleigh Optical Depth Calculations",
+    1999,
+    "https://doi.org/10.1175/1520-0426(1999)016%3C1854:ORODC%3E2.0.CO;2"
+   ],
+   [
+    "Fritz Kasten, Andrew T. Young",
+    "Revised optical air mass tables and approximation formula",
+    1989,
+    "https://doi.org/10.1364/AO.28.004735"
+   ]
+  ]
+ },
+ "thunder": {
+  "pl": {
+   "9": "Błysk i grzmot powstają w tej samej chwili.\nŚwiatło jest dużo szybsze niż dźwięk.\nDlatego grzmot słyszysz później.",
+   "12": "Błyskawica bardzo szybko rozgrzewa powietrze.\nGorące powietrze gwałtownie się rozszerza i robi huk.\nPodziel sekundy przez trzy, a dostaniesz około tylu kilometrów.",
+   "18": "Dźwięk pokonuje w powietrzu o temperaturze 20 stopni około 343 metry w każdej sekundzie, a światło prawie 300 tysięcy kilometrów.\nDlatego czas lotu światła można pominąć i zostaje d = v × t.\nGdy słychać grzmot, burza jest dość blisko, aby następny piorun uderzył w pobliżu, więc licz pod dachem."
+  },
+  "en": {
+   "9": "The flash and the thunder start at the same moment.\nLight is much faster than sound.\nSo you hear the thunder later.",
+   "12": "Lightning heats the air very fast.\nThe hot air expands in an instant and makes a boom.\nDivide the seconds by three and you get roughly the kilometres.",
+   "18": "In air of 20 degrees sound covers about 343 metres in each second, and light almost 300 thousand kilometres.\nSo the travel time of light can be left out and d = v × t remains.\nIf you can hear thunder, the next strike can come close to you, so count under a roof."
+  },
+  "books": [
+   [
+    "Wikipedia",
+    "Grzmot",
+    2027,
+    "https://pl.wikipedia.org/wiki/Grzmot"
+   ],
+   [
+    "National Weather Service",
+    "Understanding Lightning: Thunder",
+    2027,
+    "https://www.weather.gov/safety/lightning-science-thunder"
+   ]
+  ]
+ }
+}

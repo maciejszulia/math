@@ -1,6 +1,7 @@
 // "Motion, forces and heat": the physics, the words and the pictures.   node tests/test_motion.mjs
 import assert from "node:assert/strict";
-import { Pen, W, H } from "../site/kit.js";
+import { Pen } from "../site/kit.js";
+import { checkCards } from "./cards.mjs";
 import * as m from "../site/knobs/motion.js";
 
 const near = (got, want, off, what) => assert.ok(Math.abs(got - want) <= off, `${what}: ${got}, not ${want}`);
@@ -50,61 +51,7 @@ assert.ok(m.swingSize(1) > 5 * m.swingSize(0.5) && m.swingSize(1) > 5 * m.swingS
   near(most, m.swingSize(1), 0.02, "the swing reaches the counted size");
 }
 
-// words and cards
-const ids = m.CARDS.map(c => c.id);
-assert.deepEqual(ids, ["fall", "throw", "push", "rocket", "lever", "pendulum", "coaster", "float", "press", "boiler", "gas", "resonance"]);
-assert.deepEqual(Object.keys(m.WORDS), ids);
-assert.deepEqual(Object.keys(m.AGES), ids);
-const BANNED = /przegr|błąd|źle|umar|śmier|krew|zabi[jć]|\b(?:lose|lost|wrong|dead|death|kill\w*)\b|\u00b7|\u2026|\p{Extended_Pictographic}/iu;
-function sentences(text, where) {
-  assert.ok(typeof text === "string" && text.trim(), `${where}: empty text`);
-  assert.doesNotMatch(text, BANNED, `${where}: "${text}"`);
-  for (const s of text.split(/(?<=[.!?:])\s+/)) assert.ok(s.split(/\s+/).filter(w => /[\p{L}\p{N}]/u.test(w)).length <= 12, `${where}: too long: "${s}"`);
-}
-for (const c of m.CARDS) {
-  assert.match(c.source, /^https:\/\/\S+$/, c.id);
-  const [low, high, step, start] = c.range;
-  assert.ok(low < high && step > 0 && start >= low && start <= high, `${c.id}: range`);
-  assert.match(m.AGES[c.id], /^(7|9|12)\+$/, c.id);
-  const { pl, en } = m.WORDS[c.id];
-  assert.deepEqual(Object.keys(pl), ["name", "slider", "parts", "why", "real"], c.id);
-  assert.deepEqual(Object.keys(en), Object.keys(pl), c.id);
-  assert.deepEqual(pl.parts.map(x => x.slice(0, 2)), en.parts.map(x => x.slice(0, 2)), `${c.id}: the same letters and colours`);
-  for (const [lang, w] of Object.entries(m.WORDS[c.id])) {
-    for (const key of ["name", "slider", "why", "real"]) sentences(w[key], `${c.id}.${lang}.${key}`);
-    for (const [letter, colour, means] of w.parts) { assert.ok(letter && /^#[0-9a-f]{6}$/.test(colour), `${c.id}.${lang}: ${letter}`); sentences(means, `${c.id}.${lang}.${letter}`); }
-  }
-}
-
-// pictures: a canvas that writes down what it draws and complains about a number that is not finite
-const log = [];
-const paper = new Proxy({ globalAlpha: 1 }, {
-  get: (o, name) => name in o ? o[name] : (...values) => {
-    for (const v of values.flat()) assert.ok(typeof v !== "number" || Number.isFinite(v), `${String(name)}(${values.join(", ")})`);
-    log.push(`${String(name)} ${values}`);
-  },
-  set: (o, name, value) => { assert.ok(!/undefined|NaN|Infinity/.test(String(value)), `${String(name)} = ${value}`); o[name] = value; return true; },
-});
-function labels(pen, where) {
-  for (const [i, a] of pen.labels.entries()) {
-    assert.doesNotMatch(a.s, /NaN|undefined|Infinity/, where);
-    assert.ok(a.box[0] > -8 && a.box[1] > -8 && a.box[2] < W + 8 && a.box[3] < H + 8, `${where}: the text "${a.s}" leaves the stage`);
-    for (const b of pen.labels.slice(i + 1)) {
-      const wide = Math.min(a.box[2], b.box[2]) - Math.max(a.box[0], b.box[0]), high = Math.min(a.box[3], b.box[3]) - Math.max(a.box[1], b.box[1]);
-      assert.ok(wide < 8 || high < 8, `${where}: the texts "${a.s}" and "${b.s}" cover each other`);
-    }
-  }
-}
-const pen = new Pen(paper);
-for (const c of m.CARDS) {
-  const [low, high, step, start] = c.range;
-  const values = [...Array.from({ length: Math.round((high - low) / step) + 1 }, (_, i) => low + i * step), start, high, low - 100, high + 100, NaN, undefined];
-  for (const v of values) for (const t of [0, 0.37, 2.5, 7.3, 60]) { log.length = 0; m.drawMotion(pen, t, c.id, v); labels(pen, `${c.id}, t=${t}, v=${v}`); }
-  log.length = 0; m.drawMotion(pen, 3.1, c.id, start); const first = log.join("\n");
-  m.drawMotion(pen, 8.4, c.id, high);
-  log.length = 0; m.drawMotion(pen, 3.1, c.id, start); assert.equal(log.join("\n"), first, `${c.id}: the same t and v give the same picture`);
-  log.length = 0; m.drawMotion(pen, 4.2, c.id, start); assert.notEqual(log.join("\n"), first, `${c.id}: it moves`);
-}
-assert.throws(() => m.drawMotion(pen, 0, "constructor", 0));
+checkCards(m, m.drawMotion, ["fall", "throw", "push", "rocket", "lever", "pendulum", "coaster", "float", "press", "boiler", "gas", "resonance"]);
+assert.throws(() => m.drawMotion(new Pen({}), 0, "constructor", 0));
 
 console.log(`ok   motion: ${m.CARDS.length} cards`);

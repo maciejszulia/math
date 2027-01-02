@@ -487,7 +487,7 @@ export function start(lab, { lang, memory, speak, sound }) {
 
   // ---------------------------------------------------------------- the tabs
   const all = { ...extra.panels, world: worldTab, law: lawTab, secret: secretTab, two: twoTab, quanta: quantaTab, mind: mindTab, garden: gardenTab };
-  const GROUPS = { start: ["start"], physics: ["why", "motion", "light", "formulas", "cone", "four", "quanta"], know: ["life", "systems", "data", "net", "news"], bend: ["design", "world", "law", "power"], play: ["challenge", "predict", "secret", "two", "team"], mine: ["mind", "garden"] };
+  const GROUPS = { start: ["start"], physics: ["why", "motion", "light", "sky", "formulas", "cone", "four", "quanta"], know: ["life", "systems", "data", "net", "news"], bend: ["design", "world", "law", "power"], play: ["challenge", "predict", "secret", "two", "team"], mine: ["mind", "garden"] };
   for (const g in GROUPS) GROUPS[g] = GROUPS[g].filter(id => id === "start" || all[id]);
   const names = Object.values(GROUPS).flat(), panels = { ...all, start: extra.start(names.slice(1)) }, last2 = {};
   const tabs = names.map(id => h("button", { type: "button", role: "tab", id: "tab-" + id, "aria-controls": "panel-" + id, onclick: () => { tab(id); window.history.replaceState(null, "", "#" + id); speak(t.hello[id]); } }, t.tabs[id], h("small", {}, t.ages[id])));

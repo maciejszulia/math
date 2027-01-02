@@ -77,7 +77,9 @@ Zakładki gry:
 - Twoja moc pozwala dziecku wyznaczyć własną misję.
 - Tryb klasy pomaga nauczycielowi prowadzić lekcję z grą w szkole.
 
-Każda karta w dziewięciu zakładkach ma wzór, objaśnienie liter i od dwóch do pięciu źródeł. Gracz wybiera poziom: 7–9, 9–12, 12–15 albo dorosły. Karta tłumaczy to samo zjawisko coraz dokładniej.
+Każda karta w jedenastu zakładkach ma wzór, objaśnienie liter i od dwóch do pięciu źródeł. Gracz wybiera poziom: 7–9, 9–12, 12–15 albo dorosły. Karta tłumaczy to samo zjawisko coraz dokładniej.
+
+Zakładka [Niebo i Ziemia](https://allensteincomputing.eu/gra/#sky) tłumaczy pory roku, fazy Księżyca, pływy, orbity, błękit nieba i burzę.
 
 ![Dwanaście kart w 3D o ruchu, siłach i cieple](media/knobs/motion.webp)
 

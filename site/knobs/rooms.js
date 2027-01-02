@@ -12,6 +12,7 @@ import { EARTH, GROUND, LIMITS, THINGS as STICKERS, WORDS as PLANET, design, dra
 import { CONES, WORDS as CONE, drawCone } from "./cone.js";
 import * as light from "./light.js";
 import * as motion from "./motion.js";
+import * as sky from "./sky.js";
 import * as news from "./news.js";
 import { BOOKS } from "./books.js";
 import { ARROWS, STOPS, causes, drawWhy, layout, results, steps, touched, trip } from "./why.js";
@@ -119,8 +120,8 @@ export function rooms({ h, t, u, lang, my, keep, once, button, listen, dial, sta
     draw: (p, time, id, v) => drawCone(p, time, id, v), range: c => c.range, label: c => c[lang].slider, say: c => c[lang].name,
     body: c => [h("h3", {}, u.letters), h("ul", { className: "letters" }, c[lang].parts.map(letter)), line(u.because, c[lang].why), line(u.life2 + ":", c[lang].real), h("p", {}, source(c.source), " ", h("a", { href: "https://github.com/maciejszulia/null-cone-gravity-explained/blob/main/guide/00-big-picture.md", rel: "noopener" }, u.guide))],
   });
-  for (const [id, room, draw] of [["motion", motion, motion.drawMotion], ["light", light, light.drawLight]]) shows[id] = gallery(id, room.CARDS.map(c => ({ ...c, ...room.WORDS[c.id] })), {
-    draw, story: c => c.range[3], range: c => c.range, label: c => c[lang].slider, say: c => c[lang].name,
+  for (const [id, room, draw] of [["motion", motion, motion.drawMotion], ["light", light, light.drawLight], ["sky", sky, sky.drawSky]]) shows[id] = gallery(id, room.CARDS.map(c => ({ ...c, ...room.WORDS[c.id] })), {
+    draw, story: (c, time) => c.show?.(time) ?? c.range[3], range: c => c.range, label: c => c[lang].slider, say: c => c[lang].name,
     body: c => [h("h3", {}, u.letters), h("ul", { className: "letters" }, c[lang].parts.map(letter)), line(u.because, c[lang].why), line(u.life2 + ":", c[lang].real), h("p", {}, source(c.source))],
   });
   shows.news = gallery("news", news.CARDS.map(c => ({ ...c, ...news.WORDS[c.id] })), {
@@ -510,7 +511,7 @@ export function rooms({ h, t, u, lang, my, keep, once, button, listen, dial, sta
 
   // the rooms as pictures
   const PICTURES = {
-    design: p => drawDesign(p, 1, EARTH, [[0, 170, 385], [2, 70, 400], [4, 330, 385], [1, 470, 400], [7, 250, 200]]), formulas: p => drawFormula(p, 1, "pythagoras", 1), cone: p => drawCone(p, 1, "trip", 6), news: p => news.drawNews(p, 0.4, "cube", 2), motion: p => motion.drawMotion(p, 1.3, "coaster", null), light: p => light.drawLight(p, 1, "rainbow", null), why: p => drawWhy(p, 0.3, "gravity", { lang }), systems: p => { const s = active.SYSTEMS[1], k = s.dials.map(d => d[3]); active.drawSystem(p, 1, s.id, k, s.run(k), 0.9); }, predict: p => drawPredict(p, 1, "moon", 40, round("moon", 1), 0),
+    design: p => drawDesign(p, 1, EARTH, [[0, 170, 385], [2, 70, 400], [4, 330, 385], [1, 470, 400], [7, 250, 200]]), formulas: p => drawFormula(p, 1, "pythagoras", 1), cone: p => drawCone(p, 1, "trip", 6), news: p => news.drawNews(p, 0.4, "cube", 2), sky: p => sky.drawSky(p, 3, "orbit", 8.6), motion: p => motion.drawMotion(p, 1.3, "coaster", null), light: p => light.drawLight(p, 1, "rainbow", null), why: p => drawWhy(p, 0.3, "gravity", { lang }), systems: p => { const s = active.SYSTEMS[1], k = s.dials.map(d => d[3]); active.drawSystem(p, 1, s.id, k, s.run(k), 0.9); }, predict: p => drawPredict(p, 1, "moon", 40, round("moon", 1), 0),
     life: life && (p => life.drawCard(p, 1, "mouse", 0)), data: data && (p => data.drawChart(p, 60, data.CHARTS[0].id, data.CHARTS[0].slider?.value ?? 0, lang)), four: p => FOUR.turn(p, 0, 0.12), net: p => drawBridge(p, 1, "wifi", 0.3),
     quanta: p => { p.clear("#fff8df"); for (let i = 0; i < 24; i++) p.circle(300 + 46 * Math.sqrt(i) * Math.cos(i * 2.4), 260 + 46 * Math.sqrt(i) * Math.sin(i * 2.4), 20, { fill: [BLUE, ORANGE, GREEN, PINK, YELLOW][i % 5] }); },
     world: p => { const hero = new Hero(); hero.step(0.4, at(0.3)); drawWorld(p, 1, at(0.3), hero, { still: true }); },
@@ -531,7 +532,7 @@ export function rooms({ h, t, u, lang, my, keep, once, button, listen, dial, sta
   showShelf();
 
   return {
-    panels: { life: life && [...shows.life.box, neurons], data: data && shows.data.box, four: shows.four.box, net: netTab, challenge: challengeTab, power: powerTab, team: teamTab, design: designTab, formulas: shows.formulas.box, cone: shows.cone.box, news: newsTab, motion: shows.motion.box, light: shows.light.box, predict: ahead.box, why: shows.why.box, systems: shows.systems.box }, start: startTab, paradise, names, paint, books: id => BOOKS[id] ? literature(BOOKS[id]) : [],
+    panels: { life: life && [...shows.life.box, neurons], data: data && shows.data.box, four: shows.four.box, net: netTab, challenge: challengeTab, power: powerTab, team: teamTab, design: designTab, formulas: shows.formulas.box, cone: shows.cone.box, news: newsTab, motion: shows.motion.box, sky: shows.sky.box, light: shows.light.box, predict: ahead.box, why: shows.why.box, systems: shows.systems.box }, start: startTab, paradise, names, paint, books: id => BOOKS[id] ? literature(BOOKS[id]) : [],
     show: (tab, item) => shows[tab]?.show(item, true), tell: tab => shows[tab]?.tell?.(), give: values => given.set(values, false), open: values => setPlanet(draft(values)), quiet: () => { if (playing) { playing = false; player.textContent = u.walk; } },
   };
 }

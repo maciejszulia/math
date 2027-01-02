@@ -24,7 +24,11 @@ cone/bend: black hole = czarna dziura, black holes = czarne dziury
 data/exoplanets: exoplanet = planeta przy innej gwieździe, exoplanets = planety przy innych gwiazdach
 news/comet: comet = kometa, comets = komety
 news/guest: supernova = supernowa, czyli wybuch gwiazdy; supernovae = supernowe, czyli wybuchy gwiazd
-news/rover: moon = Księżyc, lunar = księżycowy
+news/rover: lunar = księżycowy
+sky/moon: moon = Księżyc
+sky/orbit: orbit = orbita, orbits = orbity, satellite = satelita, satellites = satelity
+sky/tide: tidal = pływowy, tides = pływy
+sky/thunder: lightning = błyskawica
 light/rainbow: rainbow = tęcza, rainbows = tęcze
 motion/rocket: rocket = rakieta, rockets = rakiety
 motion/pendulum: pendulum = wahadło, pendulums = wahadła

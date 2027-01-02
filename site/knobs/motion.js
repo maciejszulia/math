@@ -53,17 +53,17 @@ export function swing(ratio, t, length = 2.2) { // the swing starts still and is
 // ---------------------------------------------------------------- drawing
 
 const NIGHT = "#131a33", SKY = "#e8f3ff", PURPLE = "#8a63d2", GOLD = "#9a6b00";
-const num = (x, digits = 1) => x.toFixed(digits).replace(".", ",");
-const loop = (t, long) => (t % long + long) % long;
+export const num = (x, digits = 1) => x.toFixed(digits).replace(".", ",");
+export const loop = (t, long) => (t % long + long) % long;
 const dot = (see, v) => see(v).slice(0, 2);
 const sway = (t, much = 0.22) => much * Math.sin(0.25 * t);
 
-function formula(p, parts, dark = false) { // [[letters, colour], ...] on top of the picture
+export function formula(p, parts, dark = false) { // [[letters, colour], ...] on top of the picture
   const size = 40, wide = w => w.length * size * 0.56, gap = 14;
   let x = 300 - parts.reduce((s, [w]) => s + wide(w) + gap, -gap) / 2;
   for (const [w, color = INK] of parts) { p.text(w, x + wide(w) / 2, 42, size, { color: dark ? (color === INK ? WHITE : tint(color, 0.5)) : color, bold: true }); x += wide(w) + gap; }
 }
-const say = (p, s, x, y, color = INK, size = 28, o = {}) => p.text(s, x, y, size, { color, bold: true, ...o });
+export const say = (p, s, x, y, color = INK, size = 28, o = {}) => p.text(s, x, y, size, { color, bold: true, ...o });
 
 // Solids. Every face is listed anticlockwise as seen from outside, so the faces turned away can be left out.
 const move = (faces, [x, y, z]) => faces.map(f => ({ ...f, at: f.at.map(([a, b, c]) => [a + x, b + y, c + z]) }));
@@ -73,14 +73,14 @@ function box(x0, x1, y0, y1, z0, z1, fill, more) {
     [P(1, 0, 0), P(1, 1, 0), P(1, 1, 1), P(1, 0, 1)], [P(0, 0, 1), P(1, 0, 1), P(1, 1, 1), P(0, 1, 1)], [P(0, 0, 0), P(0, 1, 0), P(1, 1, 0), P(1, 0, 0)]].map(at => ({ at, fill, ...more }));
 }
 const tube = (r0, r1, z0, z1, fill, n = 20, more) => [...band(ring(r0, z0, n), ring(r1, z1, n), { fill, ...more }), { at: ring(r1, z1, n), fill, ...more }];
-function ball(r, fill) {
+export function ball(r, fill) {
   const at = (i, j) => { const q = Math.PI * i / 6, a = Math.PI * j / 6; return [r * Math.sin(q) * Math.cos(a), r * Math.sin(q) * Math.sin(a), r * Math.cos(q)]; };
   const faces = [];
   for (let i = 0; i < 6; i++) for (let j = 0; j < 12; j++) faces.push({ at: i === 5 ? [at(i, j + 1), at(i, j), at(i + 1, j)] : [at(i + 1, j), at(i + 1, j + 1), at(i, j + 1), ...i ? [at(i, j)] : []], fill });
   return faces;
 }
 const front = (see, f) => { const q = f.at.map(see); return q.reduce((s, [x, y], i) => { const [u, w] = q[(i + 1) % q.length]; return s + x * w - u * y; }, 0) < 0; };
-const solid = (p, see, faces) => paint(p, see, faces.filter(f => front(see, f)));
+export const solid = (p, see, faces) => paint(p, see, faces.filter(f => front(see, f)));
 const glass = (p, see, faces, near) => paint(p, see, faces.filter(f => front(see, f) === near));
 
 function human(p, see, at, tall, size, o) { // a human who is `tall` metres high and stands at the point `at`
