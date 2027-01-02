@@ -490,7 +490,7 @@ export function start(lab, { lang, memory, speak, sound }) {
   const GROUPS = { start: ["start"], physics: ["why", "motion", "light", "formulas", "cone", "four", "quanta"], know: ["life", "systems", "data", "net", "news"], bend: ["design", "world", "law", "power"], play: ["challenge", "predict", "secret", "two", "team"], mine: ["mind", "garden"] };
   for (const g in GROUPS) GROUPS[g] = GROUPS[g].filter(id => id === "start" || all[id]);
   const names = Object.values(GROUPS).flat(), panels = { ...all, start: extra.start(names.slice(1)) }, last2 = {};
-  const tabs = names.map(id => h("button", { type: "button", role: "tab", id: "tab-" + id, "aria-controls": "panel-" + id, onclick: () => { tab(id); history.replaceState(null, "", "#" + id); speak(t.hello[id]); } }, t.tabs[id], h("small", {}, t.ages[id])));
+  const tabs = names.map(id => h("button", { type: "button", role: "tab", id: "tab-" + id, "aria-controls": "panel-" + id, onclick: () => { tab(id); window.history.replaceState(null, "", "#" + id); speak(t.hello[id]); } }, t.tabs[id], h("small", {}, t.ages[id])));
   const sheets = names.map(id => h("div", { role: "tabpanel", id: "panel-" + id, "aria-labelledby": "tab-" + id, className: "sheet" }, h("p", { className: "hello" }, t.hello[id]), panels[id], extra.books(id)));
   const groups = Object.entries(GROUPS).map(([g, list]) => button(t.groups[g], () => tabs[names.indexOf(last2[g] ?? list[0])].click(), { "data-group": g }));
   function tab(id) {
@@ -502,6 +502,7 @@ export function start(lab, { lang, memory, speak, sound }) {
     bar.hidden = GROUPS[group].length < 2;
     names.forEach((n, i) => { tabs[i].setAttribute("aria-selected", n === id); tabs[i].tabIndex = n === id ? 0 : -1; sheets[i].hidden = n !== id; });
     bar.scrollTo({ left: tabs[names.indexOf(id)].offsetLeft - bar.offsetLeft - 24 }); // on a phone the tabs are one strip
+    extra.tell(id); // the books and the deeper words load when the room is open
     if (id === "garden") grow();
     if (id === "secret") film = { path: flight(my.steps, 8).path, text: "" };
   }

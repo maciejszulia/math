@@ -17,6 +17,12 @@ jobs:
       - run: python tests/test_readme.py
       - run: python tools/fresh.py --check
       - run: python tools/build_site.py "$RUNNER_TEMP/site" --url https://allensteincomputing.eu/
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: node tests/browser_rooms.mjs "$RUNNER_TEMP/site"
+        env:
+          CHROME: google-chrome
   site:
     runs-on: ubuntu-latest
     steps:

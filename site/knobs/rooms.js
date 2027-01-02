@@ -99,7 +99,7 @@ export function rooms({ h, t, u, lang, my, keep, once, button, listen, dial, sta
     chips.append(...items.map(x => h("a", { className: "chip", href: `#${id}/${x.id}`, "data-id": x.id }, x[lang]?.name ?? x.name)));
     show(items[0].id);
     const step = by => { location.hash = `${id}/${items[(items.indexOf(now) + by + items.length) % items.length].id}`; };
-    return { show, box: [chips, h("div", { className: "bench" }, h("div", {}, canvas, bar), h("div", {}, text, h("div", { className: "tools" }, button(u.back, () => step(-1)), button(u.go, () => step(1), { className: "tool film" }))))] };
+    return { show, tell, box: [chips, h("div", { className: "bench" }, h("div", {}, canvas, bar), h("div", {}, text, h("div", { className: "tools" }, button(u.back, () => step(-1)), button(u.go, () => step(1), { className: "tool film" }))))] };
   }
   const line = (head, words) => h("p", {}, h("b", {}, head + " "), words);
   const shows = {};
@@ -430,7 +430,7 @@ export function rooms({ h, t, u, lang, my, keep, once, button, listen, dial, sta
     redraw.add(tell);
     chips.append(...SYSTEMS.map(s => h("a", { className: "chip", href: `#systems/${s.id}`, "data-id": s.id }, WORDS[s.id][lang].name)));
     show();
-    return { show, box: [chips, h("div", { className: "bench" }, h("div", {}, canvas, bar), text)] };
+    return { show, tell, box: [chips, h("div", { className: "bench" }, h("div", {}, canvas, bar), text)] };
   })();
 
   // ---------------------------------------------------------------- what follows from what: a walk on the map of causes
@@ -532,6 +532,6 @@ export function rooms({ h, t, u, lang, my, keep, once, button, listen, dial, sta
 
   return {
     panels: { life: life && [...shows.life.box, neurons], data: data && shows.data.box, four: shows.four.box, net: netTab, challenge: challengeTab, power: powerTab, team: teamTab, design: designTab, formulas: shows.formulas.box, cone: shows.cone.box, news: newsTab, motion: shows.motion.box, light: shows.light.box, predict: ahead.box, why: shows.why.box, systems: shows.systems.box }, start: startTab, paradise, names, paint, books: id => BOOKS[id] ? literature(BOOKS[id]) : [],
-    show: (tab, item) => shows[tab]?.show(item, true), give: values => given.set(values, false), open: values => setPlanet(draft(values)), quiet: () => { if (playing) { playing = false; player.textContent = u.walk; } },
+    show: (tab, item) => shows[tab]?.show(item, true), tell: tab => shows[tab]?.tell?.(), give: values => given.set(values, false), open: values => setPlanet(draft(values)), quiet: () => { if (playing) { playing = false; player.textContent = u.walk; } },
   };
 }
