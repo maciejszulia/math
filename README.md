@@ -77,7 +77,9 @@ Tabs of the game:
 - Your power lets the child set an own mission.
 - Class mode helps a teacher run a lesson with the game at school.
 
-Each card in nine of the tabs has a formula, the meaning of its letters and two to five sources. The player picks a level: 7–9, 9–12, 12–15 or adult. The card then explains the same thing in more depth.
+Each card in eleven of the tabs has a formula, the meaning of its letters and two to five sources. The player picks a level: 7–9, 9–12, 12–15 or adult. The card then explains the same thing in more depth.
+
+The tab [Sky and Earth](https://allensteincomputing.eu/en/gra/#sky) explains the seasons, the phases of the Moon, tides, orbits, the blue sky and storms.
 
 ![Twelve 3D cards about waves, current and quanta](media/knobs/light.webp)
 
